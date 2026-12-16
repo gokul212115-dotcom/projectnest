@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery — ProjectNest</title>
+    <meta name="description" data-business="tagline" content="Project development, done properly">
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">P</span>
+                <span class="brand-text">
+                    <span class="brand-name" data-business="name">ProjectNest</span>
+                    <span class="brand-tagline" data-business="tagline">Project development, done properly</span>
+                </span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false"
+                    aria-controls="primary-nav" aria-label="Toggle navigation">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            <nav class="site-nav" id="primary-nav" aria-label="Primary">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="about.html">About</a></li>
+                    <li><a class="nav-link" href="services.html">Services</a></li>
+                    <li><a class="nav-link is-active" href="gallery.html">Gallery</a></li>
+                    <li><a class="nav-link" href="reviews.html">Reviews</a></li>
+                </ul>
+                <a class="btn btn-primary btn-sm nav-cta" href="booking.html">Book a project</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">Portfolio</p>
+                <h1 class="page-title">Selected work</h1>
+                <p class="page-text">
+                    A small selection of recent projects. Every build here was delivered
+                    with source code, documentation and a setup guide.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="gallery-filters" role="group" aria-label="Filter projects by category">
+                    <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+                    <button class="chip" type="button" data-filter="Web" aria-pressed="false">Web</button>
+                    <button class="chip" type="button" data-filter="Mini Project" aria-pressed="false">Mini Project</button>
+                    <button class="chip" type="button" data-filter="Full Project" aria-pressed="false">Full Project</button>
+                    <button class="chip" type="button" data-filter="Mobile App" aria-pressed="false">Mobile App</button>
+                    <button class="chip" type="button" data-filter="Backend" aria-pressed="false">Backend</button>
+                </div>
+
+                <div class="gallery-grid">
+                    <figure class="gallery-item" data-category="Web" data-reveal>
+                        <div class="media-placeholder">Web App</div>
+                        <figcaption class="gallery-caption">
+                            <span class="gallery-title">Inventory dashboard</span>
+                            <span class="gallery-sub">Django + SQLite</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-category="Mini Project" data-reveal>
+                        <div class="media-placeholder">Mini Project</div>
+                        <figcaption class="gallery-caption">
+                            <span class="gallery-title">Attendance tracker</span>
+                            <span class="gallery-sub">Python + Tkinter</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-category="Full Project" data-reveal>
+                        <div class="media-placeholder">Full Project</div>
+                        <figcaption class="gallery-caption">
+                            <span class="gallery-title">College management system</span>
+                            <span class="gallery-sub">Full docs + slides</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-category="Mobile App" data-reveal>
+                        <div class="media-placeholder">Mobile App</div>
+                        <figcaption class="gallery-caption">
+                            <span class="gallery-title">Expense tracker</span>
+                            <span class="gallery-sub">React Native</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-category="Backend" data-reveal>
+                        <div class="media-placeholder">Backend</div>
+                        <figcaption class="gallery-caption">
+                            <span class="gallery-title">Booking REST API</span>
+                            <span class="gallery-sub">Django REST</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-category="Web" data-reveal>
+                        <div class="media-placeholder">Web App</div>
+                        <figcaption class="gallery-caption">
+                            <span class="gallery-title">Salon booking site</span>
+                            <span class="gallery-sub">HTML · CSS · JS</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-category="Mini Project" data-reveal>
+                        <div class="media-placeholder">Mini Project</div>
+                        <figcaption class="gallery-caption">
+                            <span class="gallery-title">To-do CLI tool</span>
+                            <span class="gallery-sub">Python</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-category="Full Project" data-reveal>
+                        <div class="media-placeholder">Full Project</div>
+                        <figcaption class="gallery-caption">
+                            <span class="gallery-title">Hospital records</span>
+                            <span class="gallery-sub">Java · MySQL</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-category="Backend" data-reveal>
+                        <div class="media-placeholder">Backend</div>
+                        <figcaption class="gallery-caption">
+                            <span class="gallery-title">Auth service</span>
+                            <span class="gallery-sub">Node + JWT</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div class="container cta-inner">
+                <div>
+                    <h2 class="cta-title">Like what you see?</h2>
+                    <p class="cta-text">Let's build something similar for you.</p>
+                </div>
+                <a class="btn btn-primary" href="booking.html">Book a project</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand brand--footer" href="index.html">
+                    <span class="brand-mark" aria-hidden="true">P</span>
+                    <span class="brand-text"><span class="brand-name" data-business="name">ProjectNest</span></span>
+                </a>
+                <p class="footer-text" data-business="intro">
+                    ProjectNest turns your idea into working software — mini projects,
+                    full projects, web apps and documentation.
+                </p>
+                <ul class="social-list">
+                    <li><a data-social="instagram" href="#">Instagram</a></li>
+                    <li><a data-social="facebook" href="#">Facebook</a></li>
+                    <li><a data-social="x" href="#">X</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 class="footer-heading">Explore</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="booking.html">Book a project</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 class="footer-heading">Get in touch</h3>
+                <ul class="footer-contact">
+                    <li><a data-business-href="phone" href="tel:+919500941339" data-business="phone">+91 95009 41339</a></li>
+                    <li data-business="address">Home-based studio<br>Remote-first, on-site by appointment</li>
+                    <li data-business="hours">Mon – Sun, 8:00 AM – 4:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span data-business-year>2026</span> <span data-business="name">ProjectNest</span>. All rights reserved.</p>
+            <p class="footer-note">Standalone preview</p>
+        </div>
+    </footer>
+
+    <script src="/js/config.js"></script>
+    <script src="/js/script.js"></script>
+</body>
+</html>

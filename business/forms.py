@@ -1,0 +1,35 @@
+from django import forms
+from .models import Booking, Review
+
+
+class BookingForm(forms.ModelForm):
+    class Meta:
+        model = Booking
+        fields = ['name', 'email', 'phone', 'service',
+                  'preferred_date', 'preferred_time', 'message']
+        widgets = {
+            'preferred_date': forms.DateInput(attrs={'type': 'date'}),
+            'message': forms.Textarea(attrs={
+                'rows': 5,
+                'placeholder': 'What are you building? Any tech preferences, deadline or deliverables?',
+            }),
+        }
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        qs = self.fields['service'].queryset
+        self.fields['service'].queryset = qs.filter(is_active=True)
+        self.fields['service'].empty_label = 'Choose a package...'
+
+
+class ReviewForm(forms.ModelForm):
+    class Meta:
+        model = Review
+        fields = ['name', 'email', 'rating', 'text']
+        widgets = {
+            'rating': forms.RadioSelect,
+            'text': forms.Textarea(attrs={
+                'rows': 5,
+                'placeholder': 'What was the project like? What did you love about the delivery?',
+            }),
+        }

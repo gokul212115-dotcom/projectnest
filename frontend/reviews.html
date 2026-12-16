@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews — ProjectNest</title>
+    <meta name="description" data-business="tagline" content="Project development, done properly">
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">P</span>
+                <span class="brand-text">
+                    <span class="brand-name" data-business="name">ProjectNest</span>
+                    <span class="brand-tagline" data-business="tagline">Project development, done properly</span>
+                </span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false"
+                    aria-controls="primary-nav" aria-label="Toggle navigation">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            <nav class="site-nav" id="primary-nav" aria-label="Primary">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="about.html">About</a></li>
+                    <li><a class="nav-link" href="services.html">Services</a></li>
+                    <li><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li><a class="nav-link is-active" href="reviews.html">Reviews</a></li>
+                </ul>
+                <a class="btn btn-primary btn-sm nav-cta" href="booking.html">Book a project</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">Testimonials</p>
+                <h1 class="page-title">Client reviews</h1>
+                <p class="page-text">
+                    We only publish reviews from real projects. If you have worked with
+                    us, we would love to hear how it went.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="rating-summary">
+                    <p class="rating-score">4.9</p>
+                    <span class="stars stars--lg" role="img" aria-label="Average rating 4.9 out of 5">
+                        <span class="stars-base" aria-hidden="true">★★★★★</span>
+                        <span class="stars-fill" style="width: 98%" aria-hidden="true">★★★★★</span>
+                    </span>
+                    <p class="rating-count">Based on 3 reviews</p>
+                </div>
+
+                <div class="grid grid-3">
+                    <article class="card review-card" data-reveal>
+                        <div class="review-head">
+                            <p class="review-name">Arjun K.</p>
+                            <p class="review-date">Sep 12, 2025</p>
+                        </div>
+                        <span class="stars" role="img" aria-label="Rated 5 out of 5">
+                            <span class="stars-base" aria-hidden="true">★★★★★</span>
+                            <span class="stars-fill" style="width: 100%" aria-hidden="true">★★★★★</span>
+                        </span>
+                        <p class="review-text">Delivered my full project on time with clear docs. Viva support was a bonus.</p>
+                    </article>
+
+                    <article class="card review-card" data-reveal>
+                        <div class="review-head">
+                            <p class="review-name">Meera S.</p>
+                            <p class="review-date">Aug 30, 2025</p>
+                        </div>
+                        <span class="stars" role="img" aria-label="Rated 5 out of 5">
+                            <span class="stars-base" aria-hidden="true">★★★★★</span>
+                            <span class="stars-fill" style="width: 100%" aria-hidden="true">★★★★★</span>
+                        </span>
+                        <p class="review-text">Needed a small web app quickly — got it working and well-documented within two weeks.</p>
+                    </article>
+
+                    <article class="card review-card" data-reveal>
+                        <div class="review-head">
+                            <p class="review-name">Rahul V.</p>
+                            <p class="review-date">Jul 18, 2025</p>
+                        </div>
+                        <span class="stars" role="img" aria-label="Rated 5 out of 5">
+                            <span class="stars-base" aria-hidden="true">★★★★★</span>
+                            <span class="stars-fill" style="width: 100%" aria-hidden="true">★★★★★</span>
+                        </span>
+                        <p class="review-text">Honest pricing, patient replies, and the code actually ran on first try.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--alt">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Share your experience</p>
+                    <h2 class="section-title">Leave a review</h2>
+                    <p class="section-text">
+                        Reviews are read by a human before they appear on the site,
+                        so yours may take a day or two to show up.
+                    </p>
+                </div>
+
+                <form class="form-card form-card--narrow" action="#" method="post" novalidate>
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="rname">Your name</label>
+                            <input id="rname" name="name" type="text" placeholder="Your name" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="remail">Email address <span class="field-hint">(not published)</span></label>
+                            <input id="remail" name="email" type="email" placeholder="you@example.com">
+                        </div>
+
+                        <fieldset class="field field--full rating-field">
+                            <legend>Your rating</legend>
+                            <div class="rating-options">
+                                <label class="rating-option" for="r1">
+                                    <input id="r1" name="rating" type="radio" value="1">
+                                    <span class="rating-star" aria-hidden="true">★</span>
+                                    <span class="rating-value">1</span>
+                                </label>
+                                <label class="rating-option" for="r2">
+                                    <input id="r2" name="rating" type="radio" value="2">
+                                    <span class="rating-star" aria-hidden="true">★</span>
+                                    <span class="rating-value">2</span>
+                                </label>
+                                <label class="rating-option" for="r3">
+                                    <input id="r3" name="rating" type="radio" value="3">
+                                    <span class="rating-star" aria-hidden="true">★</span>
+                                    <span class="rating-value">3</span>
+                                </label>
+                                <label class="rating-option" for="r4">
+                                    <input id="r4" name="rating" type="radio" value="4">
+                                    <span class="rating-star" aria-hidden="true">★</span>
+                                    <span class="rating-value">4</span>
+                                </label>
+                                <label class="rating-option" for="r5">
+                                    <input id="r5" name="rating" type="radio" value="5" checked>
+                                    <span class="rating-star" aria-hidden="true">★</span>
+                                    <span class="rating-value">5</span>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <div class="field field--full">
+                            <label for="rtext">Your review</label>
+                            <textarea id="rtext" name="text" placeholder="What was the project like? What did you love about the delivery?"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="submit">Submit review</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand brand--footer" href="index.html">
+                    <span class="brand-mark" aria-hidden="true">P</span>
+                    <span class="brand-text"><span class="brand-name" data-business="name">ProjectNest</span></span>
+                </a>
+                <p class="footer-text" data-business="intro">
+                    ProjectNest turns your idea into working software — mini projects,
+                    full projects, web apps and documentation.
+                </p>
+                <ul class="social-list">
+                    <li><a data-social="instagram" href="#">Instagram</a></li>
+                    <li><a data-social="facebook" href="#">Facebook</a></li>
+                    <li><a data-social="x" href="#">X</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 class="footer-heading">Explore</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="booking.html">Book a project</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 class="footer-heading">Get in touch</h3>
+                <ul class="footer-contact">
+                    <li><a data-business-href="phone" href="tel:+919500941339" data-business="phone">+91 95009 41339</a></li>
+                    <li data-business="address">Home-based studio<br>Remote-first, on-site by appointment</li>
+                    <li data-business="hours">Mon – Sun, 8:00 AM – 4:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span data-business-year>2026</span> <span data-business="name">ProjectNest</span>. All rights reserved.</p>
+            <p class="footer-note">Standalone preview</p>
+        </div>
+    </footer>
+
+    <script src="/js/config.js"></script>
+    <script src="/js/script.js"></script>
+</body>
+</html>

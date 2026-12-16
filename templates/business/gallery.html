@@ -1,0 +1,57 @@
+{% extends "business/base.html" %}
+{% block title %}Gallery — {{ profile.name }}{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <div class="container">
+        <p class="eyebrow">Portfolio</p>
+        <h1 class="page-title">Selected work</h1>
+        <p class="page-text">A small selection of recent projects. Every build here was delivered with source code, documentation and a setup guide.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        {% if categories %}
+            <div class="gallery-filters" role="group" aria-label="Filter projects by category">
+                <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+                {% for category in categories %}
+                    <button class="chip" type="button" data-filter="{{ category }}" aria-pressed="false">{{ category }}</button>
+                {% endfor %}
+            </div>
+        {% endif %}
+
+        {% if images %}
+            <div class="gallery-grid">
+                {% for image in images %}
+                    <figure class="gallery-item" data-category="{{ image.category }}" data-reveal>
+                        {% if image.image %}
+                            <img src="{{ image.image.url }}" alt="{{ image.title|default:'Gallery image' }}" loading="lazy">
+                        {% else %}
+                            <div class="media-placeholder">{{ image.title|default:"Sample" }}</div>
+                        {% endif %}
+                        <figcaption class="gallery-caption">
+                            {% if image.title %}<span class="gallery-title">{{ image.title }}</span>{% endif %}
+                            {% if image.caption %}<span class="gallery-sub">{{ image.caption }}</span>{% endif %}
+                        </figcaption>
+                    </figure>
+                {% endfor %}
+            </div>
+        {% else %}
+            <p class="empty-state">No images have been uploaded yet.</p>
+        {% endif %}
+    </div>
+</section>
+
+<section class="cta-band">
+    <div class="container cta-inner">
+        <div>
+            <h2 class="cta-title">Like what you see?</h2>
+            <p class="cta-text">Let's build something similar for you.</p>
+        </div>
+        <a class="btn btn-primary" href="{% url 'business:booking' %}">Book a project</a>
+    </div>
+</section>
+
+{% endblock %}

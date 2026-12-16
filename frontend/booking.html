@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a project — ProjectNest</title>
+    <meta name="description" data-business="tagline" content="Project development, done properly">
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">P</span>
+                <span class="brand-text">
+                    <span class="brand-name" data-business="name">ProjectNest</span>
+                    <span class="brand-tagline" data-business="tagline">Project development, done properly</span>
+                </span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false"
+                    aria-controls="primary-nav" aria-label="Toggle navigation">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            <nav class="site-nav" id="primary-nav" aria-label="Primary">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="about.html">About</a></li>
+                    <li><a class="nav-link" href="services.html">Services</a></li>
+                    <li><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li><a class="nav-link" href="reviews.html">Reviews</a></li>
+                </ul>
+                <a class="btn btn-primary btn-sm nav-cta" href="booking.html">Book a project</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-header">
+            <div class="container">
+                <p class="eyebrow">Booking</p>
+                <h1 class="page-title">Request a project</h1>
+                <p class="page-text">
+                    Fill in the form and we will confirm scope and availability within
+                    one business day. No payment is required at this stage.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container split split--form">
+                <div class="split-main">
+                    <form class="form-card" action="#" method="post" novalidate>
+                        <div class="form-grid">
+                            <div class="field">
+                                <label for="name">Full name</label>
+                                <input id="name" name="name" type="text" placeholder="Your name" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="email">Email address</label>
+                                <input id="email" name="email" type="email" placeholder="you@example.com" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="phone">Phone number</label>
+                                <input id="phone" name="phone" type="tel" placeholder="+91 …">
+                            </div>
+
+                            <div class="field">
+                                <label for="service">Project type</label>
+                                <select id="service" name="service">
+                                    <option value="">Choose a package…</option>
+                                    <option value="mini-project">Mini Project — From ₹4,500</option>
+                                    <option value="full-project">Full Project — From ₹9,500</option>
+                                    <option value="web-app">Web Application — From ₹12,000</option>
+                                    <option value="mobile-app">Mobile App — From ₹15,000</option>
+                                    <option value="backend">Database &amp; Backend — From ₹6,500</option>
+                                    <option value="documentation">Documentation &amp; Report — From ₹1,500</option>
+                                </select>
+                            </div>
+
+                            <div class="field">
+                                <label for="date">Preferred start date</label>
+                                <input id="date" name="preferred_date" type="date">
+                            </div>
+
+                            <div class="field">
+                                <label for="time">Preferred contact time</label>
+                                <select id="time" name="preferred_time">
+                                    <option value="">Any time</option>
+                                    <option value="morning">Morning</option>
+                                    <option value="afternoon">Afternoon</option>
+                                    <option value="evening">Evening</option>
+                                </select>
+                            </div>
+
+                            <div class="field field--full">
+                                <label for="message">Tell us about your project</label>
+                                <textarea id="message" name="message" placeholder="What are you building? Any tech preferences, deadline or deliverables?"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button class="btn btn-primary" type="submit">Send project request</button>
+                            <p class="form-note">We reply to every request within one business day.</p>
+                        </div>
+                    </form>
+                </div>
+
+                <aside class="split-aside">
+                    <div class="panel">
+                        <h3 class="panel-title">Studio details</h3>
+                        <ul class="info-list">
+                            <li class="info-item">
+                                <span class="info-label">Phone</span>
+                                <span class="info-value"><a data-business-href="phone" href="tel:+919500941339" data-business="phone">+91 95009 41339</a></span>
+                            </li>
+                            <li class="info-item">
+                                <span class="info-label">Studio</span>
+                                <span class="info-value" data-business="address">Home-based studio<br>Remote-first, on-site by appointment</span>
+                            </li>
+                            <li class="info-item">
+                                <span class="info-label">Hours</span>
+                                <span class="info-value" data-business="hours">Mon – Sun, 8:00 AM – 4:00 PM</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="panel panel--soft">
+                        <h3 class="panel-title">Good to know</h3>
+                        <ul class="check-list" data-booking-notes>
+                            <li>50% advance to start, balance on delivery.</li>
+                            <li>All projects include source code, setup guide and README.</li>
+                            <li>Free revisions within 7 days of delivery.</li>
+                            <li>Viva / demo support included on request.</li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand brand--footer" href="index.html">
+                    <span class="brand-mark" aria-hidden="true">P</span>
+                    <span class="brand-text"><span class="brand-name" data-business="name">ProjectNest</span></span>
+                </a>
+                <p class="footer-text" data-business="intro">
+                    ProjectNest turns your idea into working software — mini projects,
+                    full projects, web apps and documentation.
+                </p>
+                <ul class="social-list">
+                    <li><a data-social="instagram" href="#">Instagram</a></li>
+                    <li><a data-social="facebook" href="#">Facebook</a></li>
+                    <li><a data-social="x" href="#">X</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 class="footer-heading">Explore</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="booking.html">Book a project</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3 class="footer-heading">Get in touch</h3>
+                <ul class="footer-contact">
+                    <li><a data-business-href="phone" href="tel:+919500941339" data-business="phone">+91 95009 41339</a></li>
+                    <li data-business="address">Home-based studio<br>Remote-first, on-site by appointment</li>
+                    <li data-business="hours">Mon – Sun, 8:00 AM – 4:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; <span data-business-year>2026</span> <span data-business="name">ProjectNest</span>. All rights reserved.</p>
+            <p class="footer-note">Standalone preview</p>
+        </div>
+    </footer>
+
+    <script src="/js/config.js"></script>
+    <script src="/js/script.js"></script>
+</body>
+</html>

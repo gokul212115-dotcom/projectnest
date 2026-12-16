@@ -1,0 +1,112 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{{ profile.name }}{% endblock %}</title>
+    <meta name="description" content="{% block meta_description %}{{ profile.tagline }}{% endblock %}">
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="{% url 'business:home' %}">
+                {% if profile.logo %}
+                    <img class="brand-logo" src="{{ profile.logo.url }}" alt="{{ profile.name }} logo">
+                {% else %}
+                    <span class="brand-mark" aria-hidden="true">{{ profile.name|slice:":1" }}</span>
+                {% endif %}
+                <span class="brand-text">
+                    <span class="brand-name">{{ profile.name }}</span>
+                    <span class="brand-tagline">{{ profile.tagline }}</span>
+                </span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false"
+                    aria-controls="primary-nav" aria-label="Toggle navigation">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+
+            <nav class="site-nav" id="primary-nav" aria-label="Primary">
+                <ul class="nav-list">
+                    <li><a class="nav-link{% if request.resolver_match.url_name == 'home' %} is-active{% endif %}" href="{% url 'business:home' %}">Home</a></li>
+                    <li><a class="nav-link{% if request.resolver_match.url_name == 'about' %} is-active{% endif %}" href="{% url 'business:about' %}">About</a></li>
+                    <li><a class="nav-link{% if request.resolver_match.url_name == 'services' %} is-active{% endif %}" href="{% url 'business:services' %}">Services</a></li>
+                    <li><a class="nav-link{% if request.resolver_match.url_name == 'gallery' %} is-active{% endif %}" href="{% url 'business:gallery' %}">Gallery</a></li>
+                    <li><a class="nav-link{% if request.resolver_match.url_name == 'reviews' %} is-active{% endif %}" href="{% url 'business:reviews' %}">Reviews</a></li>
+                </ul>
+                <a class="btn btn-primary btn-sm nav-cta" href="{% url 'business:booking' %}">Book a project</a>
+            </nav>
+        </div>
+    </header>
+
+    {% if messages %}
+        <div class="container">
+            <ul class="messages" role="status">
+                {% for message in messages %}
+                    <li class="message message-{{ message.tags|default:'info' }}">{{ message }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+    {% endif %}
+
+    <main id="main">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand brand--footer" href="{% url 'business:home' %}">
+                    <span class="brand-mark" aria-hidden="true">{{ profile.name|slice:":1" }}</span>
+                    <span class="brand-text"><span class="brand-name">{{ profile.name }}</span></span>
+                </a>
+                <p class="footer-text">{{ profile.intro|truncatewords:28 }}</p>
+                <ul class="social-list">
+                    {% if profile.instagram_url %}<li><a href="{{ profile.instagram_url }}" target="_blank" rel="noopener">Instagram</a></li>{% endif %}
+                    {% if profile.facebook_url %}<li><a href="{{ profile.facebook_url }}" target="_blank" rel="noopener">Facebook</a></li>{% endif %}
+                    {% if profile.twitter_url %}<li><a href="{{ profile.twitter_url }}" target="_blank" rel="noopener">X</a></li>{% endif %}
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-heading">Explore</h3>
+                <ul class="footer-links">
+                    <li><a href="{% url 'business:home' %}">Home</a></li>
+                    <li><a href="{% url 'business:about' %}">About</a></li>
+                    <li><a href="{% url 'business:services' %}">Services</a></li>
+                    <li><a href="{% url 'business:gallery' %}">Gallery</a></li>
+                    <li><a href="{% url 'business:reviews' %}">Reviews</a></li>
+                    <li><a href="{% url 'business:booking' %}">Book a project</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-heading">Get in touch</h3>
+                <ul class="footer-contact">
+                    {% if profile.phone %}<li><a href="tel:{{ profile.phone_href|default:profile.phone }}">{{ profile.phone }}</a></li>{% endif %}
+                    {% if profile.email %}<li><a href="mailto:{{ profile.email }}">{{ profile.email }}</a></li>{% endif %}
+                    {% if profile.address %}<li>{{ profile.address|linebreaksbr }}</li>{% endif %}
+                    {% if profile.hours %}<li>{{ profile.hours|linebreaksbr }}</li>{% endif %}
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; {% now "Y" %} {{ profile.name }}. All rights reserved.</p>
+            <p class="footer-note">Built with Django.</p>
+        </div>
+    </footer>
+
+    <script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>

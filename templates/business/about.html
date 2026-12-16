@@ -1,0 +1,75 @@
+{% extends "business/base.html" %}
+{% block title %}About — {{ profile.name }}{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <div class="container">
+        <p class="eyebrow">Our story</p>
+        <h1 class="page-title">About {{ profile.name }}</h1>
+        <p class="page-text">{{ profile.tagline }}</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container split">
+        <div class="split-main">
+            <h2 class="section-title">How it started</h2>
+            <div class="prose">{{ profile.story|linebreaks }}</div>
+
+            <h2 class="section-title">Our mission</h2>
+            <div class="prose">{{ profile.mission|linebreaks }}</div>
+        </div>
+
+        <aside class="split-aside">
+            <div class="panel">
+                <h3 class="panel-title">Studio details</h3>
+                <ul class="info-list">
+                    {% if profile.phone %}<li class="info-item"><span class="info-label">Phone</span><span class="info-value"><a href="tel:{{ profile.phone_href|default:profile.phone }}">{{ profile.phone }}</a></span></li>{% endif %}
+                    {% if profile.email %}<li class="info-item"><span class="info-label">Email</span><span class="info-value"><a href="mailto:{{ profile.email }}">{{ profile.email }}</a></span></li>{% endif %}
+                    {% if profile.address %}<li class="info-item"><span class="info-label">Studio</span><span class="info-value">{{ profile.address|linebreaksbr }}</span></li>{% endif %}
+                    {% if profile.hours %}<li class="info-item"><span class="info-label">Hours</span><span class="info-value">{{ profile.hours|linebreaksbr }}</span></li>{% endif %}
+                </ul>
+                <a class="btn btn-primary btn-block" href="{% url 'business:booking' %}">Book a project</a>
+            </div>
+        </aside>
+    </div>
+</section>
+
+<section class="section section--alt">
+    <div class="container">
+        <div class="section-head">
+            <p class="eyebrow">What we value</p>
+            <h2 class="section-title">Three things we never compromise on</h2>
+        </div>
+        <div class="grid grid-3">
+            <article class="card value-card" data-reveal>
+                <span class="value-number">01</span>
+                <h3 class="card-title">Working code</h3>
+                <p class="card-text">Everything we deliver runs on your machine — with a setup guide so you can reproduce it in minutes.</p>
+            </article>
+            <article class="card value-card" data-reveal>
+                <span class="value-number">02</span>
+                <h3 class="card-title">Clear scope</h3>
+                <p class="card-text">You know what you are getting before we start. No hidden features, no surprise invoices.</p>
+            </article>
+            <article class="card value-card" data-reveal>
+                <span class="value-number">03</span>
+                <h3 class="card-title">Honest support</h3>
+                <p class="card-text">We answer questions after delivery — viva help, tweaks, and small fixes are included.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="cta-band">
+    <div class="container cta-inner">
+        <div>
+            <h2 class="cta-title">Let's work together</h2>
+            <p class="cta-text">Have a project in mind? We would love to hear about it.</p>
+        </div>
+        <a class="btn btn-primary" href="{% url 'business:booking' %}">Request a project</a>
+    </div>
+</section>
+
+{% endblock %}

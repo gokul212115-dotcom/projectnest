@@ -1,0 +1,102 @@
+{% extends "business/base.html" %}
+{% block title %}Reviews — {{ profile.name }}{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <div class="container">
+        <p class="eyebrow">Testimonials</p>
+        <h1 class="page-title">Client reviews</h1>
+        <p class="page-text">We only publish reviews from real projects. If you have worked with us, we would love to hear how it went.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="rating-summary">
+            <p class="rating-score">{{ average_rating|floatformat:1|default:"—" }}</p>
+            <span class="stars stars--lg" role="img" aria-label="Average rating {{ average_rating|floatformat:1 }} out of 5">
+                <span class="stars-base" aria-hidden="true">★★★★★</span>
+                <span class="stars-fill" style="width: {% widthratio average_rating 5 100 %}%" aria-hidden="true">★★★★★</span>
+            </span>
+            <p class="rating-count">Based on {{ review_count|default:0 }} review{{ review_count|pluralize }}</p>
+        </div>
+
+        {% if reviews %}
+            <div class="grid grid-3">
+                {% for review in reviews %}
+                    <article class="card review-card" data-reveal>
+                        <div class="review-head">
+                            <p class="review-name">{{ review.name }}</p>
+                            <p class="review-date">{{ review.created_at|date:"M j, Y" }}</p>
+                        </div>
+                        <span class="stars" role="img" aria-label="Rated {{ review.rating }} out of 5">
+                            <span class="stars-base" aria-hidden="true">★★★★★</span>
+                            <span class="stars-fill" style="width: {% widthratio review.rating 5 100 %}%" aria-hidden="true">★★★★★</span>
+                        </span>
+                        <p class="review-text">{{ review.text|linebreaksbr }}</p>
+                    </article>
+                {% endfor %}
+            </div>
+        {% else %}
+            <p class="empty-state">No reviews have been published yet. Be the first!</p>
+        {% endif %}
+    </div>
+</section>
+
+<section class="section section--alt">
+    <div class="container">
+        <div class="section-head">
+            <p class="eyebrow">Share your experience</p>
+            <h2 class="section-title">Leave a review</h2>
+            <p class="section-text">Reviews are read by a human before they appear on the site, so yours may take a day or two to show up.</p>
+        </div>
+
+        <form class="form-card form-card--narrow" method="post" novalidate>
+            {% csrf_token %}
+
+            {% if form.non_field_errors %}
+                <div class="form-errors" role="alert">
+                    {% for error in form.non_field_errors %}<p>{{ error }}</p>{% endfor %}
+                </div>
+            {% endif %}
+
+            <div class="form-grid">
+                <div class="field">
+                    <label for="{{ form.name.id_for_label }}">Your name</label>
+                    {{ form.name }}
+                    {% if form.name.errors %}<p class="field-error">{{ form.name.errors.0 }}</p>{% endif %}
+                </div>
+                <div class="field">
+                    <label for="{{ form.email.id_for_label }}">Email address <span class="field-hint">(not published)</span></label>
+                    {{ form.email }}
+                    {% if form.email.errors %}<p class="field-error">{{ form.email.errors.0 }}</p>{% endif %}
+                </div>
+                <fieldset class="field field--full rating-field">
+                    <legend>Your rating</legend>
+                    <div class="rating-options">
+                        {% for radio in form.rating %}
+                            <label class="rating-option" for="{{ radio.id_for_label }}">
+                                {{ radio.tag }}
+                                <span class="rating-star" aria-hidden="true">★</span>
+                                <span class="rating-value">{{ radio.choice_label }}</span>
+                            </label>
+                        {% endfor %}
+                    </div>
+                    {% if form.rating.errors %}<p class="field-error">{{ form.rating.errors.0 }}</p>{% endif %}
+                </fieldset>
+                <div class="field field--full">
+                    <label for="{{ form.text.id_for_label }}">Your review</label>
+                    {{ form.text }}
+                    {% if form.text.errors %}<p class="field-error">{{ form.text.errors.0 }}</p>{% endif %}
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button class="btn btn-primary" type="submit">Submit review</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+{% endblock %}

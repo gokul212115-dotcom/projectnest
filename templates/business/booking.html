@@ -1,0 +1,94 @@
+{% extends "business/base.html" %}
+{% block title %}Book a project — {{ profile.name }}{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <div class="container">
+        <p class="eyebrow">Booking</p>
+        <h1 class="page-title">Request a project</h1>
+        <p class="page-text">Fill in the form and we will confirm scope and availability within one business day. No payment is required at this stage.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container split split--form">
+        <div class="split-main">
+            <form class="form-card" method="post" novalidate>
+                {% csrf_token %}
+
+                {% if form.non_field_errors %}
+                    <div class="form-errors" role="alert">
+                        {% for error in form.non_field_errors %}<p>{{ error }}</p>{% endfor %}
+                    </div>
+                {% endif %}
+
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="{{ form.name.id_for_label }}">Full name</label>
+                        {{ form.name }}
+                        {% if form.name.errors %}<p class="field-error">{{ form.name.errors.0 }}</p>{% endif %}
+                    </div>
+                    <div class="field">
+                        <label for="{{ form.email.id_for_label }}">Email address</label>
+                        {{ form.email }}
+                        {% if form.email.errors %}<p class="field-error">{{ form.email.errors.0 }}</p>{% endif %}
+                    </div>
+                    <div class="field">
+                        <label for="{{ form.phone.id_for_label }}">Phone number</label>
+                        {{ form.phone }}
+                        {% if form.phone.errors %}<p class="field-error">{{ form.phone.errors.0 }}</p>{% endif %}
+                    </div>
+                    <div class="field">
+                        <label for="{{ form.service.id_for_label }}">Project type</label>
+                        {{ form.service }}
+                        {% if form.service.errors %}<p class="field-error">{{ form.service.errors.0 }}</p>{% endif %}
+                    </div>
+                    <div class="field">
+                        <label for="{{ form.preferred_date.id_for_label }}">Preferred start date</label>
+                        {{ form.preferred_date }}
+                        {% if form.preferred_date.errors %}<p class="field-error">{{ form.preferred_date.errors.0 }}</p>{% endif %}
+                    </div>
+                    <div class="field">
+                        <label for="{{ form.preferred_time.id_for_label }}">Preferred contact time</label>
+                        {{ form.preferred_time }}
+                        {% if form.preferred_time.errors %}<p class="field-error">{{ form.preferred_time.errors.0 }}</p>{% endif %}
+                    </div>
+                    <div class="field field--full">
+                        <label for="{{ form.message.id_for_label }}">Tell us about your project</label>
+                        {{ form.message }}
+                        {% if form.message.errors %}<p class="field-error">{{ form.message.errors.0 }}</p>{% endif %}
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button class="btn btn-primary" type="submit">Send project request</button>
+                    <p class="form-note">We reply to every request within one business day.</p>
+                </div>
+            </form>
+        </div>
+
+        <aside class="split-aside">
+            <div class="panel">
+                <h3 class="panel-title">Studio details</h3>
+                <ul class="info-list">
+                    {% if profile.phone %}<li class="info-item"><span class="info-label">Phone</span><span class="info-value"><a href="tel:{{ profile.phone_href|default:profile.phone }}">{{ profile.phone }}</a></span></li>{% endif %}
+                    {% if profile.email %}<li class="info-item"><span class="info-label">Email</span><span class="info-value"><a href="mailto:{{ profile.email }}">{{ profile.email }}</a></span></li>{% endif %}
+                    {% if profile.address %}<li class="info-item"><span class="info-label">Studio</span><span class="info-value">{{ profile.address|linebreaksbr }}</span></li>{% endif %}
+                    {% if profile.hours %}<li class="info-item"><span class="info-label">Hours</span><span class="info-value">{{ profile.hours|linebreaksbr }}</span></li>{% endif %}
+                </ul>
+            </div>
+
+            {% if profile.booking_notes_list %}
+                <div class="panel panel--soft">
+                    <h3 class="panel-title">Good to know</h3>
+                    <ul class="check-list">
+                        {% for note in profile.booking_notes_list %}<li>{{ note }}</li>{% endfor %}
+                    </ul>
+                </div>
+            {% endif %}
+        </aside>
+    </div>
+</section>
+
+{% endblock %}

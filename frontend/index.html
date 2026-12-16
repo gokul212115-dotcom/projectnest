@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectNest</title>
+    <meta name="description" data-business="tagline" content="Project development, done properly">
+    <link rel="icon" href="data:,">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">P</span>
+                <span class="brand-text">
+                    <span class="brand-name" data-business="name">ProjectNest</span>
+                    <span class="brand-tagline" data-business="tagline">Project development, done properly</span>
+                </span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false"
+                    aria-controls="primary-nav" aria-label="Toggle navigation">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+
+            <nav class="site-nav" id="primary-nav" aria-label="Primary">
+                <ul class="nav-list">
+                    <li><a class="nav-link is-active" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="about.html">About</a></li>
+                    <li><a class="nav-link" href="services.html">Services</a></li>
+                    <li><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li><a class="nav-link" href="reviews.html">Reviews</a></li>
+                </ul>
+                <a class="btn btn-primary btn-sm nav-cta" href="booking.html">Book a project</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <section class="hero">
+            <div class="hero-bg"></div>
+            <div class="container hero-inner">
+                <p class="eyebrow" data-business="tagline">Project development, done properly</p>
+                <h1 class="hero-title" data-business="headline">From idea to working project.</h1>
+                <p class="hero-text" data-business="intro">
+                    ProjectNest turns your idea into working software — mini projects,
+                    full projects, web apps and documentation, built with clean code
+                    and honest support.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="booking.html">Book a project</a>
+                    <a class="btn btn-ghost" href="gallery.html">View the work</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="strip">
+            <div class="container strip-grid" data-stats>
+                <div class="strip-item">
+                    <p class="strip-value">100+</p>
+                    <p class="strip-label">Projects delivered</p>
+                </div>
+                <div class="strip-item">
+                    <p class="strip-value">10+</p>
+                    <p class="strip-label">Tech stacks</p>
+                </div>
+                <div class="strip-item">
+                    <p class="strip-value">24h</p>
+                    <p class="strip-label">Average reply time</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">What we do</p>
+                    <h2 class="section-title">Projects built around your goal</h2>
+                    <p class="section-text">
+                        Every package is tailored to what you actually need — from a single
+                        mini project to a complete application with documentation.
+                    </p>
+                </div>
+
+                <div class="grid grid-3" data-services="featured">
+                    <!-- Fallback cards (replaced automatically by js/config.js) -->
+                    <article class="card service-card">
+                        <div class="card-media"><div class="media-placeholder">Mini Project</div></div>
+                        <div class="card-body">
+                            <h3 class="card-title">Mini Project</h3>
+                            <p class="card-text">A compact, working project with clean source code and a short report.</p>
+                            <div class="card-meta">
+                                <span class="price">From ₹4,500</span>
+                                <span class="duration">2–3 weeks</span>
+                            </div>
+                            <a class="card-link" href="services.html">Learn more &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="section-actions">
+                    <a class="btn btn-outline" href="services.html">See all services</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--alt">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Recent work</p>
+                    <h2 class="section-title">From the portfolio</h2>
+                </div>
+
+                <div class="gallery-grid">
+                    <figure class="gallery-item" data-reveal>
+                        <div class="media-placeholder">Web App</div>
+                        <figcaption class="gallery-caption"><span class="gallery-title">Inventory dashboard</span></figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-reveal>
+                        <div class="media-placeholder">Mini Project</div>
+                        <figcaption class="gallery-caption"><span class="gallery-title">Attendance tracker</span></figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-reveal>
+                        <div class="media-placeholder">Full Project</div>
+                        <figcaption class="gallery-caption"><span class="gallery-title">College management system</span></figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-reveal>
+                        <div class="media-placeholder">Mobile App</div>
+                        <figcaption class="gallery-caption"><span class="gallery-title">Expense tracker</span></figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-reveal>
+                        <div class="media-placeholder">Backend</div>
+                        <figcaption class="gallery-caption"><span class="gallery-title">REST API for booking</span></figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-reveal>
+                        <div class="media-placeholder">Docs</div>
+                        <figcaption class="gallery-caption"><span class="gallery-title">Project report &amp; slides</span></figcaption>
+                    </figure>
+                </div>
+
+                <div class="section-actions">
+                    <a class="btn btn-outline" href="gallery.html">Browse the full gallery</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Kind words</p>
+                    <h2 class="section-title">What clients say</h2>
+                </div>
+
+                <div class="grid grid-3">
+                    <article class="card review-card" data-reveal>
+                        <div class="review-head">
+                            <p class="review-name">Arjun K.</p>
+                            <p class="review-date">Sep 12, 2025</p>
+                        </div>
+                        <span class="stars" role="img" aria-label="Rated 5 out of 5">
+                            <span class="stars-base" aria-hidden="true">★★★★★</span>
+                            <span class="stars-fill" style="width: 100%" aria-hidden="true">★★★★★</span>
+                        </span>
+                        <p class="review-text">Delivered my full project on time with clear docs. Viva support was a bonus.</p>
+                    </article>
+
+                    <article class="card review-card" data-reveal>
+                        <div class="review-head">
+                            <p class="review-name">Meera S.</p>
+                            <p class="review-date">Aug 30, 2025</p>
+                        </div>
+                        <span class="stars" role="img" aria-label="Rated 5 out of 5">
+                            <span class="stars-base" aria-hidden="true">★★★★★</span>
+                            <span class="stars-fill" style="width: 100%" aria-hidden="true">★★★★★</span>
+                        </span>
+                        <p class="review-text">Needed a small web app quickly — got it working and well-documented within two weeks.</p>
+                    </article>
+
+                    <article class="card review-card" data-reveal>
+                        <div class="review-head">
+                            <p class="review-name">Rahul V.</p>
+                            <p class="review-date">Jul 18, 2025</p>
+                        </div>
+                        <span class="stars" role="img" aria-label="Rated 5 out of 5">
+                            <span class="stars-base" aria-hidden="true">★★★★★</span>
+                            <span class="stars-fill" style="width: 100%" aria-hidden="true">★★★★★</span>
+                        </span>
+                        <p class="review-text">Honest pricing, patient replies, and the code actually ran on first try.</p>
+                    </article>
+                </div>
+
+                <div class="section-actions">
+                    <a class="btn btn-outline" href="reviews.html">Read all reviews</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-band">
+            <div class="container cta-inner">
+                <div>
+                    <h2 class="cta-title">Ready to start your project?</h2>
+                    <p class="cta-text">Tell us what you have in mind and we will get back to you within one business day.</p>
+                </div>
+                <a class="btn btn-primary" href="booking.html">Request a project</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand brand--footer" href="index.html">
+                    <span class="brand-mark" aria-hidden="true">P</span>
+                    <span class="brand-text"><span class="brand-name" data-business="name">ProjectNest</span></span>
+                </a>
+                <p class="footer-text" data-business="intro">
+                    ProjectNest turns your idea into working software — mini projects,
+                    full projects, web apps and documentation.
+                </p>
+                <ul class="social-list">
+                    <li><a data-social="instagram" href="#">Instagram</a></li>
+                    <li><a data-social="facebook" href="#">Facebook</a></li>
+                    <li><a data-social="x" href="#">X</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-heading">Explore</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="booking.html">Book a project</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-heading">Get in touch</h3>
+                <ul class="footer-contact">
+                    <li><a data-business-href="phone" href="tel:+919500941339" data-business="phone">+91 95009 41339</a></li>
+                    <li data-business="address">Home-based studio<br>Remote-first, on-site by appointment</li>
+                    <li data-business="hours">Mon – Sun, 8:00 AM – 4:00 PM</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; <span data-business-year>2026</span> <span data-business="name">ProjectNest</span>. All rights reserved.</p>
+            <p class="footer-note">Standalone preview</p>
+        </div>
+    </footer>
+
+    <script src="/js/config.js"></script>
+    <script src="/js/script.js"></script>
+</body>
+</html>
