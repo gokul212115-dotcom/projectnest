@@ -82,3 +82,81 @@ def send_review_notification(review):
         f"http://127.0.0.1:8000/admin/business/review/{review.pk}/change/",
     ])
     return _send(subject, body)
+
+def _send_to_customer(subject, body, recipient):
+    """Send an email to a customer (not the admin)."""
+    if not recipient or not getattr(settings, 'EMAIL_HOST_USER', ''):
+        logger.info("Email not configured — skipping customer email: %s", subject)
+        return False
+    try:
+        send_mail(
+            subject=subject,
+            message=body,
+            from_email=settings.DEFAULT_FROM_EMAIL,
+            recipient_list=[recipient],
+            fail_silently=False,
+        )
+        logger.info("Sent customer email: %s → %s", subject, recipient)
+        return True
+    except Exception as exc:
+        logger.exception("Failed to send customer email (%s): %s", subject, exc)
+        return False
+
+
+def send_status_change_notification(booking):
+    """Email the customer when admin changes the booking status."""
+    if not booking.email:
+        return False
+
+    status_info = {
+        'confirmed': (
+            "Booking confirmed",
+            f"Hi {booking.name},\n\n"
+            f"Great news — your booking with ProjectNest is confirmed.\n\n"
+            f"Service: {booking.service.title if booking.service else 'as discussed'}\n"
+            f"Preferred date: {booking.preferred_date or 'flexible'}\n"
+            f"Preferred time: {booking.get_preferred_time_display() or 'any'}\n\n"
+            f"We will be in touch shortly to confirm the details.\n\n"
+            f"— ProjectNest"
+        ),
+        'completed': (
+            "Your project is complete",
+            f"Hi {booking.name},\n\n"
+            f"Your project with ProjectNest is now complete. Thank you for working with us!\n\n"
+            f"If you have a moment, we would love to hear your feedback — leave a review at:\n"
+            f"https://projectnest-atii.onrender.com/reviews/\n\n"
+            f"— ProjectNest"
+        ),
+        'cancelled': (
+            "Booking cancelled",
+            f"Hi {booking.name},\n\n"
+            f"Your booking with ProjectNest has been cancelled.\n\n"
+            f"If this was a mistake, or you would like to reschedule, reply to this email or book again at:\n"
+            f"https://projectnest-atii.onrender.com/booking/\n\n"
+            f"— ProjectNest"
+        ),
+    }
+
+    if booking.status not in status_info:
+        return False
+
+    subject_tail, body = status_info[booking.status]
+    return _send_to_customer(
+        f"[ProjectNest] {subject_tail}",
+        body,
+        booking.email,
+    )
+
+
+def send_review_approved_notification(review):
+    """Email the reviewer when their review is approved."""
+    if not review.email:
+        return False
+    subject = "[ProjectNest] Your review is live"
+    body = (
+        f"Hi {review.name},\n\n"
+        f"Thank you for your review — it's now live on our site.\n\n"
+        f"See it at: https://projectnest-atii.onrender.com/reviews/\n\n"
+        f"— ProjectNest"
+    )
+    return _send_to_customer(subject, body, review.email)

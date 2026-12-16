@@ -1,5 +1,9 @@
 from django.contrib import admin
 from .models import BusinessProfile, Service, GalleryImage, Booking, Review
+from .notifications import (
+    send_status_change_notification,
+    send_review_approved_notification,
+)
 
 
 @admin.register(BusinessProfile)
@@ -38,6 +42,18 @@ class BookingAdmin(admin.ModelAdmin):
     readonly_fields = ('created_at',)
     date_hierarchy = 'created_at'
 
+    def save_model(self, request, obj, form, change):
+        """Detect status change and email customer."""
+        old_status = None
+        if change:
+            try:
+                old_status = Booking.objects.get(pk=obj.pk).status
+            except Booking.DoesNotExist:
+                pass
+        super().save_model(request, obj, form, change)
+        if change and old_status and old_status != obj.status:
+            send_status_change_notification(obj)
+
 
 @admin.register(Review)
 class ReviewAdmin(admin.ModelAdmin):
@@ -48,10 +64,28 @@ class ReviewAdmin(admin.ModelAdmin):
     readonly_fields = ('created_at',)
     actions = ('approve_reviews', 'unapprove_reviews')
 
+    def save_model(self, request, obj, form, change):
+        """Email reviewer when their review is approved (single row edit)."""
+        was_approved = False
+        if change:
+            try:
+                was_approved = Review.objects.get(pk=obj.pk).approved
+            except Review.DoesNotExist:
+                pass
+        super().save_model(request, obj, form, change)
+        if obj.approved and not was_approved:
+            send_review_approved_notification(obj)
+
     @admin.action(description="Approve selected reviews")
     def approve_reviews(self, request, queryset):
-        updated = queryset.update(approved=True)
-        self.message_user(request, f"Approved {updated} review(s).")
+        """Bulk approve — email each reviewer."""
+        count = 0
+        for review in queryset.filter(approved=False):
+            review.approved = True
+            review.save()
+            send_review_approved_notification(review)
+            count += 1
+        self.message_user(request, f"Approved {count} review(s) and notified each reviewer.")
 
     @admin.action(description="Unapprove selected reviews")
     def unapprove_reviews(self, request, queryset):
