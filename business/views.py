@@ -51,7 +51,7 @@ def booking(request):
         form = BookingForm(request.POST)
         if form.is_valid():
             obj = form.save()
-#send_booking_notification(obj)
+            send_booking_notification(obj)
             messages.success(
                 request,
                 f"Thanks {obj.name} — we received your request and will reply within one business day."
@@ -76,7 +76,7 @@ def reviews(request):
             review = form.save(commit=False)
             review.approved = False
             review.save()
-#send_review_notification(review)
+            send_review_notification(review)
             messages.success(
                 request,
                 "Thanks for your review — it will appear once we've read it (usually within a day)."
