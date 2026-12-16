@@ -135,3 +135,27 @@ DEFAULT_FROM_EMAIL = os.environ.get(
 ADMIN_EMAIL = os.environ.get(
     'ADMIN_EMAIL', 'projectnest.team@gmail.com'
 )
+# ── Logging — shows notification INFO/ERROR in Render Logs ──
+LOGGING = {
+    'version': 1,
+    'disable_existing_loggers': False,
+    'formatters': {
+        'simple': {
+            'format': '{levelname} {asctime} {name} {message}',
+            'style': '{',
+        },
+    },
+    'handlers': {
+        'console': {
+            'class': 'logging.StreamHandler',
+            'formatter': 'simple',
+        },
+    },
+    'loggers': {
+        'business': {
+            'handlers': ['console'],
+            'level': 'INFO',
+            'propagate': False,
+        },
+    },
+}

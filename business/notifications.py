@@ -1,6 +1,6 @@
 """Email notifications for ProjectNest.
 
-Called from business/views.py after a successful form save.
+Called from business/views.py and business/admin.py.
 Failures are logged but never break the form submission.
 """
 import logging
@@ -9,6 +9,12 @@ from django.conf import settings
 from django.core.mail import send_mail
 
 logger = logging.getLogger(__name__)
+
+
+def _is_configured():
+    """Return True if Brevo API key is set (anymail backend)."""
+    anymail_conf = getattr(settings, 'ANYMAIL', {}) or {}
+    return bool(anymail_conf.get('BREVO_API_KEY'))
 
 
 def _recipient():
@@ -21,7 +27,7 @@ def _recipient():
 
 def _send(subject, body):
     to = _recipient()
-    if not to or not getattr(settings, 'EMAIL_HOST_USER', ''):
+    if not to or not _is_configured():
         logger.info(
             "Email not configured — skipping notification: %s", subject
         )
@@ -38,6 +44,26 @@ def _send(subject, body):
         return True
     except Exception as exc:
         logger.exception("Failed to send email (%s): %s", subject, exc)
+        return False
+
+
+def _send_to_customer(subject, body, recipient):
+    """Send an email to a customer (not the admin)."""
+    if not recipient or not _is_configured():
+        logger.info("Email not configured — skipping customer email: %s", subject)
+        return False
+    try:
+        send_mail(
+            subject=subject,
+            message=body,
+            from_email=settings.DEFAULT_FROM_EMAIL,
+            recipient_list=[recipient],
+            fail_silently=False,
+        )
+        logger.info("Sent customer email: %s → %s", subject, recipient)
+        return True
+    except Exception as exc:
+        logger.exception("Failed to send customer email (%s): %s", subject, exc)
         return False
 
 
@@ -59,7 +85,7 @@ def send_booking_notification(booking):
         booking.message or "(no message)",
         "",
         "—",
-        f"Open in admin: http://127.0.0.1:8000/admin/business/booking/{booking.pk}/change/",
+        f"Open in admin: https://projectnest-atii.onrender.com/admin/business/booking/{booking.pk}/change/",
     ])
     return _send(subject, body)
 
@@ -79,28 +105,9 @@ def send_review_notification(review):
         "",
         "—",
         "Approve or reject in admin:",
-        f"http://127.0.0.1:8000/admin/business/review/{review.pk}/change/",
+        f"https://projectnest-atii.onrender.com/admin/business/review/{review.pk}/change/",
     ])
     return _send(subject, body)
-
-def _send_to_customer(subject, body, recipient):
-    """Send an email to a customer (not the admin)."""
-    if not recipient or not getattr(settings, 'EMAIL_HOST_USER', ''):
-        logger.info("Email not configured — skipping customer email: %s", subject)
-        return False
-    try:
-        send_mail(
-            subject=subject,
-            message=body,
-            from_email=settings.DEFAULT_FROM_EMAIL,
-            recipient_list=[recipient],
-            fail_silently=False,
-        )
-        logger.info("Sent customer email: %s → %s", subject, recipient)
-        return True
-    except Exception as exc:
-        logger.exception("Failed to send customer email (%s): %s", subject, exc)
-        return False
 
 
 def send_status_change_notification(booking):
