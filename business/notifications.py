@@ -167,3 +167,39 @@ def send_review_approved_notification(review):
         f"— ProjectNest"
     )
     return _send_to_customer(subject, body, review.email)
+
+def send_booking_ack_to_customer(booking):
+    """Auto-reply to the customer when they submit a booking."""
+    if not booking.email:
+        return False
+    subject = "Thanks — we received your booking request"
+    body = (
+        f"Hi {booking.name},\n\n"
+        f"Thanks for reaching out to ProjectNest — we have received your booking "
+        f"request and will reply within one business day.\n\n"
+        f"Here is a summary of what you submitted:\n\n"
+        f"Service:        {booking.service.title if booking.service else 'as discussed'}\n"
+        f"Preferred date: {booking.preferred_date or 'flexible'}\n"
+        f"Preferred time: {booking.get_preferred_time_display() or 'any'}\n"
+        f"Message:        {booking.message or '(no message)'}\n\n"
+        f"If anything looks wrong, just reply to this email.\n\n"
+        f"— ProjectNest\n"
+        f"https://projectnest-atii.onrender.com"
+    )
+    return _send_to_customer(subject, body, booking.email)
+
+
+def send_review_ack_to_customer(review):
+    """Auto-reply to the customer when they submit a review."""
+    if not review.email:
+        return False
+    subject = "Thanks for your review"
+    body = (
+        f"Hi {review.name},\n\n"
+        f"Thanks for leaving a review for ProjectNest. Your review is in our "
+        f"moderation queue and will appear on the site within a day or two "
+        f"once we have read it.\n\n"
+        f"— ProjectNest\n"
+        f"https://projectnest-atii.onrender.com/reviews/"
+    )
+    return _send_to_customer(subject, body, review.email)

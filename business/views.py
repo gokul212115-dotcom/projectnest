@@ -1,12 +1,15 @@
 from django.contrib import messages
 from django.db.models import Avg
 from django.shortcuts import redirect, render
+from django.urls import reverse
 
 from .forms import BookingForm, ReviewForm
 from .models import GalleryImage, Review, Service
 from .notifications import (
     send_booking_notification,
+    send_booking_ack_to_customer,
     send_review_notification,
+    send_review_ack_to_customer,
 )
 
 
@@ -52,11 +55,9 @@ def booking(request):
         if form.is_valid():
             obj = form.save()
             send_booking_notification(obj)
-            messages.success(
-                request,
-                f"Thanks {obj.name} — we received your request and will reply within one business day."
-            )
-            return redirect('business:booking')
+            send_booking_ack_to_customer(obj)
+            request.session['last_booking_name'] = obj.name
+            return redirect('business:booking_thank_you')
     else:
         initial = {}
         slug = request.GET.get('service')
@@ -69,6 +70,23 @@ def booking(request):
     return render(request, 'business/booking.html', {'form': form})
 
 
+def booking_thank_you(request):
+    name = request.session.pop('last_booking_name', None)
+    return render(request, 'business/thank-you.html', {
+        'eyebrow': 'Booking received',
+        'page_title': 'Booking received',
+        'heading': f'Thank you, {name}!' if name else 'Thank you!',
+        'message': 'Your booking request has been received.',
+        'detail': 'We will get back to you within one business day. '
+                  'A confirmation email is on its way to your inbox — '
+                  'check spam if you do not see it.',
+        'cta_url': reverse('business:home'),
+        'cta_label': 'Back to home',
+        'secondary_url': reverse('business:services'),
+        'secondary_label': 'Browse services',
+    })
+
+
 def reviews(request):
     if request.method == 'POST':
         form = ReviewForm(request.POST)
@@ -77,11 +95,9 @@ def reviews(request):
             review.approved = False
             review.save()
             send_review_notification(review)
-            messages.success(
-                request,
-                "Thanks for your review — it will appear once we've read it (usually within a day)."
-            )
-            return redirect('business:reviews')
+            send_review_ack_to_customer(review)
+            request.session['last_review_name'] = review.name
+            return redirect('business:review_thank_you')
     else:
         form = ReviewForm()
 
@@ -92,4 +108,20 @@ def reviews(request):
         'average_rating': avg,
         'review_count': qs.count(),
         'form': form,
+    })
+
+
+def review_thank_you(request):
+    name = request.session.pop('last_review_name', None)
+    return render(request, 'business/thank-you.html', {
+        'eyebrow': 'Review received',
+        'page_title': 'Review received',
+        'heading': f'Thanks, {name}!' if name else 'Thanks for your review!',
+        'message': 'Your review is in our moderation queue.',
+        'detail': 'We read every review before publishing, so yours will go live '
+                  'within a day or two.',
+        'cta_url': reverse('business:reviews'),
+        'cta_label': 'Read other reviews',
+        'secondary_url': reverse('business:home'),
+        'secondary_label': 'Back to home',
     })
