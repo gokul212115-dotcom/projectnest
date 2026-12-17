@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}{{ profile.name }}{% endblock %}</title>
     <meta name="description" content="{% block meta_description %}{{ profile.tagline }}{% endblock %}">
-    <link rel="icon" href="data:,">
+    <link rel="icon" type="image/svg+xml" href="{% static 'img/favicon.svg' %}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -21,11 +21,11 @@
                 {% if profile.logo %}
                     <img class="brand-logo" src="{{ profile.logo.url }}" alt="{{ profile.name }} logo">
                 {% else %}
-                    <span class="brand-mark" aria-hidden="true">{{ profile.name|slice:":1" }}</span>
+                    <img class="brand-logo-mark" src="{% static 'img/logo-mark.svg' %}" alt="" aria-hidden="true">
                 {% endif %}
                 <span class="brand-text">
                     <span class="brand-name">{{ profile.name }}</span>
-                    <span class="brand-tagline">{{ profile.tagline }}</span>
+                    <span class="brand-tagline">by Gokulakannan &amp; Gokilapriya</span>
                 </span>
             </a>
 
@@ -67,7 +67,11 @@
         <div class="container footer-grid">
             <div class="footer-brand">
                 <a class="brand brand--footer" href="{% url 'business:home' %}">
-                    <span class="brand-mark" aria-hidden="true">{{ profile.name|slice:":1" }}</span>
+                    {% if profile.logo %}
+                        <img class="brand-logo" src="{{ profile.logo.url }}" alt="{{ profile.name }} logo">
+                    {% else %}
+                        <img class="brand-logo-mark" src="{% static 'img/logo-mark.svg' %}" alt="" aria-hidden="true">
+                    {% endif %}
                     <span class="brand-text"><span class="brand-name">{{ profile.name }}</span></span>
                 </a>
                 <p class="footer-text">{{ profile.intro|truncatewords:28 }}</p>
@@ -103,7 +107,7 @@
 
         <div class="container footer-bottom">
             <p>&copy; {% now "Y" %} {{ profile.name }}. All rights reserved.</p>
-            <p class="footer-note">Built with Django.</p>
+            <p class="footer-note">Built with Django. By GG'S.</p>
         </div>
     </footer>
 

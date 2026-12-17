@@ -1123,3 +1123,16 @@ body.nav-open .nav-toggle-bar:nth-child(3) { transform: translateY(-7px) rotate(
 }
 
 .brand-name { font-size: 1.1875rem; }
+
+/* Brand logo mark (SVG nest icon) */
+.brand-logo-mark {
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+    display: block;
+}
+.brand--footer .brand-logo-mark {
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+}
