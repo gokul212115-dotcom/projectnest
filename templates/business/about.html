@@ -1,5 +1,5 @@
 {% extends "business/base.html" %}
-{% block title %}About — {{ profile.name }}{% endblock %}
+{% block title %}About - {{ profile.name }}{% endblock %}
 
 {% block content %}
 
@@ -16,6 +16,12 @@
         <div class="split-main">
             <h2 class="section-title">How it started</h2>
             <div class="prose">{{ profile.story|linebreaks }}</div>
+
+            {% if profile.hero_image %}
+                <figure style="margin: 2rem 0; border-radius: 14px; overflow: hidden;">
+                    <img src="{{ profile.hero_image.url }}" alt="{{ profile.name }}" style="width: 100%; display: block;">
+                </figure>
+            {% endif %}
 
             <h2 class="section-title">Our mission</h2>
             <div class="prose">{{ profile.mission|linebreaks }}</div>
@@ -46,7 +52,7 @@
             <article class="card value-card" data-reveal>
                 <span class="value-number">01</span>
                 <h3 class="card-title">Working code</h3>
-                <p class="card-text">Everything we deliver runs on your machine — with a setup guide so you can reproduce it in minutes.</p>
+                <p class="card-text">Everything we deliver runs on your machine - with a setup guide so you can reproduce it in minutes.</p>
             </article>
             <article class="card value-card" data-reveal>
                 <span class="value-number">02</span>
@@ -56,7 +62,7 @@
             <article class="card value-card" data-reveal>
                 <span class="value-number">03</span>
                 <h3 class="card-title">Honest support</h3>
-                <p class="card-text">We answer questions after delivery — viva help, tweaks, and small fixes are included.</p>
+                <p class="card-text">We answer questions after delivery - viva help, tweaks, and small fixes are included.</p>
             </article>
         </div>
     </div>
