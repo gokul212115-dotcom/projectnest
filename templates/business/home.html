@@ -1,6 +1,7 @@
 {% extends "business/base.html" %}
 {% load static %}
-{% block title %}{{ profile.name }} — {{ profile.tagline }}{% endblock %}
+{% load service_images %}
+{% block title %}{{ profile.name }} - {{ profile.tagline }}{% endblock %}
 
 {% block content %}
 
@@ -37,7 +38,7 @@
         <div class="section-head">
             <p class="eyebrow">What we do</p>
             <h2 class="section-title">Projects built around your goal</h2>
-            <p class="section-text">Every package is tailored to what you actually need — from a single mini project to a complete application with documentation.</p>
+            <p class="section-text">Every package is tailored to what you actually need - from a single mini project to a complete application with documentation.</p>
         </div>
         {% if featured_services %}
             <div class="grid grid-3">
@@ -47,7 +48,7 @@
                             {% if service.image %}
                                 <img src="{{ service.image.url }}" alt="{{ service.title }}" loading="lazy">
                             {% else %}
-                                <div class="media-placeholder">{{ service.title }}</div>
+                                <img src="{% static service.slug|service_image %}" alt="{{ service.title }}" loading="lazy">
                             {% endif %}
                         </div>
                         <div class="card-body">
@@ -63,7 +64,7 @@
                 {% endfor %}
             </div>
         {% else %}
-            <p class="empty-state">No services published yet — add some in /admin/.</p>
+            <p class="empty-state">No services published yet - add some in /admin/.</p>
         {% endif %}
         <div class="section-actions">
             <a class="btn btn-outline" href="{% url 'business:services' %}">See all services</a>
