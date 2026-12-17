@@ -1,4 +1,5 @@
 {% extends "business/base.html" %}
+{% load static %}
 {% block title %}{{ profile.name }} — {{ profile.tagline }}{% endblock %}
 
 {% block content %}
@@ -62,7 +63,7 @@
                 {% endfor %}
             </div>
         {% else %}
-            <p class="empty-state">No services published yet — run manage.py seed_data or add some in /admin/.</p>
+            <p class="empty-state">No services published yet — add some in /admin/.</p>
         {% endif %}
         <div class="section-actions">
             <a class="btn btn-outline" href="{% url 'business:services' %}">See all services</a>
@@ -70,7 +71,6 @@
     </div>
 </section>
 
-{% if featured_images %}
 <section class="section section--alt">
     <div class="container">
         <div class="section-head">
@@ -78,25 +78,36 @@
             <h2 class="section-title">From the portfolio</h2>
         </div>
         <div class="gallery-grid">
-            {% for image in featured_images %}
-                <figure class="gallery-item" data-reveal>
-                    {% if image.image %}
-                        <img src="{{ image.image.url }}" alt="{{ image.title|default:'Gallery image' }}" loading="lazy">
-                    {% else %}
-                        <div class="media-placeholder">{{ image.title|default:"Sample" }}</div>
-                    {% endif %}
-                    {% if image.title %}
-                        <figcaption class="gallery-caption"><span class="gallery-title">{{ image.title }}</span></figcaption>
-                    {% endif %}
-                </figure>
-            {% endfor %}
+            <figure class="gallery-item" data-reveal>
+                <img src="{% static 'img/project-1.svg' %}" alt="Inventory dashboard" loading="lazy">
+                <figcaption class="gallery-caption"><span class="gallery-title">Inventory dashboard</span></figcaption>
+            </figure>
+            <figure class="gallery-item" data-reveal>
+                <img src="{% static 'img/project-2.svg' %}" alt="Attendance tracker" loading="lazy">
+                <figcaption class="gallery-caption"><span class="gallery-title">Attendance tracker</span></figcaption>
+            </figure>
+            <figure class="gallery-item" data-reveal>
+                <img src="{% static 'img/project-3.svg' %}" alt="College management system" loading="lazy">
+                <figcaption class="gallery-caption"><span class="gallery-title">College management system</span></figcaption>
+            </figure>
+            <figure class="gallery-item" data-reveal>
+                <img src="{% static 'img/project-4.svg' %}" alt="Expense tracker" loading="lazy">
+                <figcaption class="gallery-caption"><span class="gallery-title">Expense tracker</span></figcaption>
+            </figure>
+            <figure class="gallery-item" data-reveal>
+                <img src="{% static 'img/project-5.svg' %}" alt="Booking REST API" loading="lazy">
+                <figcaption class="gallery-caption"><span class="gallery-title">Booking REST API</span></figcaption>
+            </figure>
+            <figure class="gallery-item" data-reveal>
+                <img src="{% static 'img/project-6.svg' %}" alt="Salon booking site" loading="lazy">
+                <figcaption class="gallery-caption"><span class="gallery-title">Salon booking site</span></figcaption>
+            </figure>
         </div>
         <div class="section-actions">
             <a class="btn btn-outline" href="{% url 'business:gallery' %}">Browse the full gallery</a>
         </div>
     </div>
 </section>
-{% endif %}
 
 {% if latest_reviews %}
 <section class="section">

@@ -1,4 +1,5 @@
 {% extends "business/base.html" %}
+{% load static %}
 {% block title %}Gallery — {{ profile.name }}{% endblock %}
 
 {% block content %}
@@ -13,34 +14,59 @@
 
 <section class="section">
     <div class="container">
-        {% if categories %}
-            <div class="gallery-filters" role="group" aria-label="Filter projects by category">
-                <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All</button>
-                {% for category in categories %}
-                    <button class="chip" type="button" data-filter="{{ category }}" aria-pressed="false">{{ category }}</button>
-                {% endfor %}
-            </div>
-        {% endif %}
+        <div class="gallery-filters" role="group" aria-label="Filter projects by category">
+            <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-filter="Web" aria-pressed="false">Web</button>
+            <button class="chip" type="button" data-filter="Mini Project" aria-pressed="false">Mini Project</button>
+            <button class="chip" type="button" data-filter="Full Project" aria-pressed="false">Full Project</button>
+            <button class="chip" type="button" data-filter="Mobile App" aria-pressed="false">Mobile App</button>
+            <button class="chip" type="button" data-filter="Backend" aria-pressed="false">Backend</button>
+        </div>
 
-        {% if images %}
-            <div class="gallery-grid">
-                {% for image in images %}
-                    <figure class="gallery-item" data-category="{{ image.category }}" data-reveal>
-                        {% if image.image %}
-                            <img src="{{ image.image.url }}" alt="{{ image.title|default:'Gallery image' }}" loading="lazy">
-                        {% else %}
-                            <div class="media-placeholder">{{ image.title|default:"Sample" }}</div>
-                        {% endif %}
-                        <figcaption class="gallery-caption">
-                            {% if image.title %}<span class="gallery-title">{{ image.title }}</span>{% endif %}
-                            {% if image.caption %}<span class="gallery-sub">{{ image.caption }}</span>{% endif %}
-                        </figcaption>
-                    </figure>
-                {% endfor %}
-            </div>
-        {% else %}
-            <p class="empty-state">No images have been uploaded yet.</p>
-        {% endif %}
+        <div class="gallery-grid">
+            <figure class="gallery-item" data-category="Web" data-reveal>
+                <img src="{% static 'img/project-1.svg' %}" alt="Inventory dashboard" loading="lazy">
+                <figcaption class="gallery-caption">
+                    <span class="gallery-title">Inventory dashboard</span>
+                    <span class="gallery-sub">Django + SQLite</span>
+                </figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="Mini Project" data-reveal>
+                <img src="{% static 'img/project-2.svg' %}" alt="Attendance tracker" loading="lazy">
+                <figcaption class="gallery-caption">
+                    <span class="gallery-title">Attendance tracker</span>
+                    <span class="gallery-sub">Python + Tkinter</span>
+                </figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="Full Project" data-reveal>
+                <img src="{% static 'img/project-3.svg' %}" alt="College management system" loading="lazy">
+                <figcaption class="gallery-caption">
+                    <span class="gallery-title">College management system</span>
+                    <span class="gallery-sub">Full docs + slides</span>
+                </figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="Mobile App" data-reveal>
+                <img src="{% static 'img/project-4.svg' %}" alt="Expense tracker" loading="lazy">
+                <figcaption class="gallery-caption">
+                    <span class="gallery-title">Expense tracker</span>
+                    <span class="gallery-sub">React Native</span>
+                </figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="Backend" data-reveal>
+                <img src="{% static 'img/project-5.svg' %}" alt="Booking REST API" loading="lazy">
+                <figcaption class="gallery-caption">
+                    <span class="gallery-title">Booking REST API</span>
+                    <span class="gallery-sub">Django REST</span>
+                </figcaption>
+            </figure>
+            <figure class="gallery-item" data-category="Web" data-reveal>
+                <img src="{% static 'img/project-6.svg' %}" alt="Salon booking site" loading="lazy">
+                <figcaption class="gallery-caption">
+                    <span class="gallery-title">Salon booking site</span>
+                    <span class="gallery-sub">HTML · CSS · JS</span>
+                </figcaption>
+            </figure>
+        </div>
     </div>
 </section>
 

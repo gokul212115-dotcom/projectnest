@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <defs><linearGradient id="bg6" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fbf8f4"/><stop offset="1" stop-color="#f3e6d7"/>
+  </linearGradient></defs>
+  <rect width="800" height="800" fill="url(#bg6)"/>
+  <rect x="60" y="60" width="680" height="680" rx="14" fill="#fff" stroke="#e7e1d8"/>
+  <rect x="60" y="60" width="680" height="36" rx="14" fill="#f0ebe3"/>
+  <rect x="60" y="80" width="680" height="16" fill="#f0ebe3"/>
+  <circle cx="86" cy="78" r="5" fill="#e77"/><circle cx="106" cy="78" r="5" fill="#ec9"/><circle cx="126" cy="78" r="5" fill="#7c9"/>
+  <rect x="160" y="70" width="380" height="16" rx="8" fill="#fff" stroke="#e0d8cc"/>
+  <text x="170" y="82" font-size="11" fill="#6d6a65">localhost:5500/booking.html</text>
+  <text x="100" y="150" font-size="24" font-weight="700" fill="#17171a">Book an appointment</text>
+  <text x="100" y="172" font-size="12" fill="#6d6a65">Choose a service and a time that works for you</text>
+  <text x="100" y="220" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="1">SERVICE</text>
+  <rect x="100" y="236" width="120" height="42" rx="21" fill="#b5763a"/>
+  <text x="160" y="262" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Haircut</text>
+  <rect x="232" y="236" width="120" height="42" rx="21" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="292" y="262" text-anchor="middle" font-size="13" fill="#3b3a38">Colour</text>
+  <rect x="364" y="236" width="120" height="42" rx="21" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="424" y="262" text-anchor="middle" font-size="13" fill="#3b3a38">Spa</text>
+  <rect x="496" y="236" width="120" height="42" rx="21" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="556" y="262" text-anchor="middle" font-size="13" fill="#3b3a38">More</text>
+  <text x="100" y="320" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="1">TIME</text>
+  <rect x="100" y="336" width="90" height="46" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="145" y="364" text-anchor="middle" font-size="13" fill="#3b3a38">9:00</text>
+  <rect x="200" y="336" width="90" height="46" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="245" y="364" text-anchor="middle" font-size="13" fill="#3b3a38">10:00</text>
+  <rect x="300" y="336" width="90" height="46" rx="10" fill="#b5763a"/>
+  <text x="345" y="364" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">11:00</text>
+  <rect x="400" y="336" width="90" height="46" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="445" y="364" text-anchor="middle" font-size="13" fill="#3b3a38">12:00</text>
+  <rect x="500" y="336" width="90" height="46" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="545" y="364" text-anchor="middle" font-size="13" fill="#3b3a38">13:00</text>
+  <rect x="600" y="336" width="90" height="46" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="645" y="364" text-anchor="middle" font-size="13" fill="#3b3a38">14:00</text>
+  <rect x="100" y="394" width="90" height="46" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="145" y="422" text-anchor="middle" font-size="13" fill="#3b3a38">15:00</text>
+  <rect x="200" y="394" width="90" height="46" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="245" y="422" text-anchor="middle" font-size="13" fill="#3b3a38">16:00</text>
+  <rect x="300" y="394" width="90" height="46" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="345" y="422" text-anchor="middle" font-size="13" fill="#3b3a38">17:00</text>
+  <rect x="400" y="394" width="90" height="46" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="445" y="422" text-anchor="middle" font-size="13" fill="#3b3a38">18:00</text>
+  <text x="100" y="480" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="1">YOUR NAME</text>
+  <rect x="100" y="494" width="350" height="44" rx="8" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="116" y="522" font-size="13" fill="#6d6a65">Your name</text>
+  <rect x="100" y="566" width="590" height="50" rx="25" fill="#b5763a"/>
+  <text x="395" y="596" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">Confirm booking</text>
+  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST · WEB APP</text>
+</svg>
