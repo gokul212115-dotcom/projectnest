@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <defs><linearGradient id="s2bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fbf8f4"/><stop offset="1" stop-color="#f3e6d7"/>
+  </linearGradient></defs>
+  <rect width="800" height="800" fill="url(#s2bg)"/>
+  <text x="70" y="110" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="3">END TO END · FULL STACK</text>
+  <text x="70" y="166" font-size="46" font-weight="700" fill="#17171a">Full Project</text>
+  <rect x="70" y="206" width="240" height="6" rx="3" fill="#b5763a"/>
+
+  <!-- frontend box -->
+  <rect x="70" y="270" width="290" height="120" rx="12" fill="#fff" stroke="#e7e1d8"/>
+  <rect x="70" y="270" width="290" height="30" rx="12" fill="#f3e6d7"/>
+  <rect x="70" y="288" width="290" height="12" fill="#f3e6d7"/>
+  <text x="90" y="290" font-size="11" font-weight="600" fill="#8f5a26" letter-spacing="1">FRONTEND</text>
+  <text x="90" y="332" font-size="18" font-weight="700" fill="#17171a">UI / UX</text>
+  <text x="90" y="356" font-size="12" fill="#6d6a65">Responsive · accessible · tested</text>
+  <rect x="90" y="368" width="80" height="18" rx="9" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="130" y="381" text-anchor="middle" font-size="9" fill="#3b3a38">HTML · CSS</text>
+  <rect x="178" y="368" width="80" height="18" rx="9" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="218" y="381" text-anchor="middle" font-size="9" fill="#3b3a38">React / Django</text>
+
+  <!-- arrow -->
+  <path d="M 215 396 L 215 420" stroke="#b5763a" stroke-width="2" fill="none"/>
+  <path d="M 205 412 L 215 424 L 225 412" fill="#b5763a"/>
+
+  <!-- backend box -->
+  <rect x="70" y="430" width="290" height="120" rx="12" fill="#fff" stroke="#e7e1d8"/>
+  <rect x="70" y="430" width="290" height="30" rx="12" fill="#f3e6d7"/>
+  <rect x="70" y="448" width="290" height="12" fill="#f3e6d7"/>
+  <text x="90" y="450" font-size="11" font-weight="600" fill="#8f5a26" letter-spacing="1">BACKEND</text>
+  <text x="90" y="492" font-size="18" font-weight="700" fill="#17171a">APIs &amp; Logic</text>
+  <text x="90" y="516" font-size="12" fill="#6d6a65">Auth · validation · business rules</text>
+  <rect x="90" y="528" width="80" height="18" rx="9" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="130" y="541" text-anchor="middle" font-size="9" fill="#3b3a38">REST · JSON</text>
+  <rect x="178" y="528" width="100" height="18" rx="9" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <text x="228" y="541" text-anchor="middle" font-size="9" fill="#3b3a38">Django / Express</text>
+
+  <!-- arrow -->
+  <path d="M 215 556 L 215 580" stroke="#b5763a" stroke-width="2" fill="none"/>
+  <path d="M 205 572 L 215 584 L 225 572" fill="#b5763a"/>
+
+  <!-- database box -->
+  <rect x="70" y="590" width="290" height="90" rx="12" fill="#fff" stroke="#e7e1d8"/>
+  <rect x="70" y="590" width="290" height="30" rx="12" fill="#f3e6d7"/>
+  <rect x="70" y="608" width="290" height="12" fill="#f3e6d7"/>
+  <text x="90" y="610" font-size="11" font-weight="600" fill="#8f5a26" letter-spacing="1">DATABASE</text>
+  <text x="90" y="650" font-size="16" font-weight="700" fill="#17171a">MySQL / PostgreSQL / SQLite</text>
+  <text x="90" y="670" font-size="11" fill="#6d6a65">Schema · migrations · backups</text>
+
+  <!-- deliverables checklist -->
+  <rect x="400" y="270" width="330" height="410" rx="12" fill="#fff" stroke="#e7e1d8"/>
+  <text x="430" y="306" font-size="11" font-weight="600" fill="#8f5a26" letter-spacing="2">DELIVERABLES</text>
+  <line x1="430" y1="322" x2="700" y2="322" stroke="#f0ebe3"/>
+  <g font-size="13" fill="#3b3a38">
+    <circle cx="446" cy="352" r="10" fill="#eef7f1"/>
+    <text x="442" y="357" font-size="12" fill="#2f7d52" font-weight="700">✓</text>
+    <text x="466" y="357">Complete source code</text>
+
+    <circle cx="446" cy="396" r="10" fill="#eef7f1"/>
+    <text x="442" y="401" font-size="12" fill="#2f7d52" font-weight="700">✓</text>
+    <text x="466" y="401">Full project report</text>
+
+    <circle cx="446" cy="440" r="10" fill="#eef7f1"/>
+    <text x="442" y="445" font-size="12" fill="#2f7d52" font-weight="700">✓</text>
+    <text x="466" y="445">Presentation slides</text>
+
+    <circle cx="446" cy="484" r="10" fill="#eef7f1"/>
+    <text x="442" y="489" font-size="12" fill="#2f7d52" font-weight="700">✓</text>
+    <text x="466" y="489">ER diagrams &amp; flowcharts</text>
+
+    <circle cx="446" cy="528" r="10" fill="#eef7f1"/>
+    <text x="442" y="533" font-size="12" fill="#2f7d52" font-weight="700">✓</text>
+    <text x="466" y="533">Setup guide &amp; README</text>
+
+    <circle cx="446" cy="572" r="10" fill="#eef7f1"/>
+    <text x="442" y="577" font-size="12" fill="#2f7d52" font-weight="700">✓</text>
+    <text x="466" y="577">Viva / demo support</text>
+
+    <circle cx="446" cy="616" r="10" fill="#eef7f1"/>
+    <text x="442" y="621" font-size="12" fill="#2f7d52" font-weight="700">✓</text>
+    <text x="466" y="621">Free revisions (7 days)</text>
+  </g>
+
+  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST · FULL PROJECT</text>
+</svg>

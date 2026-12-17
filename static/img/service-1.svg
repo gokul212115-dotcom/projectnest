@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <defs><linearGradient id="s1bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fbf8f4"/><stop offset="1" stop-color="#f3e6d7"/>
+  </linearGradient></defs>
+  <rect width="800" height="800" fill="url(#s1bg)"/>
+  <text x="70" y="110" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="3">SMALL SCOPE · FAST DELIVERY</text>
+  <text x="70" y="166" font-size="46" font-weight="700" fill="#17171a">Mini Project</text>
+  <rect x="70" y="206" width="240" height="6" rx="3" fill="#b5763a"/>
+
+  <!-- small code window -->
+  <rect x="70" y="262" width="460" height="270" rx="12" fill="#fff" stroke="#e7e1d8"/>
+  <rect x="70" y="262" width="460" height="34" rx="12" fill="#f0ebe3"/>
+  <rect x="70" y="282" width="460" height="14" fill="#f0ebe3"/>
+  <circle cx="94" cy="280" r="5" fill="#e77"/><circle cx="114" cy="280" r="5" fill="#ec9"/><circle cx="134" cy="280" r="5" fill="#7c9"/>
+  <text x="170" y="284" font-size="10" fill="#6d6a65">app.py</text>
+  <text x="90" y="326" font-size="12" font-family="Menlo,Consolas,monospace" fill="#8f5a26">def</text>
+  <text x="122" y="326" font-size="12" font-family="Menlo,Consolas,monospace" fill="#17171a">main():</text>
+  <text x="106" y="352" font-size="12" font-family="Menlo,Consolas,monospace" fill="#3b3a38">data = load_records()</text>
+  <text x="106" y="378" font-size="12" font-family="Menlo,Consolas,monospace" fill="#3b3a38">result = process(data)</text>
+  <text x="106" y="404" font-size="12" font-family="Menlo,Consolas,monospace" fill="#3b3a38">return result</text>
+  <text x="90" y="440" font-size="12" font-family="Menlo,Consolas,monospace" fill="#8f5a26">if</text>
+  <text x="112" y="440" font-size="12" font-family="Menlo,Consolas,monospace" fill="#17171a">__name__ ==</text>
+  <text x="220" y="440" font-size="12" font-family="Menlo,Consolas,monospace" fill="#7c9">"__main__"</text>
+  <text x="292" y="440" font-size="12" font-family="Menlo,Consolas,monospace" fill="#17171a">:</text>
+  <text x="106" y="466" font-size="12" font-family="Menlo,Consolas,monospace" fill="#3b3a38">main()</text>
+
+  <!-- timeline -->
+  <text x="570" y="290" font-size="11" font-weight="600" fill="#8f5a26" letter-spacing="2">TIMELINE</text>
+  <line x1="570" y1="320" x2="570" y2="510" stroke="#d8d2c7" stroke-width="2"/>
+  <circle cx="570" cy="320" r="7" fill="#b5763a"/>
+  <text x="590" y="324" font-size="12" fill="#17171a" font-weight="600">Week 1</text>
+  <text x="590" y="340" font-size="10" fill="#6d6a65">Plan &amp; scope</text>
+  <circle cx="570" cy="390" r="7" fill="#b5763a"/>
+  <text x="590" y="394" font-size="12" fill="#17171a" font-weight="600">Week 2</text>
+  <text x="590" y="410" font-size="10" fill="#6d6a65">Build &amp; test</text>
+  <circle cx="570" cy="460" r="7" fill="#b5763a"/>
+  <text x="590" y="464" font-size="12" fill="#17171a" font-weight="600">Week 3</text>
+  <text x="590" y="480" font-size="10" fill="#6d6a65">Deliver + guide</text>
+
+  <!-- deliverable badges -->
+  <rect x="70" y="570" width="140" height="42" rx="21" fill="#fff" stroke="#e7e1d8"/>
+  <text x="140" y="596" text-anchor="middle" font-size="12" font-weight="600" fill="#3b3a38">Source code</text>
+  <rect x="222" y="570" width="120" height="42" rx="21" fill="#fff" stroke="#e7e1d8"/>
+  <text x="282" y="596" text-anchor="middle" font-size="12" font-weight="600" fill="#3b3a38">Setup guide</text>
+  <rect x="354" y="570" width="110" height="42" rx="21" fill="#b5763a"/>
+  <text x="409" y="596" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">Short report</text>
+
+  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST · MINI PROJECT</text>
+</svg>

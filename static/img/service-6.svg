@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <defs><linearGradient id="s6bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fbf8f4"/><stop offset="1" stop-color="#f3e6d7"/>
+  </linearGradient></defs>
+  <rect width="800" height="800" fill="url(#s6bg)"/>
+  <text x="70" y="110" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="3">REPORT · SYNOPSIS · SLIDES</text>
+  <text x="70" y="166" font-size="46" font-weight="700" fill="#17171a">Documentation</text>
+  <rect x="70" y="206" width="240" height="6" rx="3" fill="#b5763a"/>
+
+  <!-- stacked pages (back to front) -->
+  <rect x="150" y="280" width="380" height="440" rx="8" fill="#f3e6d7" stroke="#e7e1d8"/>
+  <rect x="120" y="260" width="380" height="440" rx="8" fill="#fbf8f4" stroke="#e7e1d8"/>
+  <rect x="90" y="240" width="380" height="440" rx="8" fill="#fff" stroke="#c9c2b6"/>
+
+  <!-- front page content -->
+  <rect x="118" y="268" width="324" height="42" rx="4" fill="#b5763a"/>
+  <text x="280" y="295" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" letter-spacing="2">PROJECT REPORT</text>
+
+  <text x="118" y="346" font-size="18" font-weight="700" fill="#17171a">Inventory Dashboard</text>
+  <text x="118" y="368" font-size="11" fill="#6d6a65">Django · SQLite · HTML / CSS</text>
+  <line x1="118" y1="390" x2="442" y2="390" stroke="#e7e1d8"/>
+
+  <text x="118" y="420" font-size="11" font-weight="600" fill="#8f5a26" letter-spacing="2">CONTENTS</text>
+  <g font-size="11" fill="#3b3a38">
+    <text x="118" y="446">1. Introduction</text>
+    <text x="118" y="464">2. System Analysis</text>
+    <text x="118" y="482">3. Database Design</text>
+    <text x="118" y="500">4. Implementation</text>
+    <text x="118" y="518">5. Testing &amp; Results</text>
+    <text x="118" y="536">6. Conclusion</text>
+    <text x="118" y="554">7. References</text>
+  </g>
+
+  <text x="118" y="600" font-size="10" fill="#6d6a65">24 pages · 6 chapters · 12 diagrams</text>
+
+  <!-- PDF badge -->
+  <rect x="470" y="430" width="180" height="90" rx="12" fill="#1c1c20"/>
+  <rect x="490" y="452" width="44" height="46" rx="4" fill="#b3392f"/>
+  <text x="512" y="482" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" font-family="Menlo,Consolas,monospace">PDF</text>
+  <text x="548" y="472" font-size="13" font-weight="700" fill="#fff">project_report</text>
+  <text x="548" y="492" font-size="10" fill="#a8a39b">2.4 MB · 24 pages</text>
+
+  <!-- deliverable pills -->
+  <rect x="70" y="690" width="130" height="34" rx="17" fill="#fff" stroke="#e7e1d8"/>
+  <text x="135" y="712" text-anchor="middle" font-size="11" font-weight="600" fill="#3b3a38">Synopsis</text>
+  <rect x="210" y="690" width="110" height="34" rx="17" fill="#fff" stroke="#e7e1d8"/>
+  <text x="265" y="712" text-anchor="middle" font-size="11" font-weight="600" fill="#3b3a38">Manual</text>
+  <rect x="330" y="690" width="130" height="34" rx="17" fill="#fff" stroke="#e7e1d8"/>
+  <text x="395" y="712" text-anchor="middle" font-size="11" font-weight="600" fill="#3b3a38">Diagrams</text>
+  <rect x="470" y="690" width="130" height="34" rx="17" fill="#b5763a"/>
+  <text x="535" y="712" text-anchor="middle" font-size="11" font-weight="600" fill="#fff">Slides (PPT)</text>
+
+  <text x="400" y="760" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST · DOCUMENTATION</text>
+</svg>
