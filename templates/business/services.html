@@ -1,5 +1,7 @@
 {% extends "business/base.html" %}
-{% block title %}Services — {{ profile.name }}{% endblock %}
+{% load static %}
+{% load service_images %}
+{% block title %}Services - {{ profile.name }}{% endblock %}
 
 {% block content %}
 
@@ -21,7 +23,7 @@
                             {% if service.image %}
                                 <img src="{{ service.image.url }}" alt="{{ service.title }}" loading="lazy">
                             {% else %}
-                                <div class="media-placeholder">{{ service.title }}</div>
+                                <img src="{% static service.slug|service_image %}" alt="{{ service.title }}" loading="lazy">
                             {% endif %}
                         </div>
                         <div class="card-body">
@@ -61,7 +63,7 @@
     <div class="container cta-inner">
         <div>
             <h2 class="cta-title">Not sure which package fits?</h2>
-            <p class="cta-text">Send us a note and we will recommend the right option — no obligation.</p>
+            <p class="cta-text">Send us a note and we will recommend the right option - no obligation.</p>
         </div>
         <a class="btn btn-primary" href="{% url 'business:booking' %}">Ask a question</a>
     </div>
