@@ -16,7 +16,7 @@
         font-size="34" font-weight="700" fill="#17171a" letter-spacing="-1">ProjectNest</text>
 
   <!-- Byline -->
-  <text x="130" y="82"
-        font-family="Sora, 'Segoe UI', system-ui, -apple-system, sans-serif"
-        font-size="13" font-weight="500" fill="#6d6a65">by GG'S</text>
+<text x="130" y="82"
+      font-family="Sora, 'Segoe UI', system-ui, -apple-system, sans-serif"
+      font-size="13" font-weight="500" fill="#6d6a65">Project development studio</text>
 </svg>
