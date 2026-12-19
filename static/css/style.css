@@ -1136,3 +1136,11 @@ body.nav-open .nav-toggle-bar:nth-child(3) { transform: translateY(-7px) rotate(
     height: 36px;
     flex: 0 0 36px;
 }
+/* Honeypot field — visually hidden from humans, visible to bots */
+.hp-wrap {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}

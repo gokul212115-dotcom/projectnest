@@ -2,7 +2,11 @@ from django.contrib import messages
 from django.db.models import Avg
 from django.shortcuts import redirect, render
 from django.urls import reverse
-
+from django.contrib import messages
+from django.db.models import Avg
+from django.http import HttpResponse
+from django.shortcuts import redirect, render
+from django.urls import reverse
 from .forms import BookingForm, ReviewForm
 from .models import GalleryImage, Review, Service
 from .notifications import (
@@ -52,7 +56,10 @@ def gallery(request):
 def booking(request):
     if request.method == 'POST':
         form = BookingForm(request.POST)
-        if form.is_valid():
+    if form.is_valid():
+            # Honeypot — bots fill the hidden field, drop the submission silently
+            if form.cleaned_data.get('website'):
+                return redirect('business:booking_thank_you')
             obj = form.save()
             send_booking_notification(obj)
             send_booking_ack_to_customer(obj)
@@ -71,7 +78,7 @@ def booking(request):
 
 
 def booking_thank_you(request):
-    name = request.session.pop('last_booking_name', None)
+    name = request.session.pop('last_if form.is_valid_name', None)
     return render(request, 'business/thank-you.html', {
         'eyebrow': 'Booking received',
         'page_title': 'Booking received',
@@ -90,14 +97,15 @@ def booking_thank_you(request):
 def reviews(request):
     if request.method == 'POST':
         form = ReviewForm(request.POST)
-        if form.is_valid():
-            review = form.save(commit=False)
-            review.approved = False
-            review.save()
-            send_review_notification(review)
-            send_review_ack_to_customer(review)
-            request.session['last_review_name'] = review.name
-            return redirect('business:review_thank_you')
+    if form.is_valid():
+            # Honeypot — bots fill the hidden field, drop the submission silently
+            if form.cleaned_data.get('website'):
+                return redirect('business:booking_thank_you')
+            obj = form.save()
+            send_booking_notification(obj)
+            send_booking_ack_to_customer(obj)
+            request.session['last_booking_name'] = obj.name
+            return redirect('business:booking_thank_you')
     else:
         form = ReviewForm()
 
@@ -125,3 +133,17 @@ def review_thank_you(request):
         'secondary_url': reverse('business:home'),
         'secondary_label': 'Back to home',
     })
+
+
+def robots_txt(request):
+    """Serve /robots.txt — allows all crawling except admin + thank-you pages."""
+    lines = [
+        "User-agent: *",
+        "Allow: /",
+        "Disallow: /admin/",
+        "Disallow: /booking/thank-you/",
+        "Disallow: /reviews/thank-you/",
+        "",
+        f"Sitemap: {request.build_absolute_uri('/sitemap.xml')}",
+    ]
+    return HttpResponse("\n".join(lines), content_type="text/plain")

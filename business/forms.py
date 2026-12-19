@@ -3,6 +3,16 @@ from .models import Booking, Review
 
 
 class BookingForm(forms.ModelForm):
+    # Honeypot — bots fill this, humans can't see it.
+    website = forms.CharField(
+        required=False,
+        widget=forms.TextInput(attrs={
+            'class': 'hp',
+            'tabindex': '-1',
+            'autocomplete': 'off',
+        }),
+    )
+
     class Meta:
         model = Booking
         fields = ['name', 'email', 'phone', 'service',
@@ -23,6 +33,16 @@ class BookingForm(forms.ModelForm):
 
 
 class ReviewForm(forms.ModelForm):
+    # Honeypot — bots fill this, humans can't see it.
+    website = forms.CharField(
+        required=False,
+        widget=forms.TextInput(attrs={
+            'class': 'hp',
+            'tabindex': '-1',
+            'autocomplete': 'off',
+        }),
+    )
+
     class Meta:
         model = Review
         fields = ['name', 'email', 'rating', 'text']
