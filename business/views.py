@@ -56,7 +56,7 @@ def gallery(request):
 def booking(request):
     if request.method == 'POST':
         form = BookingForm(request.POST)
-    if form.is_valid():
+        if form.is_valid():
             # Honeypot — bots fill the hidden field, drop the submission silently
             if form.cleaned_data.get('website'):
                 return redirect('business:booking_thank_you')
@@ -97,15 +97,17 @@ def booking_thank_you(request):
 def reviews(request):
     if request.method == 'POST':
         form = ReviewForm(request.POST)
-    if form.is_valid():
+        if form.is_valid():
             # Honeypot — bots fill the hidden field, drop the submission silently
             if form.cleaned_data.get('website'):
-                return redirect('business:booking_thank_you')
-            obj = form.save()
-            send_booking_notification(obj)
-            send_booking_ack_to_customer(obj)
-            request.session['last_booking_name'] = obj.name
-            return redirect('business:booking_thank_you')
+                return redirect('business:review_thank_you')
+            review = form.save(commit=False)
+            review.approved = False
+            review.save()
+            send_review_notification(review)
+            send_review_ack_to_customer(review)
+            request.session['last_review_name'] = review.name
+            return redirect('business:review_thank_you')
     else:
         form = ReviewForm()
 
