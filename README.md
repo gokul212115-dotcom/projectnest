@@ -1,4 +1,4 @@
-# ProjectNest
+﻿# TechErrorClear
 
 **Project development studio: mini projects, full projects, web apps, mobile apps, backend and documentation.**
 
@@ -28,7 +28,7 @@
 
 ## About
 
-ProjectNest is a small, home-based development studio. This is its business website, built with **Django 6**:
+TechErrorClear is a small, home-based development studio. This is its business website, built with **Django 6**:
 
 - Public pages: Home, About, Services, Gallery, Reviews, Booking
 - Booking requests stored in the database, with admin moderation and email notifications
@@ -57,14 +57,14 @@ The focus is clean code, honest pricing and working deliverables.
 
 | Trigger | Recipient | Subject |
 |---|---|---|
-| New booking | Admin | `[ProjectNest] New booking — <name>` |
-| New booking | Customer | `Thanks — we received your booking request` |
-| New review | Admin | `[ProjectNest] New review — <name> (N★)` |
+| New booking | Admin | `[TechErrorClear] New booking â€” <name>` |
+| New booking | Customer | `Thanks â€” we received your booking request` |
+| New review | Admin | `[TechErrorClear] New review â€” <name> (Nâ˜…)` |
 | New review | Reviewer | `Thanks for your review` |
-| Booking confirmed | Customer | `[ProjectNest] Booking confirmed` |
-| Booking completed | Customer | `[ProjectNest] Your project is complete` |
-| Booking cancelled | Customer | `[ProjectNest] Booking cancelled` |
-| Review approved | Reviewer | `[ProjectNest] Your review is live` |
+| Booking confirmed | Customer | `[TechErrorClear] Booking confirmed` |
+| Booking completed | Customer | `[TechErrorClear] Your project is complete` |
+| Booking cancelled | Customer | `[TechErrorClear] Booking cancelled` |
+| Review approved | Reviewer | `[TechErrorClear] Your review is live` |
 
 Emails are sent through the **Brevo HTTP API** using [django-anymail](https://github.com/anymail/django-anymail), because Render's free tier blocks SMTP.
 
@@ -97,53 +97,53 @@ Emails are sent through the **Brevo HTTP API** using [django-anymail](https://gi
 
 ```text
 my_professional_site/
-├── manage.py
-├── requirements.txt
-├── .env.example               # Template for local env vars
-├── .gitignore
-├── README.md
-├── make_images.py             # Regenerates project-1..6.svg
-├── make_service_images.py     # Regenerates service-1..6.svg
-├── config/
-│   ├── __init__.py
-│   ├── settings.py            # Env loading, email config, logging
-│   ├── urls.py                # Root URLconf
-│   ├── wsgi.py                # Used by Gunicorn
-│   └── asgi.py
-├── business/
-│   ├── __init__.py
-│   ├── apps.py
-│   ├── models.py              # 5 models
-│   ├── forms.py               # BookingForm, ReviewForm
-│   ├── views.py
-│   ├── urls.py
-│   ├── admin.py               # Includes status-change email hooks
-│   ├── notifications.py       # All email sending
-│   ├── context_processors.py  # Profile available to all templates
-│   ├── migrations/
-│   │   ├── __init__.py
-│   │   └── 0001_initial.py
-│   ├── management/
-│   │   ├── __init__.py
-│   │   └── commands/
-│   │       ├── __init__.py
-│   │       └── seed_data.py   # Idempotent initial content
-│   └── templatetags/
-│       ├── __init__.py
-│       └── service_images.py  # Service slug → SVG path
-├── templates/business/
-│   ├── base.html
-│   ├── home.html
-│   ├── about.html
-│   ├── services.html
-│   ├── gallery.html
-│   ├── booking.html
-│   ├── reviews.html
-│   └── thank-you.html         # Shared by both thank-you routes
-└── static/
-    ├── css/style.css          # ~1100 lines, no framework
-    ├── js/script.js           # Mobile nav, gallery filter, scroll reveal
-    └── img/                   # Logos, favicon, project and service SVGs
+â”œâ”€â”€ manage.py
+â”œâ”€â”€ requirements.txt
+â”œâ”€â”€ .env.example               # Template for local env vars
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ README.md
+â”œâ”€â”€ make_images.py             # Regenerates project-1..6.svg
+â”œâ”€â”€ make_service_images.py     # Regenerates service-1..6.svg
+â”œâ”€â”€ config/
+â”‚   â”œâ”€â”€ __init__.py
+â”‚   â”œâ”€â”€ settings.py            # Env loading, email config, logging
+â”‚   â”œâ”€â”€ urls.py                # Root URLconf
+â”‚   â”œâ”€â”€ wsgi.py                # Used by Gunicorn
+â”‚   â””â”€â”€ asgi.py
+â”œâ”€â”€ business/
+â”‚   â”œâ”€â”€ __init__.py
+â”‚   â”œâ”€â”€ apps.py
+â”‚   â”œâ”€â”€ models.py              # 5 models
+â”‚   â”œâ”€â”€ forms.py               # BookingForm, ReviewForm
+â”‚   â”œâ”€â”€ views.py
+â”‚   â”œâ”€â”€ urls.py
+â”‚   â”œâ”€â”€ admin.py               # Includes status-change email hooks
+â”‚   â”œâ”€â”€ notifications.py       # All email sending
+â”‚   â”œâ”€â”€ context_processors.py  # Profile available to all templates
+â”‚   â”œâ”€â”€ migrations/
+â”‚   â”‚   â”œâ”€â”€ __init__.py
+â”‚   â”‚   â””â”€â”€ 0001_initial.py
+â”‚   â”œâ”€â”€ management/
+â”‚   â”‚   â”œâ”€â”€ __init__.py
+â”‚   â”‚   â””â”€â”€ commands/
+â”‚   â”‚       â”œâ”€â”€ __init__.py
+â”‚   â”‚       â””â”€â”€ seed_data.py   # Idempotent initial content
+â”‚   â””â”€â”€ templatetags/
+â”‚       â”œâ”€â”€ __init__.py
+â”‚       â””â”€â”€ service_images.py  # Service slug â†’ SVG path
+â”œâ”€â”€ templates/business/
+â”‚   â”œâ”€â”€ base.html
+â”‚   â”œâ”€â”€ home.html
+â”‚   â”œâ”€â”€ about.html
+â”‚   â”œâ”€â”€ services.html
+â”‚   â”œâ”€â”€ gallery.html
+â”‚   â”œâ”€â”€ booking.html
+â”‚   â”œâ”€â”€ reviews.html
+â”‚   â””â”€â”€ thank-you.html         # Shared by both thank-you routes
+â””â”€â”€ static/
+    â”œâ”€â”€ css/style.css          # ~1100 lines, no framework
+    â”œâ”€â”€ js/script.js           # Mobile nav, gallery filter, scroll reveal
+    â””â”€â”€ img/                   # Logos, favicon, project and service SVGs
 ```
 
 ## Local development
@@ -217,13 +217,13 @@ Locally, `config/settings.py` loads `.env`. On Render, use the service's **Envir
 | `DJANGO_DEBUG` | No | `true` | Set to `false` on Render |
 | `DJANGO_ALLOWED_HOSTS` | No | `127.0.0.1,localhost` | Render hostname is appended automatically |
 | `DATABASE_URL` | Render | SQLite | Postgres URL |
-| `PYTHON_VERSION` | Render | — | `3.13.0` |
-| `BREVO_API_KEY` | For email | — | Starts with `xkeysib-` |
-| `DEFAULT_FROM_EMAIL` | For email | — | Verified sender |
+| `PYTHON_VERSION` | Render | â€” | `3.13.0` |
+| `BREVO_API_KEY` | For email | â€” | Starts with `xkeysib-` |
+| `DEFAULT_FROM_EMAIL` | For email | â€” | Verified sender |
 | `ADMIN_EMAIL` | For email | `DEFAULT_FROM_EMAIL` | Receives admin notifications |
-| `DJANGO_SUPERUSER_USERNAME` | No | — | Creates admin on deploy |
-| `DJANGO_SUPERUSER_EMAIL` | No | — | Creates admin on deploy |
-| `DJANGO_SUPERUSER_PASSWORD` | No | — | Creates admin on deploy |
+| `DJANGO_SUPERUSER_USERNAME` | No | â€” | Creates admin on deploy |
+| `DJANGO_SUPERUSER_EMAIL` | No | â€” | Creates admin on deploy |
+| `DJANGO_SUPERUSER_PASSWORD` | No | â€” | Creates admin on deploy |
 | `DJANGO_CSRF_TRUSTED_ORIGINS` | No | Set from Render | Comma-separated |
 
 Generate a secret key:
@@ -240,8 +240,8 @@ DJANGO_DEBUG=true
 DJANGO_ALLOWED_HOSTS=127.0.0.1,localhost
 # DATABASE_URL=postgres://user:pass@host:5432/dbname
 BREVO_API_KEY=xkeysib-...
-DEFAULT_FROM_EMAIL=projectnest.team@gmail.com
-ADMIN_EMAIL=projectnest.team@gmail.com
+DEFAULT_FROM_EMAIL=techerrorclear@gmail.com
+ADMIN_EMAIL=techerrorclear@gmail.com
 ```
 
 ## Email setup (Brevo)
@@ -249,8 +249,8 @@ ADMIN_EMAIL=projectnest.team@gmail.com
 Brevo's API runs over HTTPS (port 443), while Render's free tier blocks SMTP ports 25, 465 and 587. The free plan allows 300 emails a day.
 
 1. Sign up at [brevo.com](https://www.brevo.com).
-2. Go to **Senders & Domains → Add a sender**, then click the verification link sent to that address.
-3. Go to **SMTP & API → API Keys** (not the SMTP tab) and copy the v3 key.
+2. Go to **Senders & Domains â†’ Add a sender**, then click the verification link sent to that address.
+3. Go to **SMTP & API â†’ API Keys** (not the SMTP tab) and copy the v3 key.
 4. Set `BREVO_API_KEY`, `DEFAULT_FROM_EMAIL` and `ADMIN_EMAIL`.
 
 The API key starts with `xkeysib-`. A key starting with `xsmtpsib-` is an SMTP key and will not work.
@@ -268,8 +268,8 @@ No output means it was sent.
 ### First-time setup
 
 1. Sign in to [render.com](https://render.com) with GitHub.
-2. **New → PostgreSQL**: name `projectnest-db`, region Singapore, Free instance. Copy the **Internal Database URL**.
-3. **New → Web Service**: connect the repo, runtime Python 3, branch `main`, region Singapore, Free instance.
+2. **New â†’ PostgreSQL**: name `projectnest-db`, region Singapore, Free instance. Copy the **Internal Database URL**.
+3. **New â†’ Web Service**: connect the repo, runtime Python 3, branch `main`, region Singapore, Free instance.
 4. Build command:
 
    ```bash
@@ -300,7 +300,7 @@ No output means it was sent.
 
 7. Deploy.
 
-Pushing to `main` redeploys automatically. To deploy by hand: **Manual Deploy → Deploy latest commit**.
+Pushing to `main` redeploys automatically. To deploy by hand: **Manual Deploy â†’ Deploy latest commit**.
 
 A successful build log shows the dependencies installing, static files copied, migrations applied, seed data created, and then "Your service is live".
 
@@ -345,7 +345,7 @@ New reviews are hidden until approved. Approving one publishes it and emails the
 | `Service` | title, slug, description, price, duration, image, featured, is_active, order |
 | `GalleryImage` | title, caption, category, image, order |
 | `Booking` | name, email, phone, service (FK), preferred_date, preferred_time, message, status, created_at |
-| `Review` | name, email, rating (1–5), text, approved, created_at |
+| `Review` | name, email, rating (1â€“5), text, approved, created_at |
 
 `GalleryImage` is not yet connected to the gallery page, which uses the static `project-*.svg` files.
 
@@ -421,7 +421,7 @@ python make_service_images.py
 | `That username is already taken` | Harmless on repeat deploys. |
 | `'service_images' is not a registered tag library` | The file must be in `business/templatetags/`, next to `__init__.py`. |
 | Service cards show placeholder text | Replace the `media-placeholder` div with the `<img>` using `service_image`, and add `{% load service_images %}`. |
-| `â€"` in titles | Encoding mismatch. Save files as UTF-8. |
+| `Ã¢â‚¬"` in titles | Encoding mismatch. Save files as UTF-8. |
 | Phone field shows saved numbers | Browser autofill. Clear saved entries in browser settings. |
 | Git says "nothing to commit" | Save the file, then run `git status`. |
 | `User canceled device code authentication` | Run `git push` again and finish the browser sign-in. |
@@ -447,6 +447,6 @@ Built with Django, django-anymail and Brevo. Fonts: Sora and Space Grotesk. Host
 
 ## License
 
-Copyright © 2026 ProjectNest. All rights reserved.
+Copyright Â© 2026 TechErrorClear. All rights reserved.
 
 Founders: Gokul&Gokila

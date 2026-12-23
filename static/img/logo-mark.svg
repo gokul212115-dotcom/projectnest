@@ -1,23 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="ProjectNest">
-  <!-- Back rim (behind eggs, subtle) -->
-  <path d="M 20 76 Q 60 66 100 76"
-        stroke="#8f5a26" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.45"/>
-
-  <!-- Left egg -->
-  <ellipse cx="46" cy="82" rx="17" ry="20"
-           fill="#f3e6d7" stroke="#8f5a26" stroke-width="3"/>
-  <ellipse cx="40" cy="74" rx="3" ry="5" fill="#fff" opacity="0.7"/>
-
-  <!-- Right egg -->
-  <ellipse cx="74" cy="82" rx="17" ry="20"
-           fill="#f3e6d7" stroke="#8f5a26" stroke-width="3"/>
-  <ellipse cx="68" cy="74" rx="3" ry="5" fill="#fff" opacity="0.7"/>
-
-  <!-- Front bowl -->
-  <path d="M 8 72 Q 60 140 112 72"
-        stroke="#b5763a" stroke-width="8" fill="none" stroke-linecap="round"/>
-
-  <!-- Cross twig -->
-  <line x1="28" y1="100" x2="92" y2="106"
-        stroke="#8f5a26" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="TechErrorClear">
+  <rect x="6" y="6" width="108" height="108" rx="24" fill="#b5763a"/>
+  <text x="60" y="78" text-anchor="middle"
+        font-family="Sora, 'Segoe UI', system-ui, -apple-system, sans-serif"
+        font-size="44" font-weight="800" fill="#ffffff" letter-spacing="-2">TEC</text>
 </svg>

@@ -46,5 +46,5 @@
   <text x="116" y="522" font-size="13" fill="#6d6a65">Your name</text>
   <rect x="100" y="566" width="590" height="50" rx="25" fill="#b5763a"/>
   <text x="395" y="596" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">Confirm booking</text>
-  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST · WEB APP</text>
+  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST Â· WEB APP</text>
 </svg>

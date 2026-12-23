@@ -3,7 +3,7 @@
     <stop offset="0" stop-color="#fbf8f4"/><stop offset="1" stop-color="#f3e6d7"/>
   </linearGradient></defs>
   <rect width="800" height="800" fill="url(#s1bg)"/>
-  <text x="70" y="110" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="3">SMALL SCOPE · FAST DELIVERY</text>
+  <text x="70" y="110" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="3">SMALL SCOPE Â· FAST DELIVERY</text>
   <text x="70" y="166" font-size="46" font-weight="700" fill="#17171a">Mini Project</text>
   <rect x="70" y="206" width="240" height="6" rx="3" fill="#b5763a"/>
 
@@ -45,5 +45,5 @@
   <rect x="354" y="570" width="110" height="42" rx="21" fill="#b5763a"/>
   <text x="409" y="596" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">Short report</text>
 
-  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST · MINI PROJECT</text>
+  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST Â· MINI PROJECT</text>
 </svg>

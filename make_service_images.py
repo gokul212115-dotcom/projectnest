@@ -1,4 +1,4 @@
-"""Creates 6 SVG mockup images for the ProjectNest service cards."""
+﻿"""Creates 6 SVG mockup images for the ProjectNest service cards."""
 from pathlib import Path
 
 ROOT = Path(r'C:\Users\kulas\OneDrive\Desktop\my_professional_site')
@@ -7,13 +7,13 @@ IMG.mkdir(parents=True, exist_ok=True)
 
 FILES = {}
 
-# ───────── service-1 : Mini Project ─────────
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€ service-1 : Mini Project â”€â”€â”€â”€â”€â”€â”€â”€â”€
 FILES['service-1.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
   <defs><linearGradient id="s1bg" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#fbf8f4"/><stop offset="1" stop-color="#f3e6d7"/>
   </linearGradient></defs>
   <rect width="800" height="800" fill="url(#s1bg)"/>
-  <text x="70" y="110" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="3">SMALL SCOPE · FAST DELIVERY</text>
+  <text x="70" y="110" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="3">SMALL SCOPE Â· FAST DELIVERY</text>
   <text x="70" y="166" font-size="46" font-weight="700" fill="#17171a">Mini Project</text>
   <rect x="70" y="206" width="240" height="6" rx="3" fill="#b5763a"/>
 
@@ -55,16 +55,16 @@ FILES['service-1.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <rect x="354" y="570" width="110" height="42" rx="21" fill="#b5763a"/>
   <text x="409" y="596" text-anchor="middle" font-size="12" font-weight="600" fill="#fff">Short report</text>
 
-  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST · MINI PROJECT</text>
+  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST Â· MINI PROJECT</text>
 </svg>'''
 
-# ───────── service-2 : Full Project ─────────
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€ service-2 : Full Project â”€â”€â”€â”€â”€â”€â”€â”€â”€
 FILES['service-2.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
   <defs><linearGradient id="s2bg" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#fbf8f4"/><stop offset="1" stop-color="#f3e6d7"/>
   </linearGradient></defs>
   <rect width="800" height="800" fill="url(#s2bg)"/>
-  <text x="70" y="110" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="3">END TO END · FULL STACK</text>
+  <text x="70" y="110" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="3">END TO END Â· FULL STACK</text>
   <text x="70" y="166" font-size="46" font-weight="700" fill="#17171a">Full Project</text>
   <rect x="70" y="206" width="240" height="6" rx="3" fill="#b5763a"/>
 
@@ -74,9 +74,9 @@ FILES['service-2.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <rect x="70" y="288" width="290" height="12" fill="#f3e6d7"/>
   <text x="90" y="290" font-size="11" font-weight="600" fill="#8f5a26" letter-spacing="1">FRONTEND</text>
   <text x="90" y="332" font-size="18" font-weight="700" fill="#17171a">UI / UX</text>
-  <text x="90" y="356" font-size="12" fill="#6d6a65">Responsive · accessible · tested</text>
+  <text x="90" y="356" font-size="12" fill="#6d6a65">Responsive Â· accessible Â· tested</text>
   <rect x="90" y="368" width="80" height="18" rx="9" fill="#fbf8f4" stroke="#e7e1d8"/>
-  <text x="130" y="381" text-anchor="middle" font-size="9" fill="#3b3a38">HTML · CSS</text>
+  <text x="130" y="381" text-anchor="middle" font-size="9" fill="#3b3a38">HTML Â· CSS</text>
   <rect x="178" y="368" width="80" height="18" rx="9" fill="#fbf8f4" stroke="#e7e1d8"/>
   <text x="218" y="381" text-anchor="middle" font-size="9" fill="#3b3a38">React / Django</text>
 
@@ -90,9 +90,9 @@ FILES['service-2.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <rect x="70" y="448" width="290" height="12" fill="#f3e6d7"/>
   <text x="90" y="450" font-size="11" font-weight="600" fill="#8f5a26" letter-spacing="1">BACKEND</text>
   <text x="90" y="492" font-size="18" font-weight="700" fill="#17171a">APIs &amp; Logic</text>
-  <text x="90" y="516" font-size="12" fill="#6d6a65">Auth · validation · business rules</text>
+  <text x="90" y="516" font-size="12" fill="#6d6a65">Auth Â· validation Â· business rules</text>
   <rect x="90" y="528" width="80" height="18" rx="9" fill="#fbf8f4" stroke="#e7e1d8"/>
-  <text x="130" y="541" text-anchor="middle" font-size="9" fill="#3b3a38">REST · JSON</text>
+  <text x="130" y="541" text-anchor="middle" font-size="9" fill="#3b3a38">REST Â· JSON</text>
   <rect x="178" y="528" width="100" height="18" rx="9" fill="#fbf8f4" stroke="#e7e1d8"/>
   <text x="228" y="541" text-anchor="middle" font-size="9" fill="#3b3a38">Django / Express</text>
 
@@ -106,7 +106,7 @@ FILES['service-2.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <rect x="70" y="608" width="290" height="12" fill="#f3e6d7"/>
   <text x="90" y="610" font-size="11" font-weight="600" fill="#8f5a26" letter-spacing="1">DATABASE</text>
   <text x="90" y="650" font-size="16" font-weight="700" fill="#17171a">MySQL / PostgreSQL / SQLite</text>
-  <text x="90" y="670" font-size="11" fill="#6d6a65">Schema · migrations · backups</text>
+  <text x="90" y="670" font-size="11" fill="#6d6a65">Schema Â· migrations Â· backups</text>
 
   <!-- deliverables checklist -->
   <rect x="400" y="270" width="330" height="410" rx="12" fill="#fff" stroke="#e7e1d8"/>
@@ -114,44 +114,44 @@ FILES['service-2.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <line x1="430" y1="322" x2="700" y2="322" stroke="#f0ebe3"/>
   <g font-size="13" fill="#3b3a38">
     <circle cx="446" cy="352" r="10" fill="#eef7f1"/>
-    <text x="442" y="357" font-size="12" fill="#2f7d52" font-weight="700">✓</text>
+    <text x="442" y="357" font-size="12" fill="#2f7d52" font-weight="700">âœ“</text>
     <text x="466" y="357">Complete source code</text>
 
     <circle cx="446" cy="396" r="10" fill="#eef7f1"/>
-    <text x="442" y="401" font-size="12" fill="#2f7d52" font-weight="700">✓</text>
+    <text x="442" y="401" font-size="12" fill="#2f7d52" font-weight="700">âœ“</text>
     <text x="466" y="401">Full project report</text>
 
     <circle cx="446" cy="440" r="10" fill="#eef7f1"/>
-    <text x="442" y="445" font-size="12" fill="#2f7d52" font-weight="700">✓</text>
+    <text x="442" y="445" font-size="12" fill="#2f7d52" font-weight="700">âœ“</text>
     <text x="466" y="445">Presentation slides</text>
 
     <circle cx="446" cy="484" r="10" fill="#eef7f1"/>
-    <text x="442" y="489" font-size="12" fill="#2f7d52" font-weight="700">✓</text>
+    <text x="442" y="489" font-size="12" fill="#2f7d52" font-weight="700">âœ“</text>
     <text x="466" y="489">ER diagrams &amp; flowcharts</text>
 
     <circle cx="446" cy="528" r="10" fill="#eef7f1"/>
-    <text x="442" y="533" font-size="12" fill="#2f7d52" font-weight="700">✓</text>
+    <text x="442" y="533" font-size="12" fill="#2f7d52" font-weight="700">âœ“</text>
     <text x="466" y="533">Setup guide &amp; README</text>
 
     <circle cx="446" cy="572" r="10" fill="#eef7f1"/>
-    <text x="442" y="577" font-size="12" fill="#2f7d52" font-weight="700">✓</text>
+    <text x="442" y="577" font-size="12" fill="#2f7d52" font-weight="700">âœ“</text>
     <text x="466" y="577">Viva / demo support</text>
 
     <circle cx="446" cy="616" r="10" fill="#eef7f1"/>
-    <text x="442" y="621" font-size="12" fill="#2f7d52" font-weight="700">✓</text>
+    <text x="442" y="621" font-size="12" fill="#2f7d52" font-weight="700">âœ“</text>
     <text x="466" y="621">Free revisions (7 days)</text>
   </g>
 
-  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST · FULL PROJECT</text>
+  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST Â· FULL PROJECT</text>
 </svg>'''
 
-# ───────── service-3 : Web Application ─────────
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€ service-3 : Web Application â”€â”€â”€â”€â”€â”€â”€â”€â”€
 FILES['service-3.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
   <defs><linearGradient id="s3bg" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#fbf8f4"/><stop offset="1" stop-color="#f3e6d7"/>
   </linearGradient></defs>
   <rect width="800" height="800" fill="url(#s3bg)"/>
-  <text x="70" y="110" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="3">BROWSER · RESPONSIVE · FAST</text>
+  <text x="70" y="110" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="3">BROWSER Â· RESPONSIVE Â· FAST</text>
   <text x="70" y="166" font-size="46" font-weight="700" fill="#17171a">Web Application</text>
   <rect x="70" y="206" width="240" height="6" rx="3" fill="#b5763a"/>
 
@@ -183,7 +183,7 @@ FILES['service-3.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
 
   <rect x="384" y="346" width="160" height="100" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
   <text x="400" y="370" font-size="9" fill="#6d6a65" letter-spacing="1">REVENUE</text>
-  <text x="400" y="402" font-size="22" font-weight="700" fill="#17171a">₹42.8k</text>
+  <text x="400" y="402" font-size="22" font-weight="700" fill="#17171a">â‚¹42.8k</text>
   <text x="400" y="424" font-size="9" fill="#2f7d52">+ 5% vs last month</text>
 
   <rect x="558" y="346" width="160" height="100" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
@@ -224,16 +224,16 @@ FILES['service-3.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <circle cx="582" cy="624" r="10" fill="#2f7d52"/>
   <text x="600" y="628" font-size="10" fill="#3b3a38">Completed</text>
 
-  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST · WEB APP</text>
+  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST Â· WEB APP</text>
 </svg>'''
 
-# ───────── service-4 : Mobile App ─────────
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€ service-4 : Mobile App â”€â”€â”€â”€â”€â”€â”€â”€â”€
 FILES['service-4.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
   <defs><linearGradient id="s4bg" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#fbf8f4"/><stop offset="1" stop-color="#f3e6d7"/>
   </linearGradient></defs>
   <rect width="800" height="800" fill="url(#s4bg)"/>
-  <text x="70" y="110" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="3">IOS · ANDROID · CROSS-PLATFORM</text>
+  <text x="70" y="110" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="3">IOS Â· ANDROID Â· CROSS-PLATFORM</text>
   <text x="70" y="166" font-size="46" font-weight="700" fill="#17171a">Mobile App</text>
   <rect x="70" y="206" width="240" height="6" rx="3" fill="#b5763a"/>
 
@@ -256,13 +256,13 @@ FILES['service-4.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="320" y="296" font-size="9" fill="#6d6a65">9:41</text>
   <text x="320" y="340" font-size="16" font-weight="700" fill="#17171a">Projects</text>
   <rect x="320" y="352" width="160" height="28" rx="14" fill="#fbf8f4" stroke="#e7e1d8"/>
-  <text x="336" y="371" font-size="10" fill="#6d6a65">Search…</text>
+  <text x="336" y="371" font-size="10" fill="#6d6a65">Searchâ€¦</text>
 
   <rect x="320" y="398" width="160" height="52" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
   <circle cx="342" cy="424" r="14" fill="#b5763a"/>
   <text x="342" y="429" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">1</text>
   <text x="364" y="420" font-size="11" font-weight="600" fill="#17171a">Dashboard</text>
-  <text x="364" y="436" font-size="9" fill="#6d6a65">In progress · 80%</text>
+  <text x="364" y="436" font-size="9" fill="#6d6a65">In progress Â· 80%</text>
 
   <rect x="320" y="458" width="160" height="52" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
   <circle cx="342" cy="484" r="14" fill="#8f5a26"/>
@@ -295,16 +295,16 @@ FILES['service-4.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <rect x="562" y="580" width="136" height="34" rx="8" fill="#b5763a"/>
   <text x="630" y="602" text-anchor="middle" font-size="11" font-weight="600" fill="#fff">Message</text>
 
-  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST · MOBILE APP</text>
+  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST Â· MOBILE APP</text>
 </svg>'''
 
-# ───────── service-5 : Database & Backend ─────────
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€ service-5 : Database & Backend â”€â”€â”€â”€â”€â”€â”€â”€â”€
 FILES['service-5.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
   <defs><linearGradient id="s5bg" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#1c1c20"/><stop offset="1" stop-color="#121214"/>
   </linearGradient></defs>
   <rect width="800" height="800" fill="url(#s5bg)"/>
-  <text x="70" y="110" font-size="12" font-weight="600" fill="#e7c9a5" letter-spacing="3">SCHEMA · API · INFRASTRUCTURE</text>
+  <text x="70" y="110" font-size="12" font-weight="600" fill="#e7c9a5" letter-spacing="3">SCHEMA Â· API Â· INFRASTRUCTURE</text>
   <text x="70" y="166" font-size="46" font-weight="700" fill="#fff">Database &amp; Backend</text>
   <rect x="70" y="206" width="240" height="6" rx="3" fill="#b5763a"/>
 
@@ -317,7 +317,7 @@ FILES['service-5.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <circle cx="116" cy="356" r="4" fill="#7c9"/>
   <circle cx="130" cy="356" r="4" fill="#a97518"/>
   <text x="150" y="350" font-size="10" fill="#e8e4dc">web-01</text>
-  <text x="150" y="366" font-size="9" fill="#8a857d">:8000 · gunicorn</text>
+  <text x="150" y="366" font-size="9" fill="#8a857d">:8000 Â· gunicorn</text>
   <text x="296" y="360" text-anchor="end" font-size="10" fill="#7c9" font-family="Menlo,Consolas,monospace">RUN</text>
 
   <rect x="86" y="406" width="228" height="80" rx="6" fill="#1c1c20" stroke="#3b3a38"/>
@@ -325,7 +325,7 @@ FILES['service-5.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <circle cx="116" cy="446" r="4" fill="#7c9"/>
   <circle cx="130" cy="446" r="4" fill="#7c9"/>
   <text x="150" y="440" font-size="10" fill="#e8e4dc">web-02</text>
-  <text x="150" y="456" font-size="9" fill="#8a857d">:8001 · gunicorn</text>
+  <text x="150" y="456" font-size="9" fill="#8a857d">:8001 Â· gunicorn</text>
   <text x="296" y="450" text-anchor="end" font-size="10" fill="#7c9" font-family="Menlo,Consolas,monospace">RUN</text>
 
   <rect x="86" y="496" width="228" height="80" rx="6" fill="#1c1c20" stroke="#3b3a38"/>
@@ -333,7 +333,7 @@ FILES['service-5.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <circle cx="116" cy="536" r="4" fill="#7c9"/>
   <circle cx="130" cy="536" r="4" fill="#7c9"/>
   <text x="150" y="530" font-size="10" fill="#e8e4dc">worker-01</text>
-  <text x="150" y="546" font-size="9" fill="#8a857d">celery · background</text>
+  <text x="150" y="546" font-size="9" fill="#8a857d">celery Â· background</text>
   <text x="296" y="540" text-anchor="end" font-size="10" fill="#a97518" font-family="Menlo,Consolas,monospace">BUSY</text>
 
   <!-- database cylinder -->
@@ -343,7 +343,7 @@ FILES['service-5.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <rect x="445" y="340" width="240" height="40" fill="#1c1c20" stroke="#3b3a38" stroke-width="0"/>
   <ellipse cx="565" cy="340" rx="120" ry="20" fill="#1c1c20" stroke="#3b3a38"/>
   <text x="565" y="345" text-anchor="middle" font-size="13" font-weight="700" fill="#e7c9a5" font-family="Menlo,Consolas,monospace">bookings</text>
-  <text x="565" y="380" text-anchor="middle" font-size="10" fill="#8a857d">postgresql · 128 MB</text>
+  <text x="565" y="380" text-anchor="middle" font-size="10" fill="#8a857d">postgresql Â· 128 MB</text>
 
   <!-- API endpoints -->
   <rect x="400" y="410" width="330" height="220" rx="12" fill="#2a2a30" stroke="#3b3a38"/>
@@ -370,16 +370,16 @@ FILES['service-5.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="437" y="608" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">GET</text>
   <text x="470" y="608" font-size="11" fill="#e8e4dc" font-family="Menlo,Consolas,monospace">/api/health</text>
 
-  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST · BACKEND</text>
+  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST Â· BACKEND</text>
 </svg>'''
 
-# ───────── service-6 : Documentation & Report ─────────
+# â”€â”€â”€â”€â”€â”€â”€â”€â”€ service-6 : Documentation & Report â”€â”€â”€â”€â”€â”€â”€â”€â”€
 FILES['service-6.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
   <defs><linearGradient id="s6bg" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#fbf8f4"/><stop offset="1" stop-color="#f3e6d7"/>
   </linearGradient></defs>
   <rect width="800" height="800" fill="url(#s6bg)"/>
-  <text x="70" y="110" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="3">REPORT · SYNOPSIS · SLIDES</text>
+  <text x="70" y="110" font-size="12" font-weight="600" fill="#8f5a26" letter-spacing="3">REPORT Â· SYNOPSIS Â· SLIDES</text>
   <text x="70" y="166" font-size="46" font-weight="700" fill="#17171a">Documentation</text>
   <rect x="70" y="206" width="240" height="6" rx="3" fill="#b5763a"/>
 
@@ -393,7 +393,7 @@ FILES['service-6.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="280" y="295" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" letter-spacing="2">PROJECT REPORT</text>
 
   <text x="118" y="346" font-size="18" font-weight="700" fill="#17171a">Inventory Dashboard</text>
-  <text x="118" y="368" font-size="11" fill="#6d6a65">Django · SQLite · HTML / CSS</text>
+  <text x="118" y="368" font-size="11" fill="#6d6a65">Django Â· SQLite Â· HTML / CSS</text>
   <line x1="118" y1="390" x2="442" y2="390" stroke="#e7e1d8"/>
 
   <text x="118" y="420" font-size="11" font-weight="600" fill="#8f5a26" letter-spacing="2">CONTENTS</text>
@@ -407,14 +407,14 @@ FILES['service-6.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
     <text x="118" y="554">7. References</text>
   </g>
 
-  <text x="118" y="600" font-size="10" fill="#6d6a65">24 pages · 6 chapters · 12 diagrams</text>
+  <text x="118" y="600" font-size="10" fill="#6d6a65">24 pages Â· 6 chapters Â· 12 diagrams</text>
 
   <!-- PDF badge -->
   <rect x="470" y="430" width="180" height="90" rx="12" fill="#1c1c20"/>
   <rect x="490" y="452" width="44" height="46" rx="4" fill="#b3392f"/>
   <text x="512" y="482" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" font-family="Menlo,Consolas,monospace">PDF</text>
   <text x="548" y="472" font-size="13" font-weight="700" fill="#fff">project_report</text>
-  <text x="548" y="492" font-size="10" fill="#a8a39b">2.4 MB · 24 pages</text>
+  <text x="548" y="492" font-size="10" fill="#a8a39b">2.4 MB Â· 24 pages</text>
 
   <!-- deliverable pills -->
   <rect x="70" y="690" width="130" height="34" rx="17" fill="#fff" stroke="#e7e1d8"/>
@@ -426,11 +426,11 @@ FILES['service-6.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <rect x="470" y="690" width="130" height="34" rx="17" fill="#b5763a"/>
   <text x="535" y="712" text-anchor="middle" font-size="11" font-weight="600" fill="#fff">Slides (PPT)</text>
 
-  <text x="400" y="760" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST · DOCUMENTATION</text>
+  <text x="400" y="760" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST Â· DOCUMENTATION</text>
 </svg>'''
 
 for name, content in FILES.items():
     (IMG / name).write_text(content, encoding='utf-8')
     print(f"  wrote static/img/{name}")
 
-print(f"\nDone — {len(FILES)} service SVGs created in {IMG}")
+print(f"\nDone â€” {len(FILES)} service SVGs created in {IMG}")

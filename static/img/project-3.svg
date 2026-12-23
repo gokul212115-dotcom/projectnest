@@ -19,7 +19,7 @@
   <text x="80" y="301" font-size="12" fill="#a8a39b">Fees</text>
   <text x="80" y="331" font-size="12" fill="#a8a39b">Timetable</text>
   <text x="244" y="146" font-size="20" font-weight="700" fill="#17171a">Students</text>
-  <text x="244" y="164" font-size="11" fill="#6d6a65">1,204 enrolled · 12 departments</text>
+  <text x="244" y="164" font-size="11" fill="#6d6a65">1,204 enrolled Â· 12 departments</text>
   <rect x="244" y="184" width="150" height="76" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
   <text x="258" y="206" font-size="9" fill="#6d6a65" letter-spacing="1">ACTIVE</text>
   <text x="258" y="240" font-size="22" font-weight="700" fill="#17171a">1,204</text>
@@ -62,5 +62,5 @@
   <text x="554" y="492" font-size="10" fill="#6d6a65">B.Com</text>
   <rect x="502" y="510" width="60" height="20" rx="10" fill="#eef7f1"/>
   <text x="512" y="524" font-size="9" fill="#2f7d52" font-weight="600">ACTIVE</text>
-  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST · FULL PROJECT</text>
+  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST Â· FULL PROJECT</text>
 </svg>

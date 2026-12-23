@@ -3,7 +3,7 @@
     <stop offset="0" stop-color="#1c1c20"/><stop offset="1" stop-color="#121214"/>
   </linearGradient></defs>
   <rect width="800" height="800" fill="url(#s5bg)"/>
-  <text x="70" y="110" font-size="12" font-weight="600" fill="#e7c9a5" letter-spacing="3">SCHEMA · API · INFRASTRUCTURE</text>
+  <text x="70" y="110" font-size="12" font-weight="600" fill="#e7c9a5" letter-spacing="3">SCHEMA Â· API Â· INFRASTRUCTURE</text>
   <text x="70" y="166" font-size="46" font-weight="700" fill="#fff">Database &amp; Backend</text>
   <rect x="70" y="206" width="240" height="6" rx="3" fill="#b5763a"/>
 
@@ -16,7 +16,7 @@
   <circle cx="116" cy="356" r="4" fill="#7c9"/>
   <circle cx="130" cy="356" r="4" fill="#a97518"/>
   <text x="150" y="350" font-size="10" fill="#e8e4dc">web-01</text>
-  <text x="150" y="366" font-size="9" fill="#8a857d">:8000 · gunicorn</text>
+  <text x="150" y="366" font-size="9" fill="#8a857d">:8000 Â· gunicorn</text>
   <text x="296" y="360" text-anchor="end" font-size="10" fill="#7c9" font-family="Menlo,Consolas,monospace">RUN</text>
 
   <rect x="86" y="406" width="228" height="80" rx="6" fill="#1c1c20" stroke="#3b3a38"/>
@@ -24,7 +24,7 @@
   <circle cx="116" cy="446" r="4" fill="#7c9"/>
   <circle cx="130" cy="446" r="4" fill="#7c9"/>
   <text x="150" y="440" font-size="10" fill="#e8e4dc">web-02</text>
-  <text x="150" y="456" font-size="9" fill="#8a857d">:8001 · gunicorn</text>
+  <text x="150" y="456" font-size="9" fill="#8a857d">:8001 Â· gunicorn</text>
   <text x="296" y="450" text-anchor="end" font-size="10" fill="#7c9" font-family="Menlo,Consolas,monospace">RUN</text>
 
   <rect x="86" y="496" width="228" height="80" rx="6" fill="#1c1c20" stroke="#3b3a38"/>
@@ -32,7 +32,7 @@
   <circle cx="116" cy="536" r="4" fill="#7c9"/>
   <circle cx="130" cy="536" r="4" fill="#7c9"/>
   <text x="150" y="530" font-size="10" fill="#e8e4dc">worker-01</text>
-  <text x="150" y="546" font-size="9" fill="#8a857d">celery · background</text>
+  <text x="150" y="546" font-size="9" fill="#8a857d">celery Â· background</text>
   <text x="296" y="540" text-anchor="end" font-size="10" fill="#a97518" font-family="Menlo,Consolas,monospace">BUSY</text>
 
   <!-- database cylinder -->
@@ -42,7 +42,7 @@
   <rect x="445" y="340" width="240" height="40" fill="#1c1c20" stroke="#3b3a38" stroke-width="0"/>
   <ellipse cx="565" cy="340" rx="120" ry="20" fill="#1c1c20" stroke="#3b3a38"/>
   <text x="565" y="345" text-anchor="middle" font-size="13" font-weight="700" fill="#e7c9a5" font-family="Menlo,Consolas,monospace">bookings</text>
-  <text x="565" y="380" text-anchor="middle" font-size="10" fill="#8a857d">postgresql · 128 MB</text>
+  <text x="565" y="380" text-anchor="middle" font-size="10" fill="#8a857d">postgresql Â· 128 MB</text>
 
   <!-- API endpoints -->
   <rect x="400" y="410" width="330" height="220" rx="12" fill="#2a2a30" stroke="#3b3a38"/>
@@ -69,5 +69,5 @@
   <text x="437" y="608" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">GET</text>
   <text x="470" y="608" font-size="11" fill="#e8e4dc" font-family="Menlo,Consolas,monospace">/api/health</text>
 
-  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST · BACKEND</text>
+  <text x="400" y="740" text-anchor="middle" font-size="11" fill="#8a857d" letter-spacing="3">PROJECTNEST Â· BACKEND</text>
 </svg>

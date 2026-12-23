@@ -1,9 +1,9 @@
-from django.db import models
+﻿from django.db import models
 from django.core.validators import MinValueValidator, MaxValueValidator
 
 
 class BusinessProfile(models.Model):
-    name = models.CharField(max_length=120, default="ProjectNest")
+    name = models.CharField(max_length=120, default="TechErrorClear")
     tagline = models.CharField(max_length=200, blank=True)
     headline = models.CharField(max_length=200, blank=True)
     intro = models.TextField(blank=True)
@@ -27,7 +27,7 @@ class BusinessProfile(models.Model):
     stats = models.JSONField(default=list, blank=True,
         help_text='List of {"value": "100+", "label": "Projects delivered"} objects')
     booking_notes = models.TextField(blank=True,
-        help_text='One note per line — shown on the booking page sidebar')
+        help_text='One note per line â€” shown on the booking page sidebar')
 
     class Meta:
         verbose_name = "Business profile"
@@ -108,7 +108,7 @@ class Booking(models.Model):
 
     def __str__(self):
         svc = self.service.title if self.service else 'general enquiry'
-        return f"{self.name} — {svc}"
+        return f"{self.name} â€” {svc}"
 
 
 class Review(models.Model):
@@ -128,4 +128,4 @@ class Review(models.Model):
         ordering = ['-created_at']
 
     def __str__(self):
-        return f"{self.name} ({self.rating}★)"
+        return f"{self.name} ({self.rating}â˜…)"

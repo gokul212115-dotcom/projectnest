@@ -1,4 +1,4 @@
-"""Creates 6 SVG mockup images for the ProjectNest gallery."""
+﻿"""Creates 6 SVG mockup images for the ProjectNest gallery."""
 from pathlib import Path
 
 ROOT = Path(r'C:\Users\kulas\OneDrive\Desktop\my_professional_site')
@@ -71,7 +71,7 @@ FILES['project-1.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="480" y="524" font-size="12" fill="#3b3a38">56</text>
   <rect x="570" y="510" width="46" height="20" rx="10" fill="#eef7f1"/>
   <text x="580" y="524" font-size="10" fill="#2f7d52" font-weight="600">OK</text>
-  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST · WEB APPLICATION</text>
+  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST Â· WEB APPLICATION</text>
 </svg>'''
 
 FILES['project-2.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
@@ -83,7 +83,7 @@ FILES['project-2.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <rect x="60" y="100" width="680" height="34" rx="10" fill="#d8d2c7"/>
   <rect x="60" y="120" width="680" height="14" fill="#d8d2c7"/>
   <circle cx="82" cy="117" r="5" fill="#e77"/><circle cx="102" cy="117" r="5" fill="#ec9"/><circle cx="122" cy="117" r="5" fill="#7c9"/>
-  <text x="400" y="122" text-anchor="middle" font-size="12" font-weight="600" fill="#3b3a38">Attendance Tracker — Python + Tkinter</text>
+  <text x="400" y="122" text-anchor="middle" font-size="12" font-weight="600" fill="#3b3a38">Attendance Tracker â€” Python + Tkinter</text>
   <rect x="60" y="134" width="680" height="566" fill="#f5f1ea"/>
   <text x="80" y="170" font-size="14" font-weight="700" fill="#17171a">Class and Date</text>
   <rect x="80" y="182" width="150" height="34" rx="6" fill="#fff" stroke="#d8d2c7"/>
@@ -99,19 +99,19 @@ FILES['project-2.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="500" y="201" font-size="10" font-weight="600" fill="#3b3a38">STATUS</text>
   <rect x="260" y="218" width="460" height="42" fill="#fff"/>
   <rect x="272" y="228" width="16" height="16" rx="3" fill="#b5763a"/>
-  <text x="280" y="240" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">✓</text>
+  <text x="280" y="240" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">âœ“</text>
   <text x="300" y="243" font-size="13" fill="#17171a">Ravi Kumar</text>
   <text x="500" y="243" font-size="12" fill="#2f7d52" font-weight="600">Present</text>
   <line x1="260" y1="260" x2="720" y2="260" stroke="#f0ebe3"/>
   <rect x="260" y="260" width="460" height="42" fill="#fff"/>
   <rect x="272" y="270" width="16" height="16" rx="3" fill="#b5763a"/>
-  <text x="280" y="282" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">✓</text>
+  <text x="280" y="282" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">âœ“</text>
   <text x="300" y="285" font-size="13" fill="#17171a">Priya Sharma</text>
   <text x="500" y="285" font-size="12" fill="#2f7d52" font-weight="600">Present</text>
   <line x1="260" y1="302" x2="720" y2="302" stroke="#f0ebe3"/>
   <rect x="260" y="302" width="460" height="42" fill="#fff"/>
   <rect x="272" y="312" width="16" height="16" rx="3" fill="#b5763a"/>
-  <text x="280" y="324" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">✓</text>
+  <text x="280" y="324" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">âœ“</text>
   <text x="300" y="327" font-size="13" fill="#17171a">Arjun Patel</text>
   <text x="500" y="327" font-size="12" fill="#2f7d52" font-weight="600">Present</text>
   <line x1="260" y1="344" x2="720" y2="344" stroke="#f0ebe3"/>
@@ -122,14 +122,14 @@ FILES['project-2.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <line x1="260" y1="386" x2="720" y2="386" stroke="#f0ebe3"/>
   <rect x="260" y="386" width="460" height="42" fill="#fff"/>
   <rect x="272" y="396" width="16" height="16" rx="3" fill="#b5763a"/>
-  <text x="280" y="408" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">✓</text>
+  <text x="280" y="408" text-anchor="middle" font-size="11" fill="#fff" font-weight="700">âœ“</text>
   <text x="300" y="411" font-size="13" fill="#17171a">Rahul Verma</text>
   <text x="500" y="411" font-size="12" fill="#2f7d52" font-weight="600">Present</text>
   <rect x="80" y="620" width="150" height="40" rx="8" fill="#b5763a"/>
   <text x="155" y="646" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Save Attendance</text>
   <rect x="250" y="620" width="130" height="40" rx="8" fill="#fff" stroke="#d8d2c7"/>
   <text x="315" y="646" text-anchor="middle" font-size="13" font-weight="600" fill="#3b3a38">Export CSV</text>
-  <text x="400" y="750" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST · MINI PROJECT</text>
+  <text x="400" y="750" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST Â· MINI PROJECT</text>
 </svg>'''
 
 FILES['project-3.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
@@ -153,7 +153,7 @@ FILES['project-3.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="80" y="301" font-size="12" fill="#a8a39b">Fees</text>
   <text x="80" y="331" font-size="12" fill="#a8a39b">Timetable</text>
   <text x="244" y="146" font-size="20" font-weight="700" fill="#17171a">Students</text>
-  <text x="244" y="164" font-size="11" fill="#6d6a65">1,204 enrolled · 12 departments</text>
+  <text x="244" y="164" font-size="11" fill="#6d6a65">1,204 enrolled Â· 12 departments</text>
   <rect x="244" y="184" width="150" height="76" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
   <text x="258" y="206" font-size="9" fill="#6d6a65" letter-spacing="1">ACTIVE</text>
   <text x="258" y="240" font-size="22" font-weight="700" fill="#17171a">1,204</text>
@@ -196,7 +196,7 @@ FILES['project-3.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="554" y="492" font-size="10" fill="#6d6a65">B.Com</text>
   <rect x="502" y="510" width="60" height="20" rx="10" fill="#eef7f1"/>
   <text x="512" y="524" font-size="9" fill="#2f7d52" font-weight="600">ACTIVE</text>
-  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST · FULL PROJECT</text>
+  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST Â· FULL PROJECT</text>
 </svg>'''
 
 FILES['project-4.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
@@ -209,35 +209,35 @@ FILES['project-4.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="280" y="82" font-size="12" font-weight="700" fill="#17171a">9:41</text>
   <text x="520" y="82" font-size="10" fill="#17171a" text-anchor="end">5G</text>
   <text x="280" y="128" font-size="12" fill="#6d6a65">This month</text>
-  <text x="280" y="166" font-size="34" font-weight="700" fill="#17171a">₹ 18,450</text>
+  <text x="280" y="166" font-size="34" font-weight="700" fill="#17171a">â‚¹ 18,450</text>
   <text x="280" y="188" font-size="11" fill="#2f7d52">8% less than last month</text>
   <circle cx="400" cy="330" r="88" fill="none" stroke="#f3e6d7" stroke-width="22"/>
   <path d="M 400 242 A 88 88 0 0 1 487 358" fill="none" stroke="#b5763a" stroke-width="22" stroke-linecap="round"/>
   <path d="M 487 358 A 88 88 0 0 1 322 388" fill="none" stroke="#8f5a26" stroke-width="22" stroke-linecap="round"/>
   <path d="M 322 388 A 88 88 0 0 1 400 242" fill="none" stroke="#6d6a65" stroke-width="22" stroke-linecap="round"/>
   <text x="400" y="326" text-anchor="middle" font-size="11" fill="#6d6a65">Rent</text>
-  <text x="400" y="346" text-anchor="middle" font-size="18" font-weight="700" fill="#17171a">₹8,000</text>
+  <text x="400" y="346" text-anchor="middle" font-size="18" font-weight="700" fill="#17171a">â‚¹8,000</text>
   <rect x="280" y="450" width="240" height="56" rx="12" fill="#fff" stroke="#e7e1d8"/>
   <circle cx="306" cy="478" r="14" fill="#b5763a"/>
   <text x="306" y="483" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">F</text>
   <text x="330" y="474" font-size="12" font-weight="600" fill="#17171a">Food</text>
   <text x="330" y="490" font-size="10" fill="#6d6a65">12 transactions</text>
-  <text x="510" y="486" text-anchor="end" font-size="13" font-weight="700" fill="#17171a">₹3,200</text>
+  <text x="510" y="486" text-anchor="end" font-size="13" font-weight="700" fill="#17171a">â‚¹3,200</text>
   <rect x="280" y="516" width="240" height="56" rx="12" fill="#fff" stroke="#e7e1d8"/>
   <circle cx="306" cy="544" r="14" fill="#8f5a26"/>
   <text x="306" y="549" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">R</text>
   <text x="330" y="540" font-size="12" font-weight="600" fill="#17171a">Rent</text>
   <text x="330" y="556" font-size="10" fill="#6d6a65">1 transaction</text>
-  <text x="510" y="552" text-anchor="end" font-size="13" font-weight="700" fill="#17171a">₹8,000</text>
+  <text x="510" y="552" text-anchor="end" font-size="13" font-weight="700" fill="#17171a">â‚¹8,000</text>
   <rect x="280" y="582" width="240" height="56" rx="12" fill="#fff" stroke="#e7e1d8"/>
   <circle cx="306" cy="610" r="14" fill="#6d6a65"/>
   <text x="306" y="615" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">T</text>
   <text x="330" y="606" font-size="12" font-weight="600" fill="#17171a">Transport</text>
   <text x="330" y="622" font-size="10" fill="#6d6a65">28 rides</text>
-  <text x="510" y="618" text-anchor="end" font-size="13" font-weight="700" fill="#17171a">₹1,200</text>
+  <text x="510" y="618" text-anchor="end" font-size="13" font-weight="700" fill="#17171a">â‚¹1,200</text>
   <rect x="280" y="656" width="240" height="44" rx="22" fill="#b5763a"/>
   <text x="400" y="682" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">+ Add expense</text>
-  <text x="400" y="768" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST · MOBILE APP</text>
+  <text x="400" y="768" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST Â· MOBILE APP</text>
 </svg>'''
 
 FILES['project-5.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="Menlo,Consolas,'Courier New',monospace">
@@ -246,7 +246,7 @@ FILES['project-5.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <rect x="40" y="60" width="720" height="34" rx="12" fill="#2a2a30"/>
   <rect x="40" y="80" width="720" height="14" fill="#2a2a30"/>
   <circle cx="66" cy="77" r="6" fill="#e77"/><circle cx="88" cy="77" r="6" fill="#ec9"/><circle cx="110" cy="77" r="6" fill="#7c9"/>
-  <text x="400" y="82" text-anchor="middle" font-size="12" fill="#a8a39b">bookings-api — zsh — 80x24</text>
+  <text x="400" y="82" text-anchor="middle" font-size="12" fill="#a8a39b">bookings-api â€” zsh â€” 80x24</text>
   <text x="66" y="128" font-size="13" fill="#7c9">$</text>
   <text x="82" y="128" font-size="13" fill="#e8e4dc">curl -X POST http://localhost:8000/api/bookings \</text>
   <text x="66" y="150" font-size="13" fill="#7c9">$</text>
@@ -301,8 +301,8 @@ FILES['project-5.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="240" y="588" font-size="13" fill="#a8a39b">,</text>
   <text x="66" y="608" font-size="13" fill="#a8a39b">}</text>
   <text x="66" y="644" font-size="13" fill="#7c9">$</text>
-  <text x="82" y="644" font-size="13" fill="#e8e4dc">█</text>
-  <text x="400" y="762" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2" font-family="-apple-system,'Segoe UI',Roboto,sans-serif">PROJECTNEST · BACKEND</text>
+  <text x="82" y="644" font-size="13" fill="#e8e4dc">â–ˆ</text>
+  <text x="400" y="762" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2" font-family="-apple-system,'Segoe UI',Roboto,sans-serif">PROJECTNEST Â· BACKEND</text>
 </svg>'''
 
 FILES['project-6.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
@@ -353,11 +353,11 @@ FILES['project-6.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="116" y="522" font-size="13" fill="#6d6a65">Your name</text>
   <rect x="100" y="566" width="590" height="50" rx="25" fill="#b5763a"/>
   <text x="395" y="596" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">Confirm booking</text>
-  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST · WEB APP</text>
+  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST Â· WEB APP</text>
 </svg>'''
 
 for name, content in FILES.items():
     (IMG / name).write_text(content, encoding='utf-8')
     print(f"  wrote static/img/{name}")
 
-print(f"\nDone — {len(FILES)} SVGs created in {IMG}")
+print(f"\nDone â€” {len(FILES)} SVGs created in {IMG}")
