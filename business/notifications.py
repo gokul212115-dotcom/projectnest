@@ -85,7 +85,7 @@ def send_booking_notification(booking):
         booking.message or "(no message)",
         "",
         "â€”",
-        f"Open in admin: https://projectnest-atii.onrender.com/admin/business/booking/{booking.pk}/change/",
+        f"Open in admin: https://techerrorclear.onrender.com/admin/business/booking/{booking.pk}/change/",
     ])
     return _send(subject, body)
 
@@ -105,7 +105,7 @@ def send_review_notification(review):
         "",
         "â€”",
         "Approve or reject in admin:",
-        f"https://projectnest-atii.onrender.com/admin/business/review/{review.pk}/change/",
+        f"https://techerrorclear.onrender.com/admin/business/review/{review.pk}/change/",
     ])
     return _send(subject, body)
 
@@ -131,7 +131,7 @@ def send_status_change_notification(booking):
             f"Hi {booking.name},\n\n"
             f"Your project with TechErrorClear is now complete. Thank you for working with us!\n\n"
             f"If you have a moment, we would love to hear your feedback â€” leave a review at:\n"
-            f"https://projectnest-atii.onrender.com/reviews/\n\n"
+            f"https://techerrorclear.onrender.com/reviews/\n\n"
             f"â€” TechErrorClear"
         ),
         'cancelled': (
@@ -139,7 +139,7 @@ def send_status_change_notification(booking):
             f"Hi {booking.name},\n\n"
             f"Your booking with TechErrorClear has been cancelled.\n\n"
             f"If this was a mistake, or you would like to reschedule, reply to this email or book again at:\n"
-            f"https://projectnest-atii.onrender.com/booking/\n\n"
+            f"https://techerrorclear.onrender.com/booking/\n\n"
             f"â€” TechErrorClear"
         ),
     }
@@ -163,7 +163,7 @@ def send_review_approved_notification(review):
     body = (
         f"Hi {review.name},\n\n"
         f"Thank you for your review â€” it's now live on our site.\n\n"
-        f"See it at: https://projectnest-atii.onrender.com/reviews/\n\n"
+        f"See it at: https://techerrorclear.onrender.com/reviews/\n\n"
         f"â€” TechErrorClear"
     )
     return _send_to_customer(subject, body, review.email)
@@ -184,7 +184,7 @@ def send_booking_ack_to_customer(booking):
         f"Message:        {booking.message or '(no message)'}\n\n"
         f"If anything looks wrong, just reply to this email.\n\n"
         f"â€” TechErrorClear\n"
-        f"https://projectnest-atii.onrender.com"
+        f"https://techerrorclear.onrender.com"
     )
     return _send_to_customer(subject, body, booking.email)
 
@@ -200,6 +200,6 @@ def send_review_ack_to_customer(review):
         f"moderation queue and will appear on the site within a day or two "
         f"once we have read it.\n\n"
         f"â€” TechErrorClear\n"
-        f"https://projectnest-atii.onrender.com/reviews/"
+        f"https://techerrorclear.onrender.com/reviews/"
     )
     return _send_to_customer(subject, body, review.email)
