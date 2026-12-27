@@ -71,7 +71,7 @@ FILES['project-1.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="480" y="524" font-size="12" fill="#3b3a38">56</text>
   <rect x="570" y="510" width="46" height="20" rx="10" fill="#eef7f1"/>
   <text x="580" y="524" font-size="10" fill="#2f7d52" font-weight="600">OK</text>
-  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST Â· WEB APPLICATION</text>
+  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">TEC - WEB APPLICATION</text>
 </svg>'''
 
 FILES['project-2.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
@@ -129,7 +129,7 @@ FILES['project-2.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="155" y="646" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Save Attendance</text>
   <rect x="250" y="620" width="130" height="40" rx="8" fill="#fff" stroke="#d8d2c7"/>
   <text x="315" y="646" text-anchor="middle" font-size="13" font-weight="600" fill="#3b3a38">Export CSV</text>
-  <text x="400" y="750" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST Â· MINI PROJECT</text>
+  <text x="400" y="750" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">TEC - MINI PROJECT</text>
 </svg>'''
 
 FILES['project-3.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
@@ -153,7 +153,7 @@ FILES['project-3.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="80" y="301" font-size="12" fill="#a8a39b">Fees</text>
   <text x="80" y="331" font-size="12" fill="#a8a39b">Timetable</text>
   <text x="244" y="146" font-size="20" font-weight="700" fill="#17171a">Students</text>
-  <text x="244" y="164" font-size="11" fill="#6d6a65">1,204 enrolled Â· 12 departments</text>
+  <text x="244" y="164" font-size="11" fill="#6d6a65">1,204 enrolled - 12 departments</text>
   <rect x="244" y="184" width="150" height="76" rx="10" fill="#fbf8f4" stroke="#e7e1d8"/>
   <text x="258" y="206" font-size="9" fill="#6d6a65" letter-spacing="1">ACTIVE</text>
   <text x="258" y="240" font-size="22" font-weight="700" fill="#17171a">1,204</text>
@@ -196,7 +196,7 @@ FILES['project-3.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="554" y="492" font-size="10" fill="#6d6a65">B.Com</text>
   <rect x="502" y="510" width="60" height="20" rx="10" fill="#eef7f1"/>
   <text x="512" y="524" font-size="9" fill="#2f7d52" font-weight="600">ACTIVE</text>
-  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST Â· FULL PROJECT</text>
+  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">TEC - FULL PROJECT</text>
 </svg>'''
 
 FILES['project-4.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
@@ -237,7 +237,7 @@ FILES['project-4.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="510" y="618" text-anchor="end" font-size="13" font-weight="700" fill="#17171a">â‚¹1,200</text>
   <rect x="280" y="656" width="240" height="44" rx="22" fill="#b5763a"/>
   <text x="400" y="682" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">+ Add expense</text>
-  <text x="400" y="768" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST Â· MOBILE APP</text>
+  <text x="400" y="768" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">TEC - MOBILE APP</text>
 </svg>'''
 
 FILES['project-5.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="Menlo,Consolas,'Courier New',monospace">
@@ -302,7 +302,7 @@ FILES['project-5.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="66" y="608" font-size="13" fill="#a8a39b">}</text>
   <text x="66" y="644" font-size="13" fill="#7c9">$</text>
   <text x="82" y="644" font-size="13" fill="#e8e4dc">â–ˆ</text>
-  <text x="400" y="762" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2" font-family="-apple-system,'Segoe UI',Roboto,sans-serif">PROJECTNEST Â· BACKEND</text>
+  <text x="400" y="762" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2" font-family="-apple-system,'Segoe UI',Roboto,sans-serif">TEC - BACKEND</text>
 </svg>'''
 
 FILES['project-6.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
@@ -353,7 +353,7 @@ FILES['project-6.svg'] = r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <text x="116" y="522" font-size="13" fill="#6d6a65">Your name</text>
   <rect x="100" y="566" width="590" height="50" rx="25" fill="#b5763a"/>
   <text x="395" y="596" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">Confirm booking</text>
-  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">PROJECTNEST Â· WEB APP</text>
+  <text x="400" y="722" text-anchor="middle" font-size="10" fill="#8a857d" letter-spacing="2">TEC - WEB APP</text>
 </svg>'''
 
 for name, content in FILES.items():
