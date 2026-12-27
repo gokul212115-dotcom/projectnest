@@ -1,4 +1,4 @@
-/* frontend/css/style.css
+﻿/* frontend/css/style.css
    Shared stylesheet for the ProjectNest site.
 */
 
@@ -1144,3 +1144,6 @@ body.nav-open .nav-toggle-bar:nth-child(3) { transform: translateY(-7px) rotate(
     height: 1px;
     overflow: hidden;
 }
+/* TEC logo polish */
+.brand-logo-mark { border-radius: 10px; object-fit: cover; }
+.brand--footer .brand-logo-mark { border-radius: 8px; }

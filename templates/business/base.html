@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}{{ profile.name }}{% endblock %}</title>
     <meta name="description" content="{% block meta_description %}{{ profile.tagline }}{% endblock %}">
-    <link rel="icon" type="image/svg+xml" href="{% static 'img/favicon.svg' %}">
+    <link rel="icon" type="image/jpeg" href="{% static 'img/tec-logo.jpg' %}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -22,13 +22,13 @@
     <meta property="og:description" content="{% block og_description %}{{ profile.tagline }}{% endblock %}">
     <meta property="og:url" content="https://techerrorclear.com{{ request.path }}">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="{% static 'img/logo.svg' %}">
+    <meta property="og:image" content="https://techerrorclear.com/static/img/tec-logo.jpg">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{% block twitter_title %}{{ profile.name }}{% endblock %}">
     <meta name="twitter:description" content="{% block twitter_description %}{{ profile.tagline }}{% endblock %}">
-    <meta name="twitter:image" content="{% static 'img/logo.svg' %}">
+    <meta name="twitter:image" content="https://techerrorclear.com/static/img/tec-logo.jpg">
 
     <!-- LocalBusiness JSON-LD structured data -->
     <script type="application/ld+json">
@@ -62,7 +62,7 @@
                 {% if profile.logo %}
                     <img class="brand-logo" src="{{ profile.logo.url }}" alt="{{ profile.name }} logo">
                 {% else %}
-                    <img class="brand-logo-mark" src="{% static 'img/logo-mark.svg' %}" alt="" aria-hidden="true">
+                    <img class="brand-logo-mark" src="{% static 'img/tec-logo.jpg' %}" alt="" aria-hidden="true">
                 {% endif %}
                 <span class="brand-text">
                     <span class="brand-name">{{ profile.name }}</span>
@@ -111,7 +111,7 @@
                     {% if profile.logo %}
                         <img class="brand-logo" src="{{ profile.logo.url }}" alt="{{ profile.name }} logo">
                     {% else %}
-                        <img class="brand-logo-mark" src="{% static 'img/logo-mark.svg' %}" alt="" aria-hidden="true">
+                        <img class="brand-logo-mark" src="{% static 'img/tec-logo.jpg' %}" alt="" aria-hidden="true">
                     {% endif %}
                     <span class="brand-text"><span class="brand-name">{{ profile.name }}</span></span>
                 </a>
