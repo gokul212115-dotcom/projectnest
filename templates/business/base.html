@@ -1,4 +1,4 @@
-{% load static %}
+﻿{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,6 +11,47 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    <!-- SEO: canonical + social sharing + structured data -->
+    <link rel="canonical" href="https://techerrorclear.com{{ request.path }}">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph (Facebook, LinkedIn, WhatsApp previews) -->
+    <meta property="og:site_name" content="{{ profile.name }}">
+    <meta property="og:title" content="{% block og_title %}{{ profile.name }}{% endblock %}">
+    <meta property="og:description" content="{% block og_description %}{{ profile.tagline }}{% endblock %}">
+    <meta property="og:url" content="https://techerrorclear.com{{ request.path }}">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="{% static 'img/logo.svg' %}">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{% block twitter_title %}{{ profile.name }}{% endblock %}">
+    <meta name="twitter:description" content="{% block twitter_description %}{{ profile.tagline }}{% endblock %}">
+    <meta name="twitter:image" content="{% static 'img/logo.svg' %}">
+
+    <!-- LocalBusiness JSON-LD structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "{{ profile.name|escapejs }}",
+      "description": "{{ profile.intro|striptags|truncatewords:20|escapejs }}",
+      "url": "https://techerrorclear.com/",
+      "telephone": "{{ profile.phone_href|escapejs }}",
+      "email": "{{ profile.email|escapejs }}",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Pondicherry",
+        "addressRegion": "Puducherry",
+        "postalCode": "605110",
+        "addressCountry": "IN"
+      },
+      "openingHours": "Mo-Su 08:00-16:00",
+      "priceRange": "₹₹",
+      "image": "{% static 'img/logo.svg' %}"
+    }
+    </script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
