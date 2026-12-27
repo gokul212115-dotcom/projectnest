@@ -2,7 +2,7 @@
 
 **Project development studio: mini projects, full projects, web apps, mobile apps, backend and documentation.**
 
-- Live site: <https://techerrorclear.onrender.com>
+- Live site: <https://techerrorclear.com>
 - Repository: <https://github.com/gokul212115-dotcom/projectnest>
 
 ## Table of contents
