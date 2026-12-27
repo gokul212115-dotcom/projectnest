@@ -1,9 +1,9 @@
 from django.contrib.sitemaps import Sitemap
 from django.urls import reverse
+from django.utils import timezone
 
 
 class StaticViewSitemap(Sitemap):
-    """Sitemap for the six public static pages."""
     priority = 0.8
     changefreq = 'weekly'
 
@@ -15,7 +15,12 @@ class StaticViewSitemap(Sitemap):
             'business:gallery',
             'business:reviews',
             'business:booking',
+            'business:project_center_villianur',
+            'business:project_center_pondicherry',
         ]
 
     def location(self, item):
         return reverse(item)
+
+    def lastmod(self, item):
+        return timezone.now()

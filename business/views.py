@@ -149,3 +149,78 @@ def robots_txt(request):
         f"Sitemap: {request.build_absolute_uri('/sitemap.xml')}",
     ]
     return HttpResponse("\n".join(lines), content_type="text/plain")
+
+def project_center_villianur(request):
+    context = {
+        'page_title': 'Project Center in Villianur | TechErrorClear',
+        'meta_description': 'TechErrorClear is a project center serving Villianur, Pondicherry. Mini projects from ₹4,500, full projects from ₹9,500, web apps and mobile apps. Viva support included.',
+        'eyebrow': 'Serving Villianur',
+        'heading': 'Project Center in Villianur',
+        'subheading': 'TechErrorClear builds working software projects for students and small businesses in Villianur and nearby areas.',
+        'location_name': 'Villianur',
+        'local_heading': 'About Villianur and how we serve it',
+        'intro_html': (
+            '<p>Villianur is a commune panchayat and taluk headquarters in the Puducherry district, '
+            'situated about 8 km from Pondicherry bus station. Many students from Villianur study at '
+            'colleges in Pondicherry and need project support that is close, affordable and reliable.</p>'
+            '<p>TechErrorClear is a home-based project center in Pondicherry that serves Villianur '
+            'students and businesses. You do not need to travel into the city centre - most work is '
+            'handled remotely, and we are available for in-person discussions in the Villianur area '
+            'by appointment.</p>'
+        ),
+        'local_html': (
+            '<p>We are located about 15-20 minutes from Villianur bus stand and Villianur railway station, '
+            'near the Puducherry-Villupuram road. Landmarks nearby include the Varadaraja Perumal Temple '
+            '(about 500 m from Villianur bus stop) and the Singiri Koil. If you are coming from Villianur, '
+            'the easiest route is via the Puducherry-Villupuram road towards Pondicherry.</p>'
+            '<p>Students from Villianur often need mini projects for academic submissions, full projects '
+            'with documentation, and viva/demo support. We deliver source code, a setup guide and a short '
+            'report - so you can run the project on your own laptop and explain it confidently during '
+            'your review.</p>'
+        ),
+        'faq_html': (
+            '<p><strong>Do you meet in person in Villianur?</strong> Yes, by appointment. Most communication '
+            'is via WhatsApp or email, and we can arrange a meeting in the Villianur area when needed.</p>'
+            '<p><strong>How long does a mini project take?</strong> Usually 2-3 weeks, depending on scope.</p>'
+            '<p><strong>What is included?</strong> Source code, setup guide, README and a short report. '
+            'Viva/demo support is included on request.</p>'
+        ),
+    }
+    return render(request, 'business/location.html', context)
+
+
+def project_center_pondicherry(request):
+    context = {
+        'page_title': 'Best Project Center in Pondicherry | TechErrorClear',
+        'meta_description': 'Looking for a project center in Pondicherry? TechErrorClear builds mini projects, full projects, web apps and mobile apps with source code, documentation and viva support. From ₹4,500.',
+        'eyebrow': 'Project center in Pondicherry',
+        'heading': 'Project Center in Pondicherry',
+        'subheading': 'TechErrorClear is a home-based project center in Pondicherry - clean code, honest pricing and working deliverables.',
+        'location_name': 'Pondicherry',
+        'local_heading': 'Why students in Pondicherry choose TechErrorClear',
+        'intro_html': (
+            '<p>Pondicherry has a large student population across engineering, arts and science colleges. '
+            'Project work is a mandatory part of many courses, and students often need a project center '
+            'that delivers working code - not just a report.</p>'
+            '<p>TechErrorClear is a home-based studio in Pondicherry that focuses on one project at a time. '
+            'We do not run a walk-in shop; we work closely with each student or small business to make sure '
+            'the project runs, the documentation is complete, and the viva preparation is solid.</p>'
+        ),
+        'local_html': (
+            '<p>We serve students from colleges across Pondicherry, including areas near the New Bus Stand, '
+            'Thattanchavadi, Reddiarpalayam and Villianur. Because we are home-based, most work is handled '
+            'remotely - you share your requirements, we build in milestones, and you review progress '
+            'before delivery.</p>'
+            '<p>If you need to meet in person, we can arrange a convenient location in Pondicherry by '
+            'appointment. The advantage of a small studio is direct communication: you talk to the person '
+            'building your project, not a sales team.</p>'
+        ),
+        'faq_html': (
+            '<p><strong>What makes TechErrorClear different from other project centers?</strong> We focus on '
+            'working code and honest scope. You know what you are getting before we start.</p>'
+            '<p><strong>Do you provide documentation?</strong> Yes - full projects include a report, '
+            'diagrams and presentation slides.</p>'
+            '<p><strong>Can you help with viva?</strong> Yes, viva/demo support is included on request.</p>'
+        ),
+    }
+    return render(request, 'business/location.html', context)
