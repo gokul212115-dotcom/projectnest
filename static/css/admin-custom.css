@@ -1,0 +1,25 @@
+/* Admin-wide mobile-friendly tweaks */
+
+#header {
+    flex-wrap: wrap;
+    row-gap: .5rem;
+}
+#branding img { vertical-align: middle; }
+
+@media (max-width: 767px) {
+    /* 16px stops iOS Safari from zooming when a field is focused */
+    input, select, textarea { font-size: 16px !important; }
+
+    /* Bigger touch targets for buttons */
+    .submit-row input,
+    .submit-row a.deletelink,
+    input[type="submit"],
+    input[type="button"],
+    button { min-height: 44px; }
+
+    #header { padding: .75rem 1rem; }
+    #branding h1, #site-name a { font-size: 1.05rem; }
+
+    /* Tables scroll horizontally rather than squeeze */
+    .results { overflow-x: auto; }
+}
