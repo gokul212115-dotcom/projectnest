@@ -7,7 +7,7 @@ from django.db.models import Avg
 from django.http import HttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
-from .forms import BookingForm, ReviewForm
+from .forms import BookingForm, ContactForm, ReviewForm
 from .models import GalleryImage, Post, Review, Service
 from .service_content import SERVICE_CONTENT
 from .notifications import (
@@ -15,6 +15,8 @@ from .notifications import (
     send_booking_ack_to_customer,
     send_review_notification,
     send_review_ack_to_customer,
+    send_contact_notification,
+    send_contact_ack_to_customer,
 )
 
 
@@ -285,6 +287,7 @@ def search(request):
             ('blog_list', 'Blog', 'Guides for students and small businesses'),
             ('project_center_pondicherry', 'Project center in Pondicherry', 'Project center services in Pondicherry'),
             ('project_center_villianur', 'Project center in Villianur', 'Project center services in Villianur'),
+            ('contact', 'Contact', 'Send a message - general enquiries'),
         ]
         ql = q.lower()
         for name, title, desc in page_defs:
@@ -301,4 +304,36 @@ def search(request):
         'posts': posts,
         'pages': pages,
         'total': len(services) + len(posts) + len(pages),
+    })
+
+
+def contact(request):
+    if request.method == 'POST':
+        form = ContactForm(request.POST)
+        if form.is_valid():
+            if form.cleaned_data.get('website'):
+                return redirect('business:contact_thank_you')
+            obj = form.save()
+            send_contact_notification(obj)
+            send_contact_ack_to_customer(obj)
+            request.session['last_contact_name'] = obj.name
+            return redirect('business:contact_thank_you')
+    else:
+        form = ContactForm()
+
+    return render(request, 'business/contact.html', {'form': form})
+
+
+def contact_thank_you(request):
+    name = request.session.pop('last_contact_name', None)
+    return render(request, 'business/thank-you.html', {
+        'eyebrow': 'Message received',
+        'page_title': 'Message received',
+        'heading': f'Thanks, {name}!' if name else 'Thanks for your message!',
+        'message': 'Your message has been received.',
+        'detail': 'We will reply within one business day. A confirmation email is on its way to your inbox.',
+        'cta_url': reverse('business:home'),
+        'cta_label': 'Back to home',
+        'secondary_url': reverse('business:services'),
+        'secondary_label': 'See all services',
     })

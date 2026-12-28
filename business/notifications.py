@@ -203,3 +203,38 @@ def send_review_ack_to_customer(review):
         f"https://techerrorclear.com/reviews/"
     )
     return _send_to_customer(subject, body, review.email)
+
+
+def send_contact_notification(obj):
+    """Email admin when a contact message comes in."""
+    subject = f"[TechErrorClear] New message - {obj.name}"
+    body = "\n".join([
+        "New contact message on TechErrorClear",
+        "",
+        f"Name:    {obj.name}",
+        f"Email:   {obj.email}",
+        f"Subject: {obj.subject or '(no subject)'}",
+        "",
+        "Message:",
+        obj.message,
+        "",
+        "-",
+        f"Open in admin: https://techerrorclear.com/admin/business/contactmessage/{obj.pk}/change/",
+    ])
+    return _send(subject, body)
+
+
+def send_contact_ack_to_customer(obj):
+    """Auto-reply to the customer when they submit a contact message."""
+    if not obj.email:
+        return False
+    subject = "Thanks - we received your message"
+    body = (
+        f"Hi {obj.name},\n\n"
+        f"Thanks for contacting TechErrorClear. We received your message and will "
+        f"reply within one business day.\n\n"
+        f"Your message:\n{obj.message}\n\n"
+        f"- TechErrorClear\n"
+        f"https://techerrorclear.com"
+    )
+    return _send_to_customer(subject, body, obj.email)

@@ -124,6 +124,7 @@ class Review(models.Model):
         help_text="Tick to publish on the site")
     created_at = models.DateTimeField(auto_now_add=True)
 
+    reply = models.TextField(blank=True, default="", help_text="Owner reply shown under the review on the site")
     class Meta:
         ordering = ['-created_at']
 
@@ -155,3 +156,16 @@ class Post(models.Model):
 
     def __str__(self):
         return self.title
+
+class ContactMessage(models.Model):
+    name = models.CharField(max_length=120)
+    email = models.EmailField()
+    subject = models.CharField(max_length=200, blank=True)
+    message = models.TextField()
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ['-created_at']
+
+    def __str__(self):
+        return f"{self.name} - {self.subject or 'message'}"

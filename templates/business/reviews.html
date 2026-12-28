@@ -36,6 +36,12 @@
                             <span class="stars-fill" style="width: {% widthratio review.rating 5 100 %}%" aria-hidden="true">★★★★★</span>
                         </span>
                         <p class="review-text">{{ review.text|linebreaksbr }}</p>
+                        {% if review.reply %}
+                            <div class="review-reply">
+                                <p class="review-reply-label">{{ profile.name }} replied</p>
+                                <p class="review-reply-text">{{ review.reply|linebreaksbr }}</p>
+                            </div>
+                        {% endif %}
                     </article>
                 {% endfor %}
             </div>

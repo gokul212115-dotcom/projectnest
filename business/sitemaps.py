@@ -20,6 +20,7 @@ class StaticViewSitemap(Sitemap):
             'business:project_center_villianur',
             'business:project_center_pondicherry',
             'business:blog_list',
+            'business:contact',
         ]
 
     def location(self, item):

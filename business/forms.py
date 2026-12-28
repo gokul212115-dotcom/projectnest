@@ -1,5 +1,5 @@
 from django import forms
-from .models import Booking, Review
+from .models import Booking, ContactMessage, Review
 
 
 class BookingForm(forms.ModelForm):
@@ -52,4 +52,24 @@ class ReviewForm(forms.ModelForm):
                 'rows': 5,
                 'placeholder': 'What was the project like? What did you love about the delivery?',
             }),
+        }
+
+
+class ContactForm(forms.ModelForm):
+    # Honeypot - bots fill this, humans can't see it.
+    website = forms.CharField(
+        required=False,
+        widget=forms.TextInput(attrs={
+            'class': 'hp',
+            'tabindex': '-1',
+            'autocomplete': 'off',
+        }),
+    )
+
+    class Meta:
+        model = ContactMessage
+        fields = ['name', 'email', 'subject', 'message']
+        widgets = {
+            'subject': forms.TextInput(attrs={'placeholder': 'e.g. Question about a mini project'}),
+            'message': forms.Textarea(attrs={'rows': 5, 'placeholder': 'What would you like to ask?'}),
         }
