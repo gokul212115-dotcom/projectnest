@@ -78,6 +78,7 @@ TEMPLATES = [
                 'django.contrib.auth.context_processors.auth',
                 'django.contrib.messages.context_processors.messages',
                 'business.context_processors.business_profile',
+                'business.context_processors.analytics',
             ],
         },
     },
@@ -170,3 +171,10 @@ if not DEBUG:
     SESSION_COOKIE_SECURE = True
     CSRF_COOKIE_SECURE = True
     SECURE_REFERRER_POLICY = 'strict-origin-when-cross-origin'
+
+# ── Analytics (optional) — set env vars to enable ──
+GA_MEASUREMENT_ID = os.environ.get('GA_MEASUREMENT_ID', '')
+PLAUSIBLE_DOMAIN = os.environ.get('PLAUSIBLE_DOMAIN', '')
+PLAUSIBLE_SCRIPT_URL = os.environ.get(
+    'PLAUSIBLE_SCRIPT_URL', 'https://plausible.io/js/script.js'
+)

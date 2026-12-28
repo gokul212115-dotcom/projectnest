@@ -1,0 +1,26 @@
+{% extends "business/base.html" %}
+{% block title %}Page not found - {{ profile.name }}{% endblock %}
+{% block meta_description %}The page you requested was not found on {{ profile.name }}.{% endblock %}
+{% block robots %}<meta name="robots" content="noindex, follow">{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <p class="eyebrow">404</p>
+        <h1 class="page-title">Page not found</h1>
+        <p class="page-text">The page you are looking for does not exist or has moved. Try one of these instead:</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container" style="text-align:center;">
+        <div style="display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap;">
+            <a class="btn btn-primary" href="{% url 'business:home' %}">Home</a>
+            <a class="btn btn-outline" href="{% url 'business:services' %}">Services</a>
+            <a class="btn btn-outline" href="{% url 'business:gallery' %}">Gallery</a>
+            <a class="btn btn-outline" href="{% url 'business:blog_list' %}">Blog</a>
+            <a class="btn btn-outline" href="{% url 'business:contact' %}">Contact</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,4 +1,5 @@
-﻿from .models import BusinessProfile
+﻿from django.conf import settings
+from .models import BusinessProfile
 
 
 def business_profile(request):
@@ -11,3 +12,11 @@ def business_profile(request):
             intro="Run 'python manage.py seed_data' to populate content.",
         )
     return {'profile': profile}
+
+
+def analytics(request):
+    return {
+        'GA_MEASUREMENT_ID': getattr(settings, 'GA_MEASUREMENT_ID', ''),
+        'PLAUSIBLE_DOMAIN': getattr(settings, 'PLAUSIBLE_DOMAIN', ''),
+        'PLAUSIBLE_SCRIPT_URL': getattr(settings, 'PLAUSIBLE_SCRIPT_URL', ''),
+    }
