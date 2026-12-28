@@ -8,7 +8,7 @@ from django.http import HttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from .forms import BookingForm, ReviewForm
-from .models import GalleryImage, Review, Service
+from .models import GalleryImage, Post, Review, Service
 from .service_content import SERVICE_CONTENT
 from .notifications import (
     send_booking_notification,
@@ -238,4 +238,21 @@ def service_detail(request, slug):
         'service': service,
         'content': content,
         'other_services': other_services,
+    })
+
+def blog_list(request):
+    posts = Post.objects.filter(published=True).order_by('order', '-created_at')
+    return render(request, 'business/blog.html', {'posts': posts})
+
+
+def blog_detail(request, slug):
+    post = get_object_or_404(Post, slug=slug, published=True)
+    other_posts = (
+        Post.objects.filter(published=True)
+        .exclude(pk=post.pk)
+        .order_by('order', '-created_at')[:3]
+    )
+    return render(request, 'business/blog_detail.html', {
+        'post': post,
+        'other_posts': other_posts,
     })

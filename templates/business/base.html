@@ -84,6 +84,7 @@
                     <li><a class="nav-link{% if request.resolver_match.url_name == 'services' %} is-active{% endif %}" href="{% url 'business:services' %}">Services</a></li>
                     <li><a class="nav-link{% if request.resolver_match.url_name == 'gallery' %} is-active{% endif %}" href="{% url 'business:gallery' %}">Gallery</a></li>
                     <li><a class="nav-link{% if request.resolver_match.url_name == 'reviews' %} is-active{% endif %}" href="{% url 'business:reviews' %}">Reviews</a></li>
+                    <li><a class="nav-link{% if request.resolver_match.url_name == 'blog_list' or request.resolver_match.url_name == 'blog_detail' %} is-active{% endif %}" href="{% url 'business:blog_list' %}">Blog</a></li>
                 </ul>
                 <a class="btn btn-primary btn-sm nav-cta" href="{% url 'business:booking' %}">Book a project</a>
             </nav>
@@ -131,6 +132,7 @@
                     <li><a href="{% url 'business:services' %}">Services</a></li>
                     <li><a href="{% url 'business:gallery' %}">Gallery</a></li>
                     <li><a href="{% url 'business:reviews' %}">Reviews</a></li>
+                    <li><a href="{% url 'business:blog_list' %}">Blog</a></li>
                     <li><a href="{% url 'business:booking' %}">Book a project</a></li>
                     <li><a href="{% url 'business:project_center_pondicherry' %}">Project center in Pondicherry</a></li>
                     <li><a href="{% url 'business:project_center_villianur' %}">Project center in Villianur</a></li>

@@ -129,3 +129,29 @@ class Review(models.Model):
 
     def __str__(self):
         return f"{self.name} ({self.rating}â˜…)"
+
+class Post(models.Model):
+    """Structured guide / blog post — sections, checklist, steps, FAQs."""
+    title = models.CharField(max_length=160)
+    slug = models.SlugField(max_length=200, unique=True)
+    category = models.CharField(max_length=60, blank=True)
+    excerpt = models.TextField(blank=True)
+    meta_title = models.CharField(max_length=200, blank=True)
+    meta_description = models.CharField(max_length=300, blank=True)
+    intro_html = models.TextField(blank=True)
+    sections = models.JSONField(default=list, blank=True)
+    checklist_title = models.CharField(max_length=120, blank=True)
+    checklist = models.JSONField(default=list, blank=True)
+    steps = models.JSONField(default=list, blank=True)
+    faqs = models.JSONField(default=list, blank=True)
+    cover_image = models.ImageField(upload_to='blog/', blank=True, null=True)
+    published = models.BooleanField(default=True)
+    order = models.IntegerField(default=0)
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        ordering = ['order', '-created_at']
+
+    def __str__(self):
+        return self.title

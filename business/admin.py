@@ -91,3 +91,19 @@ class ReviewAdmin(admin.ModelAdmin):
     def unapprove_reviews(self, request, queryset):
         updated = queryset.update(approved=False)
         self.message_user(request, f"Unapproved {updated} review(s).")
+
+
+from .models import Post
+
+
+@admin.register(Post)
+class PostAdmin(admin.ModelAdmin):
+    list_display = ('title', 'category', 'published', 'order', 'updated_at')
+    list_editable = ('published', 'order')
+    prepopulated_fields = {'slug': ('title',)}
+    search_fields = ('title', 'excerpt', 'intro_html')
+    fieldsets = [
+        ("Basics", {'fields': ['title', 'slug', 'category', 'excerpt', 'published', 'order']}),
+        ("SEO", {'fields': ['meta_title', 'meta_description', 'cover_image']}),
+        ("Content", {'fields': ['intro_html', 'sections', 'checklist_title', 'checklist', 'steps', 'faqs']}),
+    ]
