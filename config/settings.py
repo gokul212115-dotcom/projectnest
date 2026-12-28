@@ -178,3 +178,7 @@ PLAUSIBLE_DOMAIN = os.environ.get('PLAUSIBLE_DOMAIN', '')
 PLAUSIBLE_SCRIPT_URL = os.environ.get(
     'PLAUSIBLE_SCRIPT_URL', 'https://plausible.io/js/script.js'
 )
+
+# ── WhatsApp number for wa.me links (digits only, country code first, no +) ──
+# Override on Render with env var WHATSAPP_NUMBER
+WHATSAPP_NUMBER = os.environ.get('WHATSAPP_NUMBER', '919342436256')

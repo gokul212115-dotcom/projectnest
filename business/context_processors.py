@@ -11,7 +11,10 @@ def business_profile(request):
             headline="From idea to working project.",
             intro="Run 'python manage.py seed_data' to populate content.",
         )
-    return {'profile': profile}
+    return {
+        'profile': profile,
+        'WHATSAPP_NUMBER': getattr(settings, 'WHATSAPP_NUMBER', '919342436256'),
+    }
 
 
 def analytics(request):
