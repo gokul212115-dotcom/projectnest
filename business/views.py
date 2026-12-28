@@ -1,5 +1,5 @@
 from django.contrib import messages
-from django.db.models import Avg
+from django.db.models import Avg, Q
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.contrib import messages
@@ -255,4 +255,50 @@ def blog_detail(request, slug):
     return render(request, 'business/blog_detail.html', {
         'post': post,
         'other_posts': other_posts,
+    })
+
+def search(request):
+    q = (request.GET.get('q') or '').strip()
+    services = []
+    posts = []
+    pages = []
+
+    if q:
+        services = list(
+            Service.objects.filter(is_active=True)
+            .filter(Q(title__icontains=q) | Q(description__icontains=q) | Q(slug__icontains=q))
+            .order_by('order', 'id')[:12]
+        )
+        posts = list(
+            Post.objects.filter(published=True)
+            .filter(Q(title__icontains=q) | Q(excerpt__icontains=q) |
+                    Q(intro_html__icontains=q) | Q(category__icontains=q))
+            .order_by('order', '-created_at')[:12]
+        )
+        page_defs = [
+            ('home', 'Home', 'TechErrorClear project center and software studio in Pondicherry'),
+            ('about', 'About', 'Our story, mission and studio details'),
+            ('services', 'Services', 'All services and pricing'),
+            ('gallery', 'Gallery', 'Selected work and project screenshots'),
+            ('reviews', 'Reviews', 'Client reviews'),
+            ('booking', 'Book a project', 'Request a project form'),
+            ('blog_list', 'Blog', 'Guides for students and small businesses'),
+            ('project_center_pondicherry', 'Project center in Pondicherry', 'Project center services in Pondicherry'),
+            ('project_center_villianur', 'Project center in Villianur', 'Project center services in Villianur'),
+        ]
+        ql = q.lower()
+        for name, title, desc in page_defs:
+            if ql in title.lower() or ql in desc.lower():
+                try:
+                    url = reverse('business:' + name)
+                except Exception:
+                    url = '/'
+                pages.append({'url': url, 'title': title, 'desc': desc})
+
+    return render(request, 'business/search.html', {
+        'q': q,
+        'services': services,
+        'posts': posts,
+        'pages': pages,
+        'total': len(services) + len(posts) + len(pages),
     })

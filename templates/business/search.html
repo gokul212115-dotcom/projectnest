@@ -1,0 +1,90 @@
+{% extends "business/base.html" %}
+{% load static %}
+
+{% block robots %}<meta name="robots" content="noindex, follow">{% endblock %}
+{% block title %}{% if q %}Search: {{ q }} | {{ profile.name }}{% else %}Search | {{ profile.name }}{% endif %}{% endblock %}
+{% block meta_description %}Search TechErrorClear for services, guides and pages.{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <div class="container">
+        <p class="eyebrow">Search</p>
+        <h1 class="page-title">{% if q %}Results for "{{ q }}"{% else %}Search the site{% endif %}</h1>
+        <form class="search-page-form" action="{% url 'business:search' %}" method="get" role="search">
+            <input type="search" name="q" value="{{ q }}" placeholder="Search services, guides, pages..." aria-label="Search site">
+            <button class="btn btn-primary" type="submit">Search</button>
+        </form>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        {% if q %}
+            {% if total %}
+                <p class="section-text" style="margin-bottom:2rem;">{{ total }} result{{ total|pluralize }} for "{{ q }}".</p>
+
+                {% if services %}
+                    <h2 class="section-title">Services</h2>
+                    <div class="grid grid-2" style="margin-bottom:2.5rem;">
+                        {% for s in services %}
+                            <article class="card">
+                                <div class="card-body">
+                                    <h3 class="card-title"><a href="{% url 'business:service_detail' s.slug %}" style="color:inherit;text-decoration:none;">{{ s.title }}</a></h3>
+                                    <p class="card-text">{{ s.description|truncatewords:20 }}</p>
+                                    <a class="btn btn-outline btn-sm" href="{% url 'business:service_detail' s.slug %}">View details</a>
+                                </div>
+                            </article>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+
+                {% if posts %}
+                    <h2 class="section-title">Guides</h2>
+                    <div class="grid grid-2" style="margin-bottom:2.5rem;">
+                        {% for p in posts %}
+                            <article class="card">
+                                <div class="card-body">
+                                    {% if p.category %}<p class="eyebrow" style="margin-bottom:.25rem;">{{ p.category }}</p>{% endif %}
+                                    <h3 class="card-title"><a href="{% url 'business:blog_detail' p.slug %}" style="color:inherit;text-decoration:none;">{{ p.title }}</a></h3>
+                                    <p class="card-text">{{ p.excerpt|truncatewords:20 }}</p>
+                                    <a class="btn btn-outline btn-sm" href="{% url 'business:blog_detail' p.slug %}">Read guide</a>
+                                </div>
+                            </article>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+
+                {% if pages %}
+                    <h2 class="section-title">Pages</h2>
+                    <div class="grid grid-2">
+                        {% for pg in pages %}
+                            <article class="card">
+                                <div class="card-body">
+                                    <h3 class="card-title"><a href="{{ pg.url }}" style="color:inherit;text-decoration:none;">{{ pg.title }}</a></h3>
+                                    <p class="card-text">{{ pg.desc }}</p>
+                                </div>
+                            </article>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+            {% else %}
+                <p class="empty-state">No results for "{{ q }}". Try a different term - for example "mini project", "web app", "report", "viva" or "Pondicherry".</p>
+            {% endif %}
+        {% else %}
+            <p class="empty-state">Type a keyword above - for example "mini project", "web app", "report", "viva" or "Pondicherry".</p>
+        {% endif %}
+    </div>
+</section>
+
+<section class="cta-band">
+    <div class="container cta-inner">
+        <div>
+            <h2 class="cta-title">Need help choosing?</h2>
+            <p class="cta-text">Tell us your topic and deadline - we reply within one business day.</p>
+        </div>
+        <a class="btn btn-primary" href="{% url 'business:booking' %}">Request a project</a>
+    </div>
+</section>
+
+{% endblock %}

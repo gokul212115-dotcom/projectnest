@@ -15,6 +15,7 @@ urlpatterns = [
     path('reviews/thank-you/', views.review_thank_you, name='review_thank_you'),
     path('blog/', views.blog_list, name='blog_list'),
     path('blog/<slug:slug>/', views.blog_detail, name='blog_detail'),
+    path('search/', views.search, name='search'),
     path('project-center-villianur/', views.project_center_villianur, name='project_center_villianur'),
     path('project-center-pondicherry/', views.project_center_pondicherry, name='project_center_pondicherry'),
 ]

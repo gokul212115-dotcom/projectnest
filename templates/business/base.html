@@ -14,7 +14,7 @@
 
     <!-- SEO: canonical + social sharing + structured data -->
     <link rel="canonical" href="https://techerrorclear.com{{ request.path }}">
-    <meta name="robots" content="index, follow">
+    {% block robots %}<meta name="robots" content="index, follow">{% endblock %}
 
     <!-- Open Graph (Facebook, LinkedIn, WhatsApp previews) -->
     <meta property="og:site_name" content="{{ profile.name }}">
@@ -52,6 +52,21 @@
       "image": "{% static 'img/logo.svg' %}"
     }
     </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "{{ profile.name|escapejs }}",
+      "url": "https://techerrorclear.com/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://techerrorclear.com/search/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -86,6 +101,12 @@
                     <li><a class="nav-link{% if request.resolver_match.url_name == 'reviews' %} is-active{% endif %}" href="{% url 'business:reviews' %}">Reviews</a></li>
                     <li><a class="nav-link{% if request.resolver_match.url_name == 'blog_list' or request.resolver_match.url_name == 'blog_detail' %} is-active{% endif %}" href="{% url 'business:blog_list' %}">Blog</a></li>
                 </ul>
+                <form class="nav-search" action="{% url 'business:search' %}" method="get" role="search">
+                    <input type="search" name="q" placeholder="Search..." aria-label="Search site" value="{{ request.GET.q|default:'' }}">
+                    <button type="submit" aria-label="Search">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    </button>
+                </form>
                 <a class="btn btn-primary btn-sm nav-cta" href="{% url 'business:booking' %}">Book a project</a>
             </nav>
         </div>
