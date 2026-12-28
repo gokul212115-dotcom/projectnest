@@ -2,6 +2,8 @@ from django.contrib.sitemaps import Sitemap
 from django.urls import reverse
 from django.utils import timezone
 
+from .models import Service
+
 
 class StaticViewSitemap(Sitemap):
     priority = 0.8
@@ -23,4 +25,18 @@ class StaticViewSitemap(Sitemap):
         return reverse(item)
 
     def lastmod(self, item):
+        return timezone.now()
+
+
+class ServiceSitemap(Sitemap):
+    priority = 0.9
+    changefreq = 'weekly'
+
+    def items(self):
+        return Service.objects.filter(is_active=True).order_by('order', 'id')
+
+    def location(self, obj):
+        return reverse('business:service_detail', args=[obj.slug])
+
+    def lastmod(self, obj):
         return timezone.now()

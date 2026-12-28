@@ -59,7 +59,7 @@
                                 <span class="price">{{ service.price|default:"On request" }}</span>
                                 {% if service.duration %}<span class="duration">{{ service.duration }}</span>{% endif %}
                             </div>
-                            <a class="btn btn-outline btn-sm btn-block" href="{% url 'business:booking' %}?service={{ service.slug }}">Learn more &rarr;</a>
+                            <a class="btn btn-outline btn-sm btn-block" href="{% url 'business:service_detail' service.slug %}">Learn more &rarr;</a>
                         </div>
                     </article>
                 {% endfor %}

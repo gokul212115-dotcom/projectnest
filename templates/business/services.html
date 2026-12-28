@@ -28,13 +28,13 @@
                             {% endif %}
                         </div>
                         <div class="card-body">
-                            <h2 class="card-title">{{ service.title }}</h2>
+                            <h2 class="card-title"><a href="{% url 'business:service_detail' service.slug %}" style="color:inherit; text-decoration:none;">{{ service.title }}</a></h2>
                             <p class="card-text">{{ service.description|linebreaksbr }}</p>
                             <div class="card-meta">
                                 <span class="price">{{ service.price|default:"On request" }}</span>
                                 {% if service.duration %}<span class="duration">{{ service.duration }}</span>{% endif %}
                             </div>
-                            <a class="btn btn-outline btn-sm btn-block" href="{% url 'business:booking' %}?service={{ service.slug }}">Book this package</a>
+                            <a class="btn btn-outline btn-sm btn-block" href="{% url 'business:service_detail' service.slug %}">View details</a>
                         </div>
                     </article>
                 {% endfor %}

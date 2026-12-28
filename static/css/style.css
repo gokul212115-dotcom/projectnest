@@ -1147,3 +1147,30 @@ body.nav-open .nav-toggle-bar:nth-child(3) { transform: translateY(-7px) rotate(
 /* TEC logo polish */
 .brand-logo-mark { border-radius: 10px; object-fit: cover; }
 .brand--footer .brand-logo-mark { border-radius: 8px; }
+
+/* FAQ accordion (service detail pages) */
+.faq-list { display: flex; flex-direction: column; gap: .75rem; }
+.faq-item {
+    padding: 1rem 1.25rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+}
+.faq-item summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--ink);
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+    content: "+";
+    color: var(--accent);
+    font-weight: 700;
+    flex: 0 0 auto;
+}
+.faq-item[open] summary::after { content: "-"; }
+.faq-item p { margin: .75rem 0 0; color: var(--ink-soft); font-size: .9375rem; }

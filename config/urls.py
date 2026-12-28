@@ -5,10 +5,11 @@ from django.contrib.sitemaps.views import sitemap
 from django.urls import include, path
 
 from business import views as business_views
-from business.sitemaps import StaticViewSitemap
+from business.sitemaps import StaticViewSitemap, ServiceSitemap
 
 sitemaps = {
     'static': StaticViewSitemap,
+    'services': ServiceSitemap,
 }
 
 urlpatterns = [

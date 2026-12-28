@@ -1,14 +1,15 @@
 from django.contrib import messages
 from django.db.models import Avg
-from django.shortcuts import redirect, render
+from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.contrib import messages
 from django.db.models import Avg
 from django.http import HttpResponse
-from django.shortcuts import redirect, render
+from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from .forms import BookingForm, ReviewForm
 from .models import GalleryImage, Review, Service
+from .service_content import SERVICE_CONTENT
 from .notifications import (
     send_booking_notification,
     send_booking_ack_to_customer,
@@ -224,3 +225,17 @@ def project_center_pondicherry(request):
         ),
     }
     return render(request, 'business/location.html', context)
+
+def service_detail(request, slug):
+    service = get_object_or_404(Service, slug=slug, is_active=True)
+    content = SERVICE_CONTENT.get(slug, {})
+    other_services = (
+        Service.objects.filter(is_active=True)
+        .exclude(slug=slug)
+        .order_by('order', 'id')[:3]
+    )
+    return render(request, 'business/service_detail.html', {
+        'service': service,
+        'content': content,
+        'other_services': other_services,
+    })
