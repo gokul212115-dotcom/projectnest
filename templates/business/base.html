@@ -5,6 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}{{ profile.name }}{% endblock %}</title>
+    <link rel="apple-touch-icon" href="/static/img/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#0a1322">
     <link rel="icon" type="image/png" href="{% static 'img/favicon.png' %}">
     <link rel="alternate icon" type="image/x-icon" href="{% static 'img/favicon.ico' %}">
     <meta name="description" content="{% block meta_description %}{{ profile.tagline }}{% endblock %}">

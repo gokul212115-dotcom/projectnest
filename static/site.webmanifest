@@ -1,0 +1,13 @@
+{
+  "name": "TechErrorClear",
+  "short_name": "TEC",
+  "description": "Project Center & Software Development Studio in Pondicherry",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a1322",
+  "theme_color": "#38bdf8",
+  "icons": [
+    {"src": "/static/img/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/static/img/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

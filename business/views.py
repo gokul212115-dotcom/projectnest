@@ -337,3 +337,19 @@ def contact_thank_you(request):
         'secondary_url': reverse('business:services'),
         'secondary_label': 'See all services',
     })
+
+
+from django.http import FileResponse
+from django.conf import settings as dj_settings
+
+def favicon_ico(request):
+    path = dj_settings.BASE_DIR / 'static' / 'img' / 'favicon.ico'
+    return FileResponse(open(path, 'rb'), content_type='image/x-icon')
+
+def apple_touch_icon(request):
+    path = dj_settings.BASE_DIR / 'static' / 'img' / 'apple-touch-icon.png'
+    return FileResponse(open(path, 'rb'), content_type='image/png')
+
+def webmanifest(request):
+    path = dj_settings.BASE_DIR / 'static' / 'site.webmanifest'
+    return FileResponse(open(path, 'rb'), content_type='application/manifest+json')

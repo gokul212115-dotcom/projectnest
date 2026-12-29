@@ -4,6 +4,9 @@ from . import views
 app_name = 'business'
 
 urlpatterns = [
+    path('favicon.ico', views.favicon_ico, name='favicon_ico'),
+    path('apple-touch-icon.png', views.apple_touch_icon, name='apple_touch_icon'),
+    path('site.webmanifest', views.webmanifest, name='webmanifest'),
     path('', views.home, name='home'),
     path('about/', views.about, name='about'),
     path('services/', views.services, name='services'),
