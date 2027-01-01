@@ -15,6 +15,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/tech-ui.css' %}">
 
     <!-- SEO: canonical + social sharing + structured data -->
     <link rel="canonical" href="https://techerrorclear.com{{ request.path }}">
@@ -76,6 +77,14 @@
     {% include "business/_analytics.html" %}
 </head>
 <body>
+
+    <div class="tech-bg" aria-hidden="true">
+        <span class="tech-blob tech-blob--1"></span>
+        <span class="tech-blob tech-blob--2"></span>
+        <span class="tech-blob tech-blob--3"></span>
+        <div class="tech-grid"></div>
+        <canvas class="tech-canvas"></canvas>
+    </div>
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header" id="site-header">
@@ -227,5 +236,6 @@
       }
     })();
     </script>
+    <script src="{% static 'js/tech-bg.js' %}" defer></script>
 </body>
 </html>
