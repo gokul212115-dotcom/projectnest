@@ -73,7 +73,7 @@
     </script>
 
     <meta name="color-scheme" content="light dark">
-    <script>(function(){try{var t=localStorage.getItem('tec-theme')||'auto';if(t!=='light'&&t!=='dark'&&t!=='auto')t='auto';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','auto');}})();</script>
+    <script>(function(){try{var t=localStorage.getItem('tec-theme')||'light';if(t!=='light'&&t!=='dark'&&t!=='tri')t='light';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','auto');}})();</script>
     {% include "business/_analytics.html" %}
 </head>
 <body>
@@ -199,21 +199,25 @@
         <button type="button" data-theme-set="dark" aria-label="Dark theme" title="Dark">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
-        <button type="button" data-theme-set="auto" aria-label="Auto theme (follow system)" title="Auto">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg>
+                <button type="button" data-theme-set="tri" aria-label="Tri-color theme (red, yellow, blue)" title="Tri-Color">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="8" cy="9" r="4.5" fill="#ff2e63"/>
+                <circle cx="16" cy="9" r="4.5" fill="#ffd60a" fill-opacity="0.92"/>
+                <circle cx="12" cy="16" r="4.5" fill="#0084ff" fill-opacity="0.92"/>
+            </svg>
         </button>
     </div>
     <script>
     (function () {
       var root = document.documentElement;
       var KEY = 'tec-theme';
-      var modes = ['light', 'dark', 'auto'];
+      var modes = ['light', 'dark', 'tri'];
       var btns = document.querySelectorAll('.theme-switcher [data-theme-set]');
       if (!btns.length) return;
 
       function current() {
         var t = root.getAttribute('data-theme');
-        return modes.indexOf(t) >= 0 ? t : 'auto';
+        return modes.indexOf(t) >= 0 ? t : 'light';
       }
       function paint(mode) {
         for (var i = 0; i < btns.length; i++) {
@@ -222,7 +226,7 @@
         }
       }
       function apply(mode) {
-        if (modes.indexOf(mode) < 0) mode = 'auto';
+        if (modes.indexOf(mode) < 0) mode = 'light';
         root.setAttribute('data-theme', mode);
         try { localStorage.setItem(KEY, mode); } catch (e) {}
         paint(mode);
