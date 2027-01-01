@@ -7,7 +7,7 @@
 
     var w = 0, h = 0, dpr = 1;
     var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var mode = 'tri';
+    var mode = 'dark';
 
     var TRI = [
         { main: '#ff2e63', rgb: [255, 46, 99],  wing: 'rgba(255,46,99,0.22)' },
@@ -50,8 +50,8 @@
     var particles = [];
 
     function updateMode() {
-        var t = document.documentElement.getAttribute('data-theme') || 'tri';
-        mode = (t === 'light' || t === 'dark' || t === 'tri') ? t : 'tri';
+        var t = document.documentElement.getAttribute('data-theme') || 'dark';
+        mode = (t === 'light' || t === 'dark' || t === 'tri') ? t : 'dark';
         ACCENT.rgb = (mode === 'dark') ? [56, 189, 248] : [14, 165, 233];
         if (mode !== 'tri') embers.length = 0;
     }
