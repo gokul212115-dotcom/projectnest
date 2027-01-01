@@ -752,3 +752,66 @@ html[data-theme="tri"] .theme-switcher {
     .theme-switcher button { width: 34px; height: 34px; }
 }
 @media print { .theme-switcher, .tech-bg, .wa-float { display: none !important; } }
+
+/* ════════════════════════════════════════════════════════════════════
+   16. PERFORMANCE — dragon canvas lag fix
+       • backdrop-filter removed from cards/panels (it re-blurs every frame
+         over the animating canvas — main cause of lag)
+       • lighter blobs in tri theme
+       • canvas isolated on its own GPU layer
+       ════════════════════════════════════════════════════════════════════ */
+
+.card, .panel, .form-card, .estimate-card, .faq-item, .step, .rating-summary {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+}
+html[data-theme="light"] .card,
+html[data-theme="light"] .panel,
+html[data-theme="light"] .form-card,
+html[data-theme="light"] .estimate-card,
+html[data-theme="light"] .faq-item,
+html[data-theme="light"] .step,
+html[data-theme="light"] .rating-summary { background: rgba(255, 255, 255, .90) !important; }
+
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .panel,
+html[data-theme="dark"] .form-card,
+html[data-theme="dark"] .estimate-card,
+html[data-theme="dark"] .faq-item,
+html[data-theme="dark"] .step,
+html[data-theme="dark"] .rating-summary { background: rgba(12, 24, 44, .88) !important; }
+
+html[data-theme="tri"] .card,
+html[data-theme="tri"] .panel,
+html[data-theme="tri"] .form-card,
+html[data-theme="tri"] .estimate-card,
+html[data-theme="tri"] .faq-item,
+html[data-theme="tri"] .step,
+html[data-theme="tri"] .rating-summary { background: rgba(18, 10, 34, .90) !important; }
+
+/* Keep the blur only where it matters */
+.site-header {
+    backdrop-filter: blur(10px) saturate(140%) !important;
+    -webkit-backdrop-filter: blur(10px) saturate(140%) !important;
+}
+.theme-switcher {
+    backdrop-filter: blur(10px) saturate(140%) !important;
+    -webkit-backdrop-filter: blur(10px) saturate(140%) !important;
+}
+
+/* Lighter blobs in tri theme — less GPU blur cost */
+html[data-theme="tri"] .tech-blob { filter: blur(55px); opacity: .68; }
+html[data-theme="tri"] .tech-blob--1 { width: 420px; height: 420px; }
+html[data-theme="tri"] .tech-blob--2 { width: 520px; height: 520px; }
+html[data-theme="tri"] .tech-blob--3 { width: 380px; height: 380px; }
+
+/* Isolate the canvas on its own layer */
+.tech-canvas {
+    will-change: transform;
+    transform: translateZ(0);
+}
+
+@media (max-width: 720px) {
+    html[data-theme="tri"] .tech-blob { filter: blur(45px); }
+    html[data-theme="tri"] .tech-blob--3 { display: none; }
+}
